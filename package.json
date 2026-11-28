@@ -8,7 +8,8 @@
     "architecture": "node tools/audit-final-architecture.mjs",
     "social": "node tools/audit-social-metadata.mjs",
     "security": "node tools/security-regression.mjs",
-    "qa": "npm run validate && npm run architecture && npm run social && npm run security",
-    "test": "npm run qa"
+    "qa": "npm run validate && npm run architecture && npm run social && npm run security && npm run articles",
+    "test": "npm run qa",
+    "articles": "node tools/build-articles.mjs --check && node tools/articles-regression.mjs"
   }
 }

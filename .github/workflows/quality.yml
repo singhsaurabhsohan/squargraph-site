@@ -38,6 +38,9 @@ jobs:
       - name: Run security regression checks
         run: node tools/security-regression.mjs
 
+      - name: Validate article pipeline
+        run: node tools/build-articles.mjs --check && node tools/articles-regression.mjs
+
       - name: Verify preview autoplay and audio recovery
         run: node tools/native-preview-regression.mjs
 
