@@ -4,7 +4,8 @@ import { readFile, readdir, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+// SQUARGRAPH_ROOT lets the regression tests build against a throwaway copy of the site instead of the working tree.
+export const root = process.env.SQUARGRAPH_ROOT ? path.resolve(process.env.SQUARGRAPH_ROOT) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const STATUSES = ['draft', 'review', 'published'];
 export const PILLARS = ['Journal', 'Intelligence', 'Index'];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
