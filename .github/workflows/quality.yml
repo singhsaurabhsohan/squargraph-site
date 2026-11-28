@@ -41,6 +41,9 @@ jobs:
       - name: Validate article pipeline
         run: node tools/build-articles.mjs --check && node tools/articles-regression.mjs
 
+      - name: Validate Journal integration
+        run: node tools/journal-regression.mjs
+
       - name: Verify preview autoplay and audio recovery
         run: node tools/native-preview-regression.mjs
 
