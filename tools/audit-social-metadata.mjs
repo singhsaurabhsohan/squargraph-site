@@ -16,7 +16,7 @@ async function htmlFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   const files = [];
   for (const entry of entries) {
-    if (entry.name === '.git' || entry.name === 'node_modules' || entry.name === verificationFile) continue;
+    if (entry.name === '.git' || entry.name === 'node_modules' || entry.name === verificationFile || entry.name === 'offline.html') continue;
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) files.push(...await htmlFiles(absolute));
     if (entry.isFile() && entry.name.endsWith('.html')) files.push(absolute);

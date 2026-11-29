@@ -6,7 +6,7 @@
   <link rel="preload" href="/fonts/Satoshi-Regular.woff" as="font" type="font/woff" crossorigin />
   <link rel="preload" href="/fonts/Satoshi-Medium.woff" as="font" type="font/woff" crossorigin />
   <link rel="preload" href="/fonts/Satoshi-Bold.woff" as="font" type="font/woff" crossorigin />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Refund Policy | SQUARGRAPH™</title>
   <meta name="description" content="Read the SQUARGRAPH™ Refund Policy for service payments, cancellations, and refund eligibility." />
 <link rel="canonical" href="https://squargraph.com/refund-policy" />
@@ -166,10 +166,16 @@
     @media (max-width: 768px) { .footer-inner { grid-template-columns: 1fr; } }
 </style>
   <link rel="stylesheet" href="/assets/css/site-refresh.css?v=20261110-forest" />
+  <link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />
   <link rel="stylesheet" href="/assets/css/immersive-sections.css?v=20261102-mobile2" />
   <link rel="stylesheet" href="/assets/css/action-buttons.css?v=20261110-forest" />
   <link rel="stylesheet" href="/assets/css/footer-illustration.css?v=20261114-city-links">
   <link rel="stylesheet" href="/assets/css/inner-scenes.css?v=20261111-art">
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -188,7 +194,7 @@
       <a href="https://os.squargraph.com">OS</a>
       <a href="/project-direction/" class="nav-cta">Start a Project</a>
     </div>
-    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false">
+    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mob-menu">
       <span class="pill-menu"><span class="pill-line"></span><span class="pill-body"></span></span>
     </button>
   </div>
@@ -204,7 +210,31 @@
   <a href="https://os.squargraph.com" onclick="closeMob()">SQUARGRAPH™ OS</a>
   <a href="/project-direction/" onclick="closeMob()">Start a Project</a>
   <a href="mailto:squargraph@gmail.com" class="mob-contact">squargraph@gmail.com</a>
+  <button type="button" class="mob-install" id="pwa-install" hidden>Install the SQUARGRAPH™ app</button>
 </div>
+
+<nav id="app-tabbar" aria-label="App navigation">
+  <a href="/" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="/work/" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+    <span>Work</span>
+  </a>
+  <a href="/project-direction/" class="tab tab-primary">
+    <span class="tab-primary-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    <span>Start</span>
+  </a>
+  <a href="/intelligence" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 8h4"/></svg>
+    <span>Intelligence</span>
+  </a>
+  <button type="button" class="tab" id="tab-more" aria-expanded="false" aria-controls="mob-menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
+    <span>More</span>
+  </button>
+</nav>
 
 <main id="main-content" class="page-wrap">
   <div class="legal-hero">

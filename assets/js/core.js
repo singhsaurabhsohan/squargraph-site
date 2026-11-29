@@ -124,6 +124,7 @@ window.SQ.initNav = function () {
   var nav = document.getElementById('nav');
   var mobToggle = document.getElementById('mob-toggle');
   var mobMenu = document.getElementById('mob-menu');
+  var tabMore = document.getElementById('tab-more');
   var menuOpen = false;
   var lastFocused = null;
   if (!nav || !mobToggle || !mobMenu) return;
@@ -137,6 +138,7 @@ window.SQ.initNav = function () {
     mobToggle.classList.toggle('open', menuOpen);
     mobToggle.setAttribute('aria-expanded', String(menuOpen));
     mobToggle.setAttribute('aria-label', menuOpen ? 'Close navigation menu' : 'Open navigation menu');
+    if (tabMore) tabMore.setAttribute('aria-expanded', String(menuOpen));
     mobMenu.classList.toggle('open', menuOpen);
     mobMenu.setAttribute('aria-hidden', String(!menuOpen));
     if (menuOpen) {
@@ -160,6 +162,7 @@ window.SQ.initNav = function () {
   mobToggle.addEventListener('pointerdown', function () { mobMenu.classList.add('pointer-open'); });
   mobToggle.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') mobMenu.classList.remove('pointer-open'); });
   mobToggle.addEventListener('click', function () { setMenu(!menuOpen, true); });
+  if (tabMore) tabMore.addEventListener('click', function () { setMenu(!menuOpen, true); });
   window.closeMob = function (restoreFocus) { setMenu(false, restoreFocus); };
 
   mobMenu.addEventListener('keydown', function (e) {
@@ -181,7 +184,7 @@ window.SQ.initNav = function () {
   }, { passive: true });
   mobMenu.addEventListener('touchend', function () { mobMenu.querySelectorAll('a').forEach(function (a) { a.classList.remove('finger-active'); }); }, { passive: true });
   document.addEventListener('click', function (e) {
-    if (menuOpen && !mobMenu.contains(e.target) && !mobToggle.contains(e.target)) window.closeMob();
+    if (menuOpen && !mobMenu.contains(e.target) && !mobToggle.contains(e.target) && !(tabMore && tabMore.contains(e.target))) window.closeMob();
   });
 };
 
@@ -281,3 +284,38 @@ document.addEventListener('DOMContentLoaded', function () {
   window.SQ.initHoverDisclosures();
   window.SQ.initAuditSubmitBridge();
 });
+
+/* App shell: service worker, install prompt, and keyboard-aware tab bar */
+window.SQ.initAppShell = function () {
+  var secure = window.location.protocol === 'https:' || window.location.hostname === 'localhost';
+  if ('serviceWorker' in navigator && secure) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+    });
+  }
+
+  var installButton = document.getElementById('pwa-install');
+  var deferredPrompt = null;
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  if (installButton && !standalone) {
+    window.addEventListener('beforeinstallprompt', function (event) {
+      event.preventDefault();
+      deferredPrompt = event;
+      installButton.hidden = false;
+    });
+    installButton.addEventListener('click', function () {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function () { deferredPrompt = null; installButton.hidden = true; });
+    });
+    window.addEventListener('appinstalled', function () { installButton.hidden = true; });
+  }
+
+  function isTextEntry(el) {
+    return !!el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) && !/^(checkbox|radio|button|submit|range|file)$/.test(el.type || '');
+  }
+  document.addEventListener('focusin', function (e) { if (isTextEntry(e.target)) document.body.classList.add('sq-kbd'); });
+  document.addEventListener('focusout', function () { document.body.classList.remove('sq-kbd'); });
+};
+
+document.addEventListener('DOMContentLoaded', function () { window.SQ.initAppShell(); });

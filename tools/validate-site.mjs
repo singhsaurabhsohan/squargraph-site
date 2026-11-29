@@ -44,7 +44,8 @@ async function routeExists(href) {
 const htmlFiles = await collect(root, '.html');
 const publicHtml = htmlFiles.filter((file) =>
   !file.includes(`${path.sep}components${path.sep}`) &&
-  path.relative(root, file) !== 'c88e0031-a70a-45ef-a698-dc9beac0e55b.html'
+  path.relative(root, file) !== 'c88e0031-a70a-45ef-a698-dc9beac0e55b.html' &&
+  path.relative(root, file) !== 'offline.html'
 );
 const requiredNavLinks = ['/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/project-direction/'];
 const requiredFooterLinks = ['/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/partners/', '/saurabh-sohan-singh', '/sitemap/', '/ai-disclosure', '/feedback', '/privacy-policy', '/terms-of-use', '/refund-policy'];
@@ -160,6 +161,30 @@ const workData = JSON.parse(await readFile(path.join(root, 'assets/data/work.jso
 for (const entry of workData.entries || []) {
   if (!['squargraph', 'founder-previous-experience'].includes(entry.relationship)) errors.push(`work.json: invalid relationship for ${entry.id}`);
   if (entry.outcome && typeof entry.outcome !== 'string') errors.push(`work.json: invalid outcome for ${entry.id}`);
+}
+
+
+// App shell guards: installable manifest, service worker, offline fallback, tab bar on every page with the shared nav.
+{
+  const manifest = JSON.parse(await readFile(path.join(root, 'manifest.webmanifest'), 'utf8'));
+  if (manifest.display !== 'standalone') errors.push('manifest.webmanifest: display must be standalone');
+  if (!manifest.start_url || !manifest.scope) errors.push('manifest.webmanifest: start_url and scope required');
+  const sizes = new Set((manifest.icons || []).map((icon) => `${icon.sizes}:${icon.purpose}`));
+  ['192x192:any', '512x512:any', '512x512:maskable'].forEach((key) => { if (!sizes.has(key)) errors.push(`manifest.webmanifest: missing icon ${key}`); });
+  for (const icon of manifest.icons || []) if (!(await exists(icon.src.replace(/^\//, '')))) errors.push(`manifest.webmanifest: icon file missing ${icon.src}`);
+  const sw = await readFile(path.join(root, 'sw.js'), 'utf8');
+  if (!sw.includes("'/offline.html'")) errors.push('sw.js: offline fallback not referenced');
+  if (!/BYPASS\s*=.*app\|auth\|admin/.test(sw)) errors.push('sw.js: must bypass /app, /auth and /admin');
+  if (!/request\.method !== 'GET'\) return/.test(sw)) errors.push('sw.js: must ignore non-GET requests (forms, payments)');
+  for (const file of publicHtml) {
+    const relative = path.relative(root, file).replaceAll('\\', '/');
+    const html = await readFile(file, 'utf8');
+    if (!/id="nav"/.test(html)) continue;
+    if (!html.includes('rel="manifest" href="/manifest.webmanifest"')) errors.push(`${relative}: missing web app manifest link`);
+    if (!/viewport-fit=cover/.test(html)) errors.push(`${relative}: viewport lacks viewport-fit=cover`);
+    if (!html.includes('/assets/css/app-shell.css')) errors.push(`${relative}: missing app-shell.css`);
+    if (!/<nav\b[^>]*id="app-tabbar"/.test(html)) errors.push(`${relative}: missing app tab bar`);
+  }
 }
 
 console.log(`Validated ${publicHtml.length} HTML files.`);

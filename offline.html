@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Offline | SQUARGRAPH™</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#14231c" />
+  <link rel="icon" type="image/png" href="/favicon-forest.png" />
+  <style>
+    :root { --ink:#1A1714; --forest:#394536; --paper:#FAFAF9; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; min-height:100dvh; display:grid; place-items:center; padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left)); background:var(--paper); color:var(--ink); font-family:"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:440px; }
+    .mark { width:56px; height:56px; border-radius:8px; margin-bottom:28px; display:block; }
+    h1 { font-size:clamp(28px,6vw,36px); line-height:1.1; letter-spacing:-0.02em; margin:0 0 14px; font-weight:700; }
+    p { margin:0 0 24px; line-height:1.6; color:#4a443d; font-size:16px; }
+    button, a.btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 24px; border-radius:8px; border:0; background:var(--forest); color:#fff; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+    a.alt { display:inline-flex; align-items:center; min-height:48px; margin-left:8px; color:var(--forest); font-weight:600; }
+    button:focus-visible, a:focus-visible { outline:2px solid #8a6628; outline-offset:3px; }
+  </style>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=20261008-satoshi1" />
+</head>
+<body>
+  <main>
+    <img class="mark" src="/assets/icons/icon-192.png" width="56" height="56" alt="" />
+    <h1>You are offline</h1>
+    <p>This page was not saved on your device. Check your connection and try again. Pages you have already opened may still load.</p>
+    <button type="button" onclick="location.reload()">Try again</button>
+    <a class="alt" href="/">Go to home</a>
+  </main>
+</body>
+</html>
