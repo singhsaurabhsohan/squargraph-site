@@ -1,0 +1,170 @@
+{
+  "slug": "branding-agency-vs-advertising-agency-vs-growth-studio",
+  "status": "review",
+  "pillar": "Journal",
+  "title": "Branding Agency vs Advertising Agency vs Growth Studio",
+  "description": "What each kind of agency says it does, where the published definitions overlap or conflict, and how to match the problem you have to the partner you hire.",
+  "shortAnswer": "The labels are marketing categories, not defined or regulated ones, and the sources disagree on where one ends and the next begins [S1][S4]. Branding firms are described as working on identity and long-term strategy, advertising agencies on creating and placing paid communications, and growth agencies on acquisition cost and conversion [S1][S2][S4]. Choose by the problem you need solved and the proof of work you can inspect, not by the label.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What the sources say each one is"
+    },
+    {
+      "type": "p",
+      "text": "The table records how four published pages describe each type. None is a neutral referee: one is a crowd-edited encyclopedia entry, one is a software review site, one is a brand consultant's opinion, and one is a talent marketplace that sells the alternative it recommends."
+    },
+    {
+      "type": "table",
+      "caption": "How published pages describe each agency type, read on 28 November 2026.",
+      "head": [
+        "Type",
+        "How the sources describe it",
+        "What it is judged on, per the sources"
+      ],
+      "rows": [
+        [
+          "Branding agency or brand consultancy",
+          "Creates, launches and rebrands brands: identity, messaging, guidelines and long-term strategy [S1].",
+          "Long-term brand strategy and how the brand is expressed across touchpoints [S1]. One brand consultant adds that such firms are judged on profitability and set metrics; that is an opinion from someone who sells brand consultancy [S3]."
+        ],
+        [
+          "Advertising agency",
+          "Creates and places advertising across TV, radio, digital, print and outdoor [S2]. Handles paid communications, media planning and time-bound campaigns [S1].",
+          "The same consultant says agencies are judged on creative awards [S3]. Treat that as one practitioner's view, not a finding."
+        ],
+        [
+          "Marketing agency",
+          "Wider strategy that can include branding, social media, email, content and physical materials [S2].",
+          "The page does not say [S2]."
+        ],
+        [
+          "Growth agency or studio",
+          "Focuses on revenue and unit economics such as customer acquisition cost, lifetime value and conversion, runs rapid experiments and may use performance-linked or short contracts [S4].",
+          "Acquisition cost, lifetime value and conversion [S4]. The same page describes brand agencies as reporting on reach and engagement, usually on monthly retainers of six to twelve months [S4]."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where the sources overlap, conflict or fall short"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The encyclopedia entry says branding and advertising agencies overlap, are complementary, and that many large firms now offer both [S1]. It also carries banners saying it needs additional citations [S1].",
+        "The marketing-versus-advertising comparison does not cover brand-strategy firms or growth studios, and has no India context [S2].",
+        "The brand consultant's nine-point comparison argues that agencies should not be responsible for building brands. It was published in 2016 as a repost of a piece from around 2012, and says nothing about growth studios [S3]. Its CEO survey figures are secondhand with no study details, so they are not used here.",
+        "The growth-versus-traditional comparison comes from a company that places fractional marketers. It advises a traditional agency for rebrands and a growth agency for cutting acquisition costs or raising conversion, and itself notes that the terms overlap and are often used interchangeably [S4]. Its cited studies could not be verified from the page, so they are not used here.",
+        "None of the four pages tests either model against outcomes, and none looks at India specifically."
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Because the categories are loose, one firm can describe itself as any of them. The label tells you what a firm wants to be called. It does not tell you what it will own, measure or be accountable for."
+    },
+    {
+      "type": "h2",
+      "text": "Matching the problem to the partner"
+    },
+    {
+      "type": "p",
+      "text": "This section is our reading of the sources, not a tested model. The citations show which source describes the service, not that the source endorses the match."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**People do not understand or trust what you are, you are entering a new category, or you are rebranding.** Start with brand strategy and identity work [S1][S4].",
+        "**The proposition is clear but awareness is thin and you need paid reach.** Look at an advertising or media-led partner [S1][S2].",
+        "**Demand exists but acquisition cost or conversion is the issue.** Look at a growth or performance partner [S4].",
+        "**You cannot tell which of these it is.** Diagnose before you hire. Hiring a partner for the wrong problem is a likelier source of disappointment than choosing the wrong label."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Questions that cut through the label"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "What problem do you believe you are being paid to solve, and how would we know it has moved?",
+        "What do you report: reach and engagement, or acquisition cost and conversion [S4]?",
+        "Who will do the work, and what does your team own end to end?",
+        "How is the fee structured: a project, a retainer, or linked to performance [S4]?",
+        "Which parts of this brief would you tell me to give to someone else?"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "p",
+      "text": "It cannot say which model performs better, because none of the sources measures that. It cannot say how the categories are used in India. Four pages is a small sample, and each was read on a single day."
+    }
+  ],
+  "methodology": "On 28 November 2026 we searched for comparisons of branding, advertising and growth agencies using a US-based search tool, so results may differ for readers in India. We opened four pages [S1][S2][S3][S4], recorded how each defines the types, noted who published each and whether they sell the services, and left out any statistic whose source could not be identified. We did not interview agencies or run a survey.",
+  "disclosure": "SQUARGRAPH sells brand strategy, advertising, digital and creative services, and describes itself as a studio that works across them, so it has a commercial interest in how these categories are drawn. This article does not claim that any category is better than another. No publisher named here paid for or reviewed it.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": null,
+  "dateModified": null,
+  "lastVerified": "2026-11-28",
+  "sources": [
+    {
+      "title": "Branding agency",
+      "url": "https://en.wikipedia.org/wiki/Branding_agency",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-28",
+      "establishes": "A general definition of a branding agency, its listed services, and its overlap with advertising agencies.",
+      "limitation": "Crowd-edited; carries banners requesting additional citations; no edit date shown."
+    },
+    {
+      "title": "Marketing Agency vs. Advertising Agency: Any Differences?",
+      "url": "https://www.capterra.com/resources/marketing-agency-vs-advertising-agency/",
+      "publisher": "Capterra (Mabh Savage)",
+      "accessed": "2026-11-28",
+      "establishes": "How marketing and advertising agencies are distinguished, and that advertising is one part of marketing.",
+      "limitation": "Does not cover brand-strategy firms, growth studios or India.",
+      "date": "published 2 June 2023"
+    },
+    {
+      "title": "9 Key Differences Between Advertising Agencies and Brand Consultancies",
+      "url": "https://placebrandobserver.com/?p=275",
+      "publisher": "The Place Brand Observer (Marcus Osborne)",
+      "accessed": "2026-11-28",
+      "establishes": "One brand consultant's argument for how brand consultancies differ from advertising agencies.",
+      "limitation": "Opinion from someone who sells brand consultancy; dated; secondhand statistics with no study details.",
+      "date": "published 23 September 2016; repost of a piece from around 2012"
+    },
+    {
+      "title": "Growth Digital Marketing Agency: What It Is & When You Need One",
+      "url": "https://marketerhire.com/blog/growth-digital-marketing-agency",
+      "publisher": "MarketerHire (Jenny Martin)",
+      "accessed": "2026-11-28",
+      "establishes": "How one vendor distinguishes growth agencies from traditional or brand agencies.",
+      "limitation": "Publisher sells fractional marketers; cited studies could not be verified from the page.",
+      "date": "published 17 June 2026"
+    }
+  ],
+  "cta": {
+    "heading": "If you cannot tell which problem you have",
+    "text": "The engagements page sets out the ways SQUARGRAPH works, from discovery and brand audits to foundation sprints, websites and integrated growth partnerships.",
+    "label": "See the engagements",
+    "href": "/engagements/"
+  },
+  "related": [
+    "/services/brand-strategy/",
+    "/services/advertising/",
+    "/services/digital-marketing/"
+  ],
+  "editorNotes": [
+    "Re-open all four pages in a browser and confirm every description and date by eye; prepared from page text read through an automated fetcher.",
+    "The Wikipedia entry changes; re-check the claims about overlap and banners at publication.",
+    "Confirm the engagements page wording before publishing the CTA."
+  ]
+}
