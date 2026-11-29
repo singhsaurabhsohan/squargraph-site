@@ -11,3 +11,5 @@ Disallow: /reset-password
 Disallow: /logout
 Sitemap: https://squargraph.com/sitemap.xml
 Sitemap: https://axischronicle.squargraph.com/sitemap.xml
+# Studio app runs on its own host; that app serves and owns this sitemap.
+Sitemap: https://studio.squargraph.com/sitemap.xml

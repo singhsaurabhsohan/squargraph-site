@@ -145,6 +145,17 @@ const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
   if (!sitemap.includes(`https://squargraph.com${route}<`)) errors.push(`sitemap.xml: ${route} missing`);
 });
 
+// A sitemap may only list URLs on its own host. Other hosts (studio, axischronicle) serve their own sitemaps and are referenced from robots.txt.
+for (const loc of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  if (!loc[1].startsWith('https://squargraph.com/') && loc[1] !== 'https://squargraph.com') errors.push(`sitemap.xml: cross-host URL ${loc[1]}`);
+}
+const robotsTxt = await readFile(path.join(root, 'robots.txt'), 'utf8');
+['https://squargraph.com/sitemap.xml', 'https://studio.squargraph.com/sitemap.xml'].forEach((u) => {
+  if (!robotsTxt.split(/\r?\n/).includes(`Sitemap: ${u}`)) errors.push(`robots.txt: missing Sitemap: ${u}`);
+});
+if (/^Disallow:\s*\/\s*$/m.test(robotsTxt)) errors.push('robots.txt: site-wide Disallow found');
+['/blog', '/intelligence'].forEach((r) => { if (new RegExp(`^Disallow:\\s*${r}`, 'm').test(robotsTxt)) errors.push(`robots.txt: ${r} must stay crawlable`); });
+
 const workData = JSON.parse(await readFile(path.join(root, 'assets/data/work.json'), 'utf8'));
 for (const entry of workData.entries || []) {
   if (!['squargraph', 'founder-previous-experience'].includes(entry.relationship)) errors.push(`work.json: invalid relationship for ${entry.id}`);
