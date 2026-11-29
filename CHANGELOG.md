@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-29
+
+### Added
+
+- `README.md` covering stack, commands, article workflow, SEO files and deployment
+- Journal publishing pipeline (`content/articles`, `tools/build-articles.mjs`) with draft, review and published states; only published articles reach `blog/`, the sitemap and the Journal listing
+- `robots.txt` now references the Studio app sitemap (`https://studio.squargraph.com/sitemap.xml`), which the Studio app serves
+- Validator guards: `sitemap.xml` may only list `squargraph.com` URLs, and `robots.txt` must keep both sitemap references
+
+### Preserved
+
+- Existing routes, redirects (`_redirects`, `workers/site-media.js`), forms, analytics and page templates
+
 ## 2026-07-22
 
 ### Added
