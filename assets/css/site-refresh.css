@@ -1591,3 +1591,66 @@ html body *::after {
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
+
+/* Mobile ergonomics, added after the 2026-11-29 responsive audit.
+   - 16px form controls stop iOS Safari zooming the page when a field is focused.
+   - 44px touch targets for the logo, mobile-menu email and footer links.
+   - 11px floor for small uppercase labels; form labels get 12px. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="range"]),
+  select:not([hidden]):not([data-sq-none]),
+  textarea:not([hidden]):not([data-sq-none]) {
+    font-size: 16px !important; /* :not() chains lift specificity above .form-input's own !important size */
+  }
+
+  .nav-logo { min-height: 44px; }
+  .mob-contact { display: flex !important; align-items: center; min-height: 44px; }
+  .site-footer .footer-link { padding: 12px 0 !important; margin-bottom: 0 !important; min-height: 44px; box-sizing: border-box; }
+
+  /* Text links and chips that were 17-36px tall. Layout is unchanged apart from the extra height. */
+  .hero-link,
+  .work-entry-link,
+  .partner-route-fit a,
+  .partner-text-link,
+  .phone-link,
+  .footer-profile-link,
+  .trustpilot-widget a,
+  .clutch-widget a,
+  .intel-page-closing-link,
+  .careers-redirect a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .home-directory-brand { min-height: 44px; }
+  .filter-btn,
+  .intel-filter-btn { min-height: 44px !important; } /* earlier rules set 36px and 30px with !important */
+  /* 18px info icon: widen the hit area without moving anything. */
+  summary.intel-method-icon { position: relative; }
+  summary.intel-method-icon::after { content: ""; position: absolute; inset: -13px; }
+
+  .form-label { font-size: 12px !important; }
+  .section-eyebrow,
+  .hero-eyebrow,
+  .intel-page-section-eyebrow,
+  .brand-marquee-title,
+  .bq-card-label,
+  .bq-card-type,
+  .signal-tag,
+  .signal-num,
+  .post-category,
+  .work-system-node,
+  .work-system-caption,
+  .refund-card-label { font-size: 11px !important; }
+
+  /* Component labels that were 10px (or 8px in the work timeline). */
+  .hero-signal-grid > div > span,
+  .work-entry-details span,
+  .partner-route-fit span,
+  .partner-scenario-list small,
+  .case-meta span { font-size: 11px !important; }
+  .work-timeline-row > span:first-child { font-size: 10px !important; }
+  .partner-field label,
+  .careers-field label,
+  .field > label { font-size: 12px !important; }
+}

@@ -103,7 +103,7 @@ body.finder-page {
 .form-kicker,
 .step-label,
 .mini-label {
-  color: var(--finder-gold);
+  color: #8a6628; /* darker gold: the brand gold fails WCAG AA for small text on light surfaces */
   font-size: 12px;
   font-weight: 800;
   letter-spacing: .08em;
