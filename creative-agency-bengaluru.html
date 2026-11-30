@@ -7,7 +7,7 @@
   <link rel="dns-prefetch" href="https://play.gumlet.io" />
   <link rel="preload" href="/assets/js/hero-collage-motion.js?v=20261102-compact1" as="script" />
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261008-satoshi1" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Creative &amp; Advertising Agency Serving Bengaluru | SQUARGRAPH™</title>
   <meta name="description" content="SQUARGRAPH™ provides creative and advertising services for brands in Bengaluru. Explain a technical product in buyer language. Work with our New Delhi studio." />
 <meta name="author" content="SQUARGRAPH™" />
@@ -58,6 +58,7 @@
   <link rel="stylesheet" href="/assets/css/animations.css">
   <link rel="stylesheet" href="/assets/css/pages/home.css?v=20261110-forest">
   <link rel="stylesheet" href="/assets/css/site-refresh.css?v=20261110-forest" />
+  <link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />
   <link rel="stylesheet" href="/assets/css/form-system.css?v=20260718-unified1" />
   <link rel="stylesheet" href="/assets/css/pages/home-studio.css?v=20261008-satoshi1" />
   <link rel="stylesheet" href="/assets/css/pages/home-hero-v2.css?v=20261006-1" />
@@ -83,6 +84,11 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://squargraph.com/creative-agency-bengaluru#page", "url": "https://squargraph.com/creative-agency-bengaluru", "name": "Creative & Advertising Agency Serving Bengaluru | SQUARGRAPH™", "description": "SQUARGRAPH™ provides creative and advertising services for brands in Bengaluru. Explain a technical product in buyer language. Work with our New Delhi studio.", "inLanguage": "en-IN", "about": {"@id": "https://squargraph.com/#organization"}}</script>
 
   <link rel="stylesheet" href="/assets/css/pages/services.css?v=20261114-city-links" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 </head>
 <body class="home">
 <svg class="sg-icon-sprite" aria-hidden="true" focusable="false">
@@ -188,7 +194,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://os.squargraph.com">OS</a>
       <a href="/project-direction/" class="nav-cta">Start a Project</a>
     </div>
-    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false">
+    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mob-menu">
       <span class="pill-menu"><span class="pill-line"></span><span class="pill-body"></span></span>
     </button>
   </div>
@@ -204,7 +210,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="https://os.squargraph.com" onclick="closeMob()">SQUARGRAPH™ OS</a>
   <a href="/project-direction/" onclick="closeMob()">Start a Project</a>
   <a href="mailto:squargraph@gmail.com" class="mob-contact">squargraph@gmail.com</a>
+  <button type="button" class="mob-install" id="pwa-install" hidden>Install the SQUARGRAPH™ app</button>
 </div>
+
+<nav id="app-tabbar" aria-label="App navigation">
+  <a href="/" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="/work/" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+    <span>Work</span>
+  </a>
+  <a href="/project-direction/" class="tab tab-primary">
+    <span class="tab-primary-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    <span>Start</span>
+  </a>
+  <a href="/intelligence" class="tab">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 8h4"/></svg>
+    <span>Intelligence</span>
+  </a>
+  <button type="button" class="tab" id="tab-more" aria-expanded="false" aria-controls="mob-menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
+    <span>More</span>
+  </button>
+</nav>
 
 <main id="main-content" role="main">
 

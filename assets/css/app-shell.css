@@ -1,0 +1,80 @@
+/*
+  App shell: bottom tab bar and app-like behaviour on phones and tablets (<= 1024px).
+  Desktop (>= 1025px) is untouched. Loaded after site-refresh.css on every page that has the shared nav.
+*/
+:root { --sq-tabbar-h: 64px; }
+
+#app-tabbar, .mob-install[hidden] { display: none; }
+
+@media (max-width: 1024px) {
+  html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+  a, button, summary, label, input, select, textarea { touch-action: manipulation; }
+  #nav, #app-tabbar, #mob-menu { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+  /* Tablet header matches phone: logo + menu, links live in the tab bar and menu */
+  #nav .nav-links { display: none; }
+  #nav .hamburger { display: flex !important; }
+  #nav .nav-inner { height: 72px; }
+
+  body { padding-bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom)); }
+  .site-footer { padding-bottom: 36px !important; }
+
+  #app-tabbar {
+    display: flex; position: fixed; top: auto; left: 0; right: 0; bottom: 0; z-index: 102; border-bottom: 0;
+    height: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom));
+    padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    background: rgba(250, 250, 249, .96); border-top: 1px solid rgba(26, 23, 20, .1);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+    transition: transform .25s ease;
+  }
+  body.sq-kbd #app-tabbar { transform: translateY(110%); }
+
+  #app-tabbar .tab {
+    flex: 1 1 0; min-width: 0; min-height: 44px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+    padding: 6px 2px 4px; border: 0; background: none; cursor: pointer;
+    color: #6b655e; font: inherit; font-size: 11px; font-weight: 500; letter-spacing: 0;
+    text-decoration: none; line-height: 1.1;
+  }
+  #app-tabbar .tab span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #app-tabbar .tab:active { background: rgba(57, 69, 54, .06); }
+  #app-tabbar .tab[aria-current="page"], #app-tabbar .tab[aria-expanded="true"] { color: #394536; font-weight: 700; }
+  #app-tabbar .tab:focus-visible { outline: 2px solid #8a6628; outline-offset: -4px; border-radius: 8px; }
+
+  #app-tabbar .tab-primary-icon {
+    display: grid; place-items: center; width: 40px; height: 30px; border-radius: 8px;
+    background: #394536; color: #fff;
+  }
+  #app-tabbar .tab-primary { color: #394536; font-weight: 700; }
+
+  /* Menu sits under the tab bar; the bar stays usable to close it */
+  #mob-menu { padding-bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 16px); overflow-y: auto; }
+  .mob-install:not([hidden]) {
+    display: inline-flex; align-items: center; justify-content: center; align-self: flex-start;
+    min-height: 48px; margin-top: 20px; padding: 0 20px; border: 1px solid #394536; border-radius: 8px;
+    background: transparent; color: #394536; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+
+  /* Floating controls ride above the bar */
+  #back-to-top, #mobile-wa { bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 16px) !important; }
+  #back-to-top { left: max(16px, env(safe-area-inset-left)) !important; }
+  #mobile-wa { right: max(16px, env(safe-area-inset-right)) !important; }
+  #sticky-banner { bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 12px); }
+  #mobile-book-wrap { bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 12px) !important; }
+  #ai-chat-panel { bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 84px); }
+  .welcome-sound { bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 16px) !important; }
+}
+
+@media (max-width: 1024px) and (display-mode: standalone), (max-width: 1024px) and (display-mode: minimal-ui) {
+  html, body { overscroll-behavior-y: none; }
+  body { -webkit-user-select: none; user-select: none; }
+  p, h1, h2, h3, h4, li, blockquote, input, textarea, [contenteditable] { -webkit-user-select: text; user-select: text; }
+}
+
+@media (prefers-color-scheme: dark) and (max-width: 1024px) {
+  html[data-theme="dark"] #app-tabbar { background: rgba(26, 23, 20, .96); border-top-color: rgba(255, 255, 255, .12); }
+  html[data-theme="dark"] #app-tabbar .tab { color: #b9b2a8; }
+  html[data-theme="dark"] #app-tabbar .tab[aria-current="page"], html[data-theme="dark"] #app-tabbar .tab[aria-expanded="true"] { color: #fff; }
+}
+
+@media (prefers-reduced-motion: reduce) { #app-tabbar { transition: none; } }

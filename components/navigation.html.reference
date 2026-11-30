@@ -13,7 +13,7 @@
       <a href="https://os.squargraph.com">OS</a>
       <a href="/project-direction/" class="nav-cta"{{PROJECT_CURRENT}}>Start a Project</a>
     </div>
-    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false">
+    <button type="button" class="hamburger" id="mob-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mob-menu">
       <span class="pill-menu"><span class="pill-line"></span><span class="pill-body"></span></span>
     </button>
   </div>
@@ -29,4 +29,28 @@
   <a href="https://os.squargraph.com" onclick="closeMob()">SQUARGRAPH™ OS</a>
   <a href="/project-direction/"{{PROJECT_CURRENT}} onclick="closeMob()">Start a Project</a>
   <a href="mailto:squargraph@gmail.com" class="mob-contact">squargraph@gmail.com</a>
+  <button type="button" class="mob-install" id="pwa-install" hidden>Install the SQUARGRAPH™ app</button>
 </div>
+
+<nav id="app-tabbar" aria-label="App navigation">
+  <a href="/" class="tab"{{HOME_CURRENT}}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="/work/" class="tab"{{WORK_CURRENT}}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+    <span>Work</span>
+  </a>
+  <a href="/project-direction/" class="tab tab-primary"{{PROJECT_CURRENT}}>
+    <span class="tab-primary-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    <span>Start</span>
+  </a>
+  <a href="/intelligence" class="tab"{{INTELLIGENCE_CURRENT}}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 8h4"/></svg>
+    <span>Intelligence</span>
+  </a>
+  <button type="button" class="tab" id="tab-more" aria-expanded="false" aria-controls="mob-menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
+    <span>More</span>
+  </button>
+</nav>

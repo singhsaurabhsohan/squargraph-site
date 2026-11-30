@@ -25,6 +25,7 @@ async function collect(directory) {
 
 function currentFor(relative) {
   const normalized = relative.replaceAll('\\', '/').toLowerCase();
+  if (normalized === 'index.html') return 'HOME_CURRENT';
   if (normalized === 'project-direction/index.html') return 'PROJECT_CURRENT';
   if (normalized.startsWith('work/')) return 'WORK_CURRENT';
   if (normalized === 'capabilities/index.html') return 'CAPABILITIES_CURRENT';
@@ -36,6 +37,28 @@ function currentFor(relative) {
 
 function renderNav(current) {
   return navReference.replace(/\{\{([A-Z_]+)\}\}/g, (_, token) => token === current ? ' aria-current="page"' : '');
+}
+
+const APP_CSS_LINK = '<link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />';
+const APP_HEAD_TAGS = [
+  '<link rel="manifest" href="/manifest.webmanifest" />',
+  '<meta name="mobile-web-app-capable" content="yes" />',
+  '<meta name="apple-mobile-web-app-capable" content="yes" />',
+  '<meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />',
+  '<meta name="apple-mobile-web-app-status-bar-style" content="default" />'
+];
+
+// Makes every page with the shared nav installable and app-like. Idempotent.
+function ensureAppHead(html) {
+  if (!/<nav\b[^>]*id="nav"/i.test(html) || !/<\/head>/i.test(html)) return html;
+  html = html.replace(/(<meta\s+name="viewport"\s+content="width=device-width,\s*initial-scale=1(?:\.0)?)("\s*\/?>)/i, '$1, viewport-fit=cover$2');
+  const missing = APP_HEAD_TAGS.filter((tag) => !html.includes(tag.slice(0, tag.indexOf(' />'))));
+  if (missing.length) html = html.replace(/<\/head>/i, `  ${missing.join('\n  ')}\n</head>`);
+  if (!html.includes('/assets/css/app-shell.css')) {
+    if (/(<link[^>]*site-refresh\.css[^>]*>)/i.test(html)) html = html.replace(/(<link[^>]*site-refresh\.css[^>]*>)/i, `$1\n  ${APP_CSS_LINK}`);
+    else html = html.replace(/<\/head>/i, `  ${APP_CSS_LINK}\n</head>`);
+  }
+  return html;
 }
 
 const replacements = [
@@ -62,7 +85,7 @@ for (const file of await collect(root)) {
   }
 
   if (/<nav\b[^>]*id="nav"/i.test(html) && /<div\b[^>]*id="mob-menu"/i.test(html)) {
-    html = html.replace(/<nav\b[^>]*id="nav"[^>]*>[\s\S]*?<\/nav>\s*(?:<!--[\s\S]*?-->\s*)?<div\b[^>]*id="mob-menu"[^>]*>[\s\S]*?<\/div>/i, renderNav(currentFor(relative)).trim());
+    html = html.replace(/<nav\b[^>]*id="nav"[^>]*>[\s\S]*?<\/nav>\s*(?:<!--[\s\S]*?-->\s*)?<div\b[^>]*id="mob-menu"[^>]*>[\s\S]*?<\/div>(?:\s*<nav\b[^>]*id="app-tabbar"[^>]*>[\s\S]*?<\/nav>)?/i, renderNav(currentFor(relative)).trim());
   }
   if (relative.replaceAll('\\', '/') === '404.html' && !/<nav\b[^>]*id="nav"/i.test(html)) {
     html = html.replace(/\s*<a href="\/" class="brand"[\s\S]*?<\/a>/i, '');
@@ -74,6 +97,7 @@ for (const file of await collect(root)) {
   }
   html = html.replace(/\s*<meta\s+name="keywords"[^>]*\/?>\s*/gi, '\n');
   replacements.forEach(([pattern, value]) => { html = html.replace(pattern, value); });
+  html = ensureAppHead(html);
 
   if (html !== original) {
     await writeFile(file, html, 'utf8');

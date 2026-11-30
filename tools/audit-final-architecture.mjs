@@ -13,7 +13,7 @@ const warnings = [];
 async function collectHtml(directory) {
   const files = [];
   for (const entry of await readdir(directory, { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || excluded.has(entry.name) || entry.name === verificationFile) continue;
+    if (entry.name.startsWith('.') || excluded.has(entry.name) || entry.name === verificationFile || entry.name === 'offline.html') continue;
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) files.push(...await collectHtml(absolute));
     if (entry.isFile() && entry.name.endsWith('.html')) files.push(absolute);
