@@ -14,16 +14,22 @@ export const SITEMAP_MARKER = 'journal:sitemap';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/** The only way into public output: status === "published", newest first, slug as a stable tie-break. */
-export function selectPublished(loaded) {
+/** Today in India (the publishing calendar), as YYYY-MM-DD. SQ_BUILD_DATE overrides it for tests and previews. */
+export const todayIst = () => process.env.SQ_BUILD_DATE || new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+
+/** An article is live when it is approved ("published") and its datePublished has arrived. A future date means scheduled. */
+export const isLive = (a, today = todayIst()) => a.status === 'published' && a.datePublished <= today;
+
+/** The only way into public output: live articles, newest first, slug as a stable tie-break. */
+export function selectPublished(loaded, today = todayIst()) {
   return loaded
     .map((l) => l.data)
-    .filter((a) => a.status === 'published')
+    .filter((a) => isLive(a, today))
     .sort((a, b) => b.datePublished.localeCompare(a.datePublished) || a.slug.localeCompare(b.slug));
 }
 
 /** Slugs that exist in content/ but must not have a generated page. */
-export const unpublishedSlugs = (loaded) => loaded.filter((l) => l.data.status !== 'published').map((l) => l.data.slug);
+export const unpublishedSlugs = (loaded, today = todayIst()) => loaded.filter((l) => !isLive(l.data, today)).map((l) => l.data.slug);
 
 export function buildIndex(published) {
   return {

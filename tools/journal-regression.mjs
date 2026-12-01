@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { root, loadArticles } from './lib/articles.mjs';
-import { selectPublished, buildIndex, serializeIndex, renderJournalCards, renderJournalFilters, replaceBetweenMarkers, buildSitemap, computeOutputs, stampGenerated, isGeneratedPage, GENERATED_MARK, PROTECTED_PAGES, TEMPLATE_SLUG } from './lib/journal.mjs';
+import { selectPublished, unpublishedSlugs, buildIndex, serializeIndex, renderJournalCards, renderJournalFilters, replaceBetweenMarkers, buildSitemap, computeOutputs, stampGenerated, isGeneratedPage, GENERATED_MARK, PROTECTED_PAGES, TEMPLATE_SLUG } from './lib/journal.mjs';
 
 let failures = 0;
 const check = (name, cond, detail = '') => { if (!cond) { failures++; console.error(`FAIL ${name} ${detail}`); } };
@@ -39,6 +39,10 @@ const mixed = loadedOf(drf, pub, rev, article('fixture-older', 'published', { da
 const selected = selectPublished(mixed);
 check('selectPublished keeps only published, newest first', selected.map((a) => a.slug).join() === 'fixture-published,fixture-older', selected.map((a) => a.slug).join());
 check('selectPublished is order independent', selectPublished([...mixed].reverse()).map((a) => a.slug).join() === selected.map((a) => a.slug).join());
+const sched = article('fixture-scheduled', 'published', { datePublished: '2099-01-01', dateModified: '2099-01-01' });
+check('a future datePublished is scheduled, not live', !selectPublished(loadedOf(sched, pub)).some((a) => a.slug === 'fixture-scheduled'));
+check('a scheduled article becomes live on its date', selectPublished(loadedOf(sched), '2099-01-01').length === 1 && selectPublished(loadedOf(sched), '2098-12-31').length === 0);
+check('scheduled slugs count as unpublished (stale pages are removed)', unpublishedSlugs(loadedOf(sched, pub)).join() === 'fixture-scheduled');
 const tie = selectPublished(loadedOf(article('b-tie', 'published'), article('a-tie', 'published')));
 check('equal dates tie-break by slug', tie.map((a) => a.slug).join() === 'a-tie,b-tie');
 

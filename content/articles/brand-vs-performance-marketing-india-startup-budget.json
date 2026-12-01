@@ -1,6 +1,6 @@
 {
   "slug": "brand-vs-performance-marketing-india-startup-budget",
-  "status": "review",
+  "status": "published",
   "pillar": "Journal",
   "title": "Brand vs Performance Marketing for Indian Startups: A Budget Guide",
   "description": "Practitioners disagree on whether startups should build brand or buy performance first, and published budget splits are thin. What the sources say and how to decide.",
@@ -12,7 +12,7 @@
     },
     {
       "type": "table",
-      "caption": "Attributed views and figures, read on 28 November 2026. Opinions are the speakers', not findings.",
+      "caption": "Attributed views and figures, read on 28 November 2026 and re-checked on 1 December 2026. Opinions are the speakers', not findings.",
       "head": [
         "Source",
         "Who is speaking",
@@ -21,18 +21,18 @@
       "rows": [
         [
           "First Round Review, 2023, updated 2024 [S1]",
-          "Sarah Emmott (Global Head of Brand, Atlassian's work management portfolio) and Holly Chen (growth consultancy founder), drawing on experience with startups",
-          "Brand should begin early in identity and messaging, but brand advertising typically comes after Series C funding. Performance ads should wait for product-market fit. Brand campaigns need serious budgets and three to five months of planning, and judging brand by short-term performance metrics leads to disappointment. One illustrative split for a $5M annual paid budget is roughly $1.5M brand and $3.5M performance, adjusted by forecasts."
+          "Sarah Emmott (Global Head of Brand, Atlassian's work management portfolio) and Holly Chen (founder of ExponentialX, a marketing and growth collective), drawing on experience with startups",
+          "Brand should begin early in identity and messaging, but brand advertising typically comes after Series C funding. Significant performance marketing should wait for product-market fit. A high-impact brand campaign needs a seven-figure (US dollar) budget and at least three months of planning, ideally four to five, and judging brand by short-term performance metrics leads to disappointment. For a company that needs brand media, one starting split for a $5M annual paid budget is $1.5M brand and $3.5M performance, adjusted by the forecast model."
         ],
         [
           "afaqs panel, November 2023 [S2]",
           "Rohan Mehta (CEO, FCB Kinnect), Nidhi Sinha (VP strategic planning, McCann Worldwide), Arvind RP (CMO, McDonald's), Rishabh Jaroli (VP growth, Scaler and InterviewBit)",
-          "Mehta: performance matters most early for revenue, and brand becomes essential as the business matures. Sinha: both are ideal but budgets force a choice, and a strong brand foundation comes first. Arvind RP: sustainable brands need continuous brand investment from the start, with performance complementing it early. Jaroli: Scaler started with performance in 2019, began branding in 2021 and embraced it more fully in 2023."
+          "Mehta: performance is key early on for growth and market presence, and brand matters more as the business matures. Sinha: both are essential in theory but in practice choices must be made, and a strong brand foundation comes first. Arvind RP: sustainable brands need continuous brand investment from the start, with performance complementing it early. Jaroli: Scaler started with performance in 2019, began branding in 2021 and embraced it more fully in 2023."
         ],
         [
           "exchange4media, March 2024 [S3]",
           "Ashutosh Nagare (Interactive Avenues), Swarali Halepati (Carat India), Sucharita Ghosh (Suta) and others",
-          "Nagare: brands often start bottom-funnel, hit saturation and then run full-funnel campaigns. Halepati: performance marketing can seem to exploit brand equity while brand building pays off over time. Ghosh estimates performance could exceed 50% of D2C and startup digital ad spend, noting exact figures vary. The article also reports that bootstrapped D2C brands historically put 80 to 90% into performance and relatively popular ones 60 to 70%, without tying that to a named source."
+          "Nagare: most D2C brands and startups start with bottom-funnel performance and then hit saturation, struggling to grow without raising acquisition costs; the article reports that they then move to full-funnel campaigns. Halepati: performance marketing delivers short-term results but is perceived to potentially exploit brand equity. Ghosh estimates performance could exceed 50% of D2C and startup digital ad spend, noting exact figures vary. The article also reports that bootstrapped D2C brands historically put 80 to 90% into performance and relatively popular ones 60 to 70%, without tying that to a named source."
         ]
       ]
     },
@@ -42,7 +42,7 @@
     },
     {
       "type": "p",
-      "text": "The afaqs panel is the clearest example. A creative-network CEO argued that performance comes first and brand follows as the business matures. A strategy lead argued that a brand foundation comes first. A CMO argued that brand investment must be continuous from the start [S2]. First Round's authors sit between them: build identity early, advertise the brand later, and wait for product-market fit before scaling performance [S1]. These are experienced people looking at different businesses, so the disagreement may reflect category and stage rather than error."
+      "text": "The afaqs panel is the clearest example. The CEO of FCB Kinnect argued that performance is key early on and brand matters more as the business matures. A strategy lead argued that a brand foundation comes first. A CMO argued that brand investment must be continuous from the start [S2]. First Round's authors sit between them: build identity early, advertise the brand later, and wait for product-market fit before scaling performance [S1]. These are experienced people looking at different businesses, so the disagreement may reflect category and stage rather than error."
     },
     {
       "type": "h2",
@@ -68,10 +68,10 @@
     {
       "type": "ol",
       "items": [
-        "**Do you have evidence of product-market fit?** First Round says performance ads should wait for it [S1]. If not, spend on learning, not scale.",
+        "**Do you have evidence of product-market fit?** First Round says not to start significant performance marketing until it is reached [S1]. If not, spend on learning, not scale.",
         "**Can customers say what you are?** If positioning is unclear, more paid reach may amplify confusion. That is our inference, not a claim from the sources.",
-        "**Are your performance channels saturating?** Nagare describes brands hitting saturation on bottom-funnel campaigns before moving to full-funnel [S3].",
-        "**Can you wait?** First Round says brand campaigns need serious budgets and months of planning, and that short-term metrics will disappoint [S1]. If you cannot wait, say so rather than funding brand and judging it like a performance campaign.",
+        "**Are your performance channels saturating?** Nagare describes most D2C brands and startups hitting saturation on bottom-funnel campaigns [S3].",
+        "**Can you wait?** First Round says a high-impact brand campaign needs a seven-figure budget and months of planning, and that short-term performance metrics will disappoint [S1]. If you cannot wait, say so rather than funding brand and judging it like a performance campaign.",
         "**Are you testing performance with a stop rule?** First Round advises optimising and testing before declaring a channel ineffective, and measuring both top-of-funnel and downstream metrics [S1]. Agree in advance what result would make you stop."
       ]
     },
@@ -81,34 +81,34 @@
     },
     {
       "type": "p",
-      "text": "It cannot give a split for your category, say what Indian startups achieve on average, or show that either approach outperforms the other. The sources are mostly attributed opinion from practitioners with their own interests, and two were published in 2023 and 2024."
+      "text": "It cannot give a split for your category, say what Indian startups achieve on average, or show that either approach outperforms the other. The sources are mostly attributed opinion from practitioners with their own interests, and two were published in 2023 and one in 2024."
     }
   ],
-  "methodology": "On 28 November 2026 we searched for guidance on brand versus performance budgets for startups using a US-based search tool, so results may differ for readers in India. We opened and read three pages [S1][S2][S3], recorded each speaker's role and distinguished attributed opinion from reported figures. Two further pages (a Campaign India article that returned only its headline, and a Marketing Week piece that failed to load) could not be read and were not used. We did not survey marketers.",
+  "methodology": "On 28 November 2026 we searched for guidance on brand versus performance budgets for startups using a US-based search tool, so results may differ for readers in India. We opened and read three pages [S1][S2][S3], re-read them on 1 December 2026, recorded each speaker's role and distinguished attributed opinion from reported figures. Two further pages (a Campaign India article that returned only its headline, and a Marketing Week piece that failed to load) could not be read and were not used. Page text was read through an automated fetcher, so confirm any detail on the page before relying on it. We did not survey marketers.",
   "disclosure": "SQUARGRAPH sells brand strategy and advertising services and the Brand Growth Audit, so it has a commercial interest in brand investment. To offset that, this article reports the performance-first views as stated. No publisher or speaker named here paid for or reviewed it.",
   "author": {
     "name": "Saurabh Sohan Singh",
     "url": "/saurabh-sohan-singh",
     "role": "Founder & Creative Strategist at SQUARGRAPH™"
   },
-  "datePublished": null,
-  "dateModified": null,
-  "lastVerified": "2026-11-28",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "lastVerified": "2026-12-01",
   "sources": [
     {
       "title": "A Founder's Framework for Understanding Performance vs. Brand Marketing",
       "url": "https://review.firstround.com/a-founders-framework-for-understanding-performance-vs-brand-marketing",
       "publisher": "First Round Review (Sarah Emmott and Holly Chen)",
-      "accessed": "2026-11-28",
+      "accessed": "2026-12-01",
       "establishes": "A practitioner framework for sequencing brand and performance spend, with one illustrative budget split.",
       "limitation": "Based on the authors' startup experience, not a published study; does not discuss India.",
-      "date": "published 25 October 2023; modified 1 November 2024"
+      "date": "published October 2023; modified 1 November 2024"
     },
     {
       "title": "How can startup brands balance performance marketing with brand building?",
       "url": "https://www.afaqs.com/news/mktg/how-can-startup-brands-balance-performance-marketing-with-brand-building",
       "publisher": "afaqs! (Akshit Pushkarna)",
-      "accessed": "2026-11-28",
+      "accessed": "2026-12-01",
       "establishes": "Four senior marketers' differing views on sequencing, from a panel at an afaqs! startup brands event.",
       "limitation": "Attributed opinion only; no budget data.",
       "date": "published 3 November 2023"
@@ -117,7 +117,7 @@
       "title": "Brandformance: D2C brands fuse brand building & performance for the right marketing mix",
       "url": "https://www.exchange4media.com/digital-news/brandformance-d2c-brands-fuse-brand-building-performance-for-the-right-marketing-mix-133159.html",
       "publisher": "exchange4media",
-      "accessed": "2026-11-28",
+      "accessed": "2026-12-01",
       "establishes": "Indian practitioners' views on blending brand and performance, with reported D2C budget ranges.",
       "limitation": "Reported splits are not tied to a named source; mostly attributed opinion.",
       "date": "published 15 March 2024"
@@ -125,7 +125,7 @@
   ],
   "cta": {
     "heading": "If you are deciding where the next rupee goes",
-    "text": "The Brand Growth Audit is a structured diagnosis of perception, digital presence, communication and growth friction.",
+    "text": "The Brand Growth Audit helps diagnose where a brand is losing clarity, trust, conversion or growth momentum.",
     "label": "See the Brand Growth Audit",
     "href": "/audit"
   },
@@ -135,8 +135,7 @@
     "/services/brand-strategy/"
   ],
   "editorNotes": [
-    "Re-open all three pages in a browser and confirm names, roles, dates and figures by eye; prepared from page text read through an automated fetcher.",
-    "Confirm the audit wording against the live audit page before publishing; no price is stated.",
-    "The First Round budget split is in US dollars; consider whether to keep it or leave it out."
+    "Resolved 2026-12-01: Halepati claim removed, Mehta/Sinha/Nagare/Chen wording, FCB Kinnect label, First Round conditions and the 2023/2024 sentence were corrected after re-reading every source.",
+    "Still open: the First Round budget split is in US dollars; keep it as an illustration or remove it."
   ]
 }

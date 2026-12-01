@@ -1,4 +1,16 @@
 {
   "generated": "by tools/build-articles.mjs",
-  "entries": []
+  "entries": [
+    {
+      "slug": "branding-costs-india-published-price-guides",
+      "url": "/blog/branding-costs-india-published-price-guides",
+      "title": "Branding Costs in India: Where Published Price Guides Disagree",
+      "description": "Three Indian agencies publish branding price ranges that differ widely and disclose no method. What they say, why to be cautious, and how to scope a quote.",
+      "pillar": "Journal",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "lastVerified": "2026-12-01",
+      "readingTime": "5 min read"
+    }
+  ]
 }
