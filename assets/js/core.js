@@ -319,3 +319,108 @@ window.SQ.initAppShell = function () {
 };
 
 document.addEventListener('DOMContentLoaded', function () { window.SQ.initAppShell(); });
+
+/* App behaviours: share, shared-in content, warm cache, pull-to-refresh, journal alerts */
+window.SQ.initAppFeatures = function () {
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+
+  // Share this page (native sheet, clipboard fallback)
+  var shareButton = document.getElementById('pwa-share');
+  if (shareButton) {
+    shareButton.addEventListener('click', function () {
+      var data = { title: document.title, url: window.location.href.split('#')[0] };
+      if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(data.url).then(function () {
+          shareButton.textContent = 'Link copied';
+          setTimeout(function () { shareButton.textContent = 'Share'; }, 2000);
+        }).catch(function () {});
+      }
+    });
+  }
+
+  // Content shared into the installed app lands in the project brief
+  var goal = document.getElementById('project-goal');
+  if (goal && !goal.value) {
+    var q = new URLSearchParams(window.location.search);
+    var shared = [q.get('title'), q.get('text'), q.get('url')].filter(Boolean).join('\n').slice(0, 1500);
+    if (shared) goal.value = shared;
+  }
+
+  // Warm the cache for key pages so they open offline
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if ('serviceWorker' in navigator && !saveData) {
+    var warm = function () {
+      navigator.serviceWorker.ready.then(function (reg) {
+        if (reg.active) reg.active.postMessage({ type: 'warm', urls: ['/', '/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/project-direction/', '/audit'] });
+      }).catch(function () {});
+    };
+    if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 8000 }); else setTimeout(warm, 4000);
+  }
+
+  // Pull to refresh (installed app only; the browser provides its own otherwise)
+  if (standalone && window.matchMedia('(pointer: coarse)').matches) {
+    var startY = null, pulled = 0, bar = null;
+    var blocked = function (el) { return !!(el && el.closest && el.closest('#mob-menu, #ai-chat-panel, textarea, [role="dialog"], .modal-overlay')); };
+    document.addEventListener('touchstart', function (e) {
+      startY = (window.scrollY <= 0 && !blocked(e.target) && e.touches.length === 1) ? e.touches[0].clientY : null;
+      pulled = 0;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (startY === null) return;
+      pulled = e.touches[0].clientY - startY;
+      if (pulled <= 8 || window.scrollY > 0) { if (bar) bar.style.opacity = '0'; return; }
+      if (!bar) { bar = document.createElement('div'); bar.className = 'sq-ptr'; bar.setAttribute('aria-hidden', 'true'); bar.textContent = 'Pull to refresh'; document.body.appendChild(bar); }
+      bar.style.opacity = '1';
+      bar.style.transform = 'translateY(' + Math.min(pulled, 110) / 2 + 'px)';
+      bar.textContent = pulled > 90 ? 'Release to refresh' : 'Pull to refresh';
+    }, { passive: true });
+    document.addEventListener('touchend', function () {
+      var refresh = startY !== null && pulled > 90 && window.scrollY <= 0;
+      startY = null;
+      if (bar) { bar.style.opacity = '0'; bar.style.transform = 'translateY(0)'; }
+      if (refresh) window.location.reload();
+    }, { passive: true });
+  }
+
+  // Journal alerts (hidden until a push endpoint and public key are configured)
+  var cfg = window.SQ.config || {};
+  var notify = document.getElementById('pwa-notify');
+  var isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (notify && cfg.pushEndpoint && cfg.pushPublicKey && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window && (!isIos || standalone)) {
+    var toBytes = function (b64) {
+      var pad = '='.repeat((4 - b64.length % 4) % 4);
+      var raw = atob((b64 + pad).replace(/-/g, '+').replace(/_/g, '/'));
+      return Uint8Array.from(raw, function (c) { return c.charCodeAt(0); });
+    };
+    var label = function (on) { notify.textContent = on ? 'Turn off Journal alerts' : 'Get Journal alerts'; };
+    navigator.serviceWorker.ready.then(function (reg) {
+      return reg.pushManager.getSubscription().then(function (sub) {
+        notify.hidden = Notification.permission === 'denied';
+        label(!!sub);
+        notify.addEventListener('click', function () {
+          reg.pushManager.getSubscription().then(function (current) {
+            if (current) {
+              var gone = current.toJSON();
+              return current.unsubscribe().then(function () {
+                fetch(cfg.pushEndpoint + '/unsubscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: gone.endpoint }) }).catch(function () {});
+                label(false);
+              });
+            }
+            return Notification.requestPermission().then(function (perm) {
+              if (perm !== 'granted') { notify.hidden = perm === 'denied'; return null; }
+              return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: toBytes(cfg.pushPublicKey) }).then(function (sub) {
+                return fetch(cfg.pushEndpoint + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sub.toJSON()) }).then(function (res) {
+                  if (!res.ok) { sub.unsubscribe(); throw new Error('subscribe failed'); }
+                  label(true);
+                });
+              });
+            });
+          }).catch(function () { notify.textContent = 'Could not update alerts'; });
+        });
+      });
+    }).catch(function () {});
+  }
+};
+
+document.addEventListener('DOMContentLoaded', function () { window.SQ.initAppFeatures(); });

@@ -44,6 +44,9 @@ jobs:
       - name: Validate Journal integration
         run: node tools/journal-regression.mjs
 
+      - name: Validate push worker
+        run: node tools/push-worker-regression.mjs
+
       - name: Verify preview autoplay and audio recovery
         run: node tools/native-preview-regression.mjs
 

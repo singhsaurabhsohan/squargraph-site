@@ -78,3 +78,34 @@
 }
 
 @media (prefers-reduced-motion: reduce) { #app-tabbar { transition: none; } }
+
+/* Quick actions in the menu */
+.mob-actions { display: none; }
+@media (max-width: 1024px) {
+  .mob-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 20px; max-width: 420px; }
+  .mob-action {
+    display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px;
+    border: 1px solid rgba(26, 23, 20, .18); border-radius: 8px; background: transparent; color: #1A1714;
+    font: inherit; font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer;
+  }
+  #mob-menu a.mob-action:not(.mob-contact), #mob-menu .mob-action { font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.2; letter-spacing: 0; padding: 0 12px; min-height: 48px; height: 48px; display: flex; justify-content: center; align-items: center; text-align: center; color: #1A1714; border: 1px solid rgba(26, 23, 20, .18); }
+  #mob-menu { padding-bottom: calc(var(--sq-tabbar-h) + env(safe-area-inset-bottom) + 88px) !important; }
+  .mob-action:active { background: rgba(57, 69, 54, .08); }
+  .mob-action:focus-visible, .mob-install:focus-visible { outline: 2px solid #8a6628; outline-offset: 2px; }
+}
+
+/* Smooth page changes: header and tab bar persist while content cross-fades */
+@media (max-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  #nav { view-transition-name: sq-nav; }
+  #app-tabbar { view-transition-name: sq-tabbar; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .16s; }
+}
+
+/* Pull to refresh indicator */
+.sq-ptr {
+  position: fixed; top: 72px; left: 50%; margin-left: -70px; width: 140px; z-index: 101; padding: 8px 0;
+  text-align: center; font-size: 12px; font-weight: 600; color: #394536; background: rgba(250, 250, 249, .96);
+  border: 1px solid rgba(26, 23, 20, .1); border-radius: 8px; opacity: 0; pointer-events: none;
+  transition: opacity .15s ease; transform: translateY(0);
+}
