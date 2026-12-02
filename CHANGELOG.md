@@ -7,6 +7,15 @@
 - First Journal article published (branding costs in India); two more approved and scheduled for 8 and 15 December after a source-by-source re-check and corrections
 - Scheduled publishing: approved articles go live on their `datePublished`, and a weekly workflow opens a pull request for any that are due
 
+## 2026-11-30
+
+### Added
+
+- Installable app (manifest, service worker, offline page, icons) and a bottom tab bar on phones and tablets
+- Smooth page transitions, pull-to-refresh in the installed app, background page warming for offline use
+- Menu quick actions (call, WhatsApp, share, save contact), share-into-app to the project brief, Audit shortcut
+- Journal alerts worker (`workers/squargraph-push.js`, not deployed) with regression test; client opt-in stays hidden until configured
+
 ## 2026-11-29
 
 ### Added

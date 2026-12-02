@@ -16,6 +16,9 @@
 /manifest.webmanifest
   Content-Type: application/manifest+json; charset=utf-8
   Cache-Control: public, max-age=3600
+/squargraph.vcf
+  Content-Type: text/vcard; charset=utf-8
+  Content-Disposition: attachment; filename="squargraph.vcf"
 /offline.html
   X-Robots-Tag: noindex
 /assets/js/interactions.js

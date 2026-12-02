@@ -19,6 +19,10 @@ window.SQ.config = {
 
   whatsappNumber: '918588897488',
 
+  // Journal alerts (web push). Leave both empty until workers/squargraph-push.js is deployed; the opt-in stays hidden.
+  pushEndpoint: '',
+  pushPublicKey: '',
+
   itiOptions: {
     initialCountry: 'in',
     separateDialCode: true,

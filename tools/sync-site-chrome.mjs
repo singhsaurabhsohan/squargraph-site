@@ -85,7 +85,7 @@ for (const file of await collect(root)) {
   }
 
   if (/<nav\b[^>]*id="nav"/i.test(html) && /<div\b[^>]*id="mob-menu"/i.test(html)) {
-    html = html.replace(/<nav\b[^>]*id="nav"[^>]*>[\s\S]*?<\/nav>\s*(?:<!--[\s\S]*?-->\s*)?<div\b[^>]*id="mob-menu"[^>]*>[\s\S]*?<\/div>(?:\s*<nav\b[^>]*id="app-tabbar"[^>]*>[\s\S]*?<\/nav>)?/i, renderNav(currentFor(relative)).trim());
+    html = html.replace(/<nav\b[^>]*id="nav"[^>]*>[\s\S]*?<\/nav>\s*(?:<!--[\s\S]*?-->\s*)?<div\b[^>]*id="mob-menu"[^>]*>(?:[\s\S]*?<\/div>\s*<nav\b[^>]*id="app-tabbar"[^>]*>[\s\S]*?<\/nav>|[\s\S]*?<\/div>)/i, renderNav(currentFor(relative)).trim());
   }
   if (relative.replaceAll('\\', '/') === '404.html' && !/<nav\b[^>]*id="nav"/i.test(html)) {
     html = html.replace(/\s*<a href="\/" class="brand"[\s\S]*?<\/a>/i, '');

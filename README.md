@@ -56,6 +56,16 @@ node tools/build-articles.mjs --preview <dir>    # noindex preview, directory mu
 
 Generated files are committed. Never hand-edit `blog/<slug>.html` for published slugs, `articles-index.json`, or the content between `journal:*` marker comments in `blog.html` and `sitemap.xml`.
 
+## App experience (PWA)
+
+The site installs as an app and uses an app-style layout at 1024px and below.
+
+- `manifest.webmanifest`, `sw.js`, `offline.html`, `assets/icons/`, `assets/css/app-shell.css`. The shared chrome sync (`tools/sync-site-chrome.mjs`) adds the manifest link, viewport-fit and the bottom tab bar to every page, so edit `components/navigation.html.reference`, never individual pages.
+- Service worker: pages and code are network-first, media is stale-while-revalidate, key pages are warmed for offline use, forms/payments/auth are never intercepted. To retire it, ship an `sw.js` that unregisters itself and bump `VERSION`.
+- Menu quick actions: call, WhatsApp, share, save contact (`squargraph.vcf`). Content shared into the installed app lands in the project brief.
+- Journal alerts (web push) are off until `workers/squargraph-push.js` is deployed and `pushEndpoint` / `pushPublicKey` are set in `assets/js/config.js`. See `workers/PUSH_WORKER_DEPLOYMENT.md`.
+- `studio.squargraph.com` and `os.squargraph.com` are separate apps; see `docs/app-shell-for-subdomains.md`.
+
 ## Sitemaps and robots
 
 - `sitemap.xml` lists only `https://squargraph.com/` URLs. A sitemap cannot list another host's URLs, and the validator fails if one is added.
