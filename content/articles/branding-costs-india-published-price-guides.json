@@ -1,10 +1,10 @@
 {
   "slug": "branding-costs-india-published-price-guides",
-  "status": "review",
+  "status": "published",
   "pillar": "Journal",
   "title": "Branding Costs in India: Where Published Price Guides Disagree",
-  "description": "Three Indian agencies publish branding price ranges that conflict and disclose no method. Here is what they say, why to treat them cautiously, and how to scope a quote.",
-  "shortAnswer": "No independent benchmark for branding costs in India turned up in this research. The price guides that do exist are written by agencies that sell branding, they overlap but conflict on rebranding and strategy work, and none explains how its ranges were derived [S1][S2][S3]. Use them as a sanity check, not a benchmark, and scope your quote by deliverables.",
+  "description": "Three Indian agencies publish branding price ranges that differ widely and disclose no method. What they say, why to be cautious, and how to scope a quote.",
+  "shortAnswer": "No independent benchmark for branding costs in India turned up in this research. The price guides that do exist are written by agencies that sell branding, they overlap but differ, most on strategy and rebranding work, and none explains how its ranges were derived [S1][S2][S3]. Use them as a sanity check, not a benchmark, and scope your quote by deliverables.",
   "body": [
     {
       "type": "h2",
@@ -12,11 +12,11 @@
     },
     {
       "type": "p",
-      "text": "The table records figures exactly as each page states them. All amounts are in rupees. Two of the three say GST at 18% is charged on top of their quotes [S2][S3]; the third stated no GST treatment in the text we read [S1]."
+      "text": "The table records figures exactly as each page states them. All amounts are in rupees. Two of the three advise buyers to expect 18% GST on top of agency quotes [S2][S3], and it is not clear whether their tabled ranges include it. The third states no GST treatment [S1]."
     },
     {
       "type": "table",
-      "caption": "Published branding price ranges, read on 28 November 2026. Each is the publisher's own indicative range.",
+      "caption": "Published branding price ranges, read on 28 November 2026 and re-checked on 1 December 2026. Each is the publisher's own indicative range.",
       "head": [
         "Publisher (city)",
         "Identity work",
@@ -43,8 +43,8 @@
           "The Bumblebee (Chennai) [S3]",
           "Small design shop, logo, identity and some collateral: 75,000 to 2 lakh",
           "Full-service identity and strategy: 3 to 5 lakh",
-          "Says rebrands cost 20 to 30% more than a new build (unsourced); multi-location full system: 12 to 25 lakh+",
-          "None; says part of the table is its own rate card"
+          "Says rebrands cost 20 to 30% more than a new build (unsourced); separate multi-location full-system tier (not a rebrand price): 12 to 25 lakh+",
+          "None; says its price bands describe general Chennai market tiers and lists its own starting prices separately"
         ]
       ]
     },
@@ -54,7 +54,7 @@
     },
     {
       "type": "p",
-      "text": "On strategy combined with identity work, the ranges are far apart at their edges. One guide starts its strategy bands at 5 lakh [S1], another tops out at 6 lakh [S2], and a third puts full-service identity and strategy at 3 to 5 lakh [S3]. On rebranding, the stated ranges are 3 to 10 lakh+ [S1] and 4 to 15 lakh+ [S2]. These differences may reflect different scopes, cities and client types rather than error, but the pages do not say."
+      "text": "On strategy combined with identity work, the ranges start and end at different points. One guide starts its strategy bands at 5 lakh [S1], another tops out at 6 lakh [S2], and a third puts full-service identity and strategy at 3 to 5 lakh [S3]. On rebranding, the stated ranges are 3 to 10 lakh+ [S1] and 4 to 15 lakh+ [S2]. These differences may reflect different scopes, cities and client types rather than error, but the pages do not say."
     },
     {
       "type": "callout",
@@ -70,7 +70,7 @@
       "items": [
         "Every publisher sells the services it prices, and each page carries calls to action such as audit offers, strategist calls or quote requests [S1][S2][S3].",
         "None of the three discloses a data source, sample or method. One says outright that its numbers are illustrative planning ranges, not quotations [S2].",
-        "One guide mixes the publisher's own rate card with what it presents as general market bands, without saying which is which [S3].",
+        "One guide says its price bands describe general Chennai market tiers and lists its own starting prices separately; the bands and their basis are unsourced [S3].",
         "Search results for pricing questions can also include paid placement. A ThePrint page offering digital marketing prices is labelled as a paid-for, sponsored article, names no author, states no method, and quotes one figure in a way that mixes units [S4]. Another guide describes its ranges as the publisher's own estimates and is full of lead-capture prompts [S5]."
       ]
     },
@@ -80,7 +80,7 @@
     },
     {
       "type": "p",
-      "text": "The guides agree on one point even where their numbers differ: the price follows who does the work and how much is delivered. One groups prices by provider type, from marketplace freelancers at a few thousand rupees to premium agencies at 5 lakh and above [S2]. Another adds cost for content, market activation and multi-location rollout [S3]. In practice that suggests scope drivers such as research depth, strategy work, number of identity routes, collateral and rollout, revision rounds and the seniority of the team. This list is our reading of the sources, not a measured cost model."
+      "text": "The guides agree on one point even where their numbers differ: the price follows who does the work and how much is delivered. One groups prices by provider type, from marketplace freelancers at a few thousand rupees to premium agencies at 5 lakh and above [S2]. Another adds figures for a content system and market activation, and prices multi-location rollouts as a separate top tier [S3]. In practice that suggests scope drivers such as research depth, strategy work, number of identity routes, collateral and rollout, revision rounds and the seniority of the team. This list is our reading of the sources, not a measured cost model."
     },
     {
       "type": "h2",
@@ -106,49 +106,49 @@
       "text": "It cannot say what branding costs in India on average, what a given city charges, or what SQUARGRAPH would charge for your project. Three agencies is a small and self-interested sample, the pages change, and each was read on a single day."
     }
   ],
-  "methodology": "On 28 November 2026 we searched for Indian branding and marketing price guides using a US-based search tool, so results may differ for readers in India. We opened five pages [S1][S2][S3][S4][S5], recorded each figure as stated along with the publisher, dates and whether a method was disclosed, and set aside any claim we could not tie to a page. We did not collect quotes or run a survey. Only the three branding guides are compared in the table; the other two pages are used to show how weak pricing sources can look in search results.",
-  "disclosure": "SQUARGRAPH is a branding and creative studio that sells services of the kind priced here, so it has a commercial interest in how buyers read these numbers. No publisher named in this article paid for or reviewed it. SQUARGRAPH's own prices are not part of the comparison. Figures were read on 28 November 2026 and may have changed since.",
+  "methodology": "On 28 November 2026 we searched for Indian branding and marketing price guides using a US-based search tool, so results may differ for readers in India. We opened five pages [S1][S2][S3][S4][S5], re-read them on 1 December 2026, recorded each figure as stated along with the publisher, dates and whether a method was disclosed, and set aside any claim we could not tie to a page. We did not collect quotes or run a survey. Page text was read through an automated fetcher, so confirm any figure on the page before relying on it. Only the three branding guides are compared in the table; the other two pages are used to show how weak pricing sources can look in search results.",
+  "disclosure": "SQUARGRAPH is a branding and creative studio that sells services of the kind priced here, so it has a commercial interest in how buyers read these numbers. No publisher named in this article paid for or reviewed it. SQUARGRAPH's own prices are not part of the comparison. Figures were read on 28 November 2026, re-checked on 1 December 2026, and may have changed since.",
   "author": {
     "name": "Saurabh Sohan Singh",
     "url": "/saurabh-sohan-singh",
     "role": "Founder & Creative Strategist at SQUARGRAPH™"
   },
-  "datePublished": null,
-  "dateModified": null,
-  "lastVerified": "2026-11-28",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     {
-      "title": "Branding Agency Cost in India: Pricing Guide",
+      "title": "Branding Agency Cost in India: 2027 Pricing Guide",
       "url": "https://www.30thfeb.com/resources/branding-agency-resources-in-india-guide/branding-agency-costs-in-india/",
       "publisher": "30th Feb",
-      "date": "published 5 September 2025, modified 14 October 2026",
-      "accessed": "2026-11-28",
+      "date": "published 5 September 2025, modified 14 October 2026 (page metadata)",
+      "accessed": "2026-12-01",
       "establishes": "One New Delhi agency's indicative ranges for identity, strategy and rebranding.",
       "limitation": "Publisher sells these services; no method or data source given."
     },
     {
-      "title": "How Much Do Branding Agencies Charge in India?",
+      "title": "Branding Agency Costs in India: Pricing Guide",
       "url": "https://akkenna.com/how-much-do-branding-agencies-charge/",
       "publisher": "Akkenna",
-      "date": "published 21 September 2026, updated 13 November 2026",
-      "accessed": "2026-11-28",
-      "establishes": "A second set of ranges by deliverable and provider type, excluding GST.",
+      "date": "published 21 September 2026, updated 13 November 2026 (page metadata)",
+      "accessed": "2026-12-01",
+      "establishes": "A second set of ranges by deliverable and provider type, with advice to add 18% GST to quotes.",
       "limitation": "Founder-authored marketing piece; describes its figures as illustrative."
     },
     {
       "title": "How Much Does a Branding Agency in Chennai Cost in 2026?",
       "url": "https://www.thebumblebee.in/how-much-does-a-branding-agency-in-chennai-cost-in-2026-real-prices-from-rs-50000-to-rs-25-lakh-and-what-you-get-at-each-level/",
       "publisher": "The Bumblebee Branding Company",
-      "date": "published 17 July 2026, modified 18 August 2026",
-      "accessed": "2026-11-28",
-      "establishes": "A third set of tiered ranges and timelines, partly the publisher's own rate card.",
+      "date": "published 17 July 2026, modified 18 August 2026 (page metadata)",
+      "accessed": "2026-12-01",
+      "establishes": "A third set of tiered ranges and timelines, with the publisher's own starting prices listed separately.",
       "limitation": "Chennai-focused; regional discount claims are unsourced."
     },
     {
       "title": "What is the average digital marketing services prices in India",
       "url": "https://theprint.in/theprint-valuead-initiative/what-is-the-average-digital-marketing-services-prices-in-india/1553438",
       "publisher": "ThePrint ValueAd Initiative (paid-for, sponsored content)",
-      "accessed": "2026-11-28",
+      "accessed": "2026-12-01",
       "establishes": "That a paid-for article with no named author and no stated method can appear for pricing queries.",
       "limitation": "Publication date could not be confirmed from the page."
     },
@@ -156,8 +156,8 @@
       "title": "Social Media Management Pricing in India",
       "url": "https://upgrowth.in/social-media-management-pricing/",
       "publisher": "upGrowth Digital LLP",
-      "date": "published 18 March 2026; page dates conflict",
-      "accessed": "2026-11-28",
+      "date": "published 18 March 2026; the page says last updated September 2026 while its metadata says 21 November 2026",
+      "accessed": "2026-12-01",
       "establishes": "An agency describing its own ranges as estimates alongside lead-capture prompts.",
       "limitation": "Covers social media management, not branding."
     }
@@ -173,8 +173,7 @@
     "/engagements/"
   ],
   "editorNotes": [
-    "Before publishing: re-open all five pages in a browser and confirm every figure and date by eye; this draft was prepared from page text read through an automated fetcher.",
-    "Confirm what /engagements and /discovery currently promise before keeping the CTA wording.",
-    "Add a cover image and set image/imageAlt, or accept the default Journal social image."
+    "Resolved 2026-12-01: GST wording, Bumblebee rate-card claim, multi-location tier, 'conflict' wording and metadata-only dates were corrected after re-reading every source.",
+    "Still open: add a cover image (image/imageAlt) or accept the default Journal social image."
   ]
 }

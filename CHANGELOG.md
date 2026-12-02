@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01
+
+### Added
+
+- First Journal article published (branding costs in India); two more approved and scheduled for 8 and 15 December after a source-by-source re-check and corrections
+- Scheduled publishing: approved articles go live on their `datePublished`, and a weekly workflow opens a pull request for any that are due
+
 ## 2026-11-30
 
 ### Added

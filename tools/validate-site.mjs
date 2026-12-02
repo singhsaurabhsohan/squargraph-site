@@ -184,6 +184,10 @@ for (const entry of workData.entries || []) {
     if (!/viewport-fit=cover/.test(html)) errors.push(`${relative}: viewport lacks viewport-fit=cover`);
     if (!html.includes('/assets/css/app-shell.css')) errors.push(`${relative}: missing app-shell.css`);
     if (!/<nav\b[^>]*id="app-tabbar"/.test(html)) errors.push(`${relative}: missing app tab bar`);
+    for (const id of ['app-tabbar', 'mob-menu', 'pwa-install', 'pwa-share']) {
+      const count = (html.match(new RegExp(`id="${id}"`, 'g')) || []).length;
+      if (count > 1) errors.push(`${relative}: duplicate id="${id}" (${count}); the chrome sync must be idempotent`);
+    }
   }
 }
 

@@ -14,3 +14,14 @@ Commands: `node tools/build-articles.mjs` (build; safe to rerun, output is ident
 
 Generated, never hand-edit: `blog/<slug>.html` for published slugs, `assets/data/articles-index.json`, and the content between the `journal:*` marker comments in `blog.html` and `sitemap.xml`. Commit the build output; the site deploys static files with no build step. The slug `why-execution-matters` is reserved: that page is hand-written and is the article template.
 Sources older than 120 days warn; older than 180 days block publication.
+
+## Publishing calendar and scheduling
+
+- **Cadence:** one Journal article every Tuesday at 10:00 IST. Once a month (first Tuesday) re-verify the price-guide article, update its figures and `dateModified`, and note what changed.
+- **Dates are real.** `datePublished` is the day the article goes live. Never backdate. `dateModified` changes only when the content changes, and `lastVerified` is the day sources were last re-read.
+- **Scheduling:** set `status: "published"` with a future `datePublished` and the article is approved but scheduled. The build only includes articles whose date has arrived (India time). Every Tuesday, `.github/workflows/publish-scheduled.yml` rebuilds and opens a pull request with the pages that are due; merging it publishes them. Run `node tools/build-articles.mjs` yourself on the day if you prefer.
+- **Before approving:** re-read every cited source, fix claims the sources do not support, and record what changed in `editorNotes`.
+- **After the due date** and before that pull request is merged, `build-articles.mjs --check` on other branches reports the generated pages as stale; rebuild or merge the publish pull request.
+- Repository setting needed once: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+
+Current schedule: 2026-12-01 branding costs guide (live), 2026-12-08 agency types comparison, 2026-12-15 brand vs performance budgets.
