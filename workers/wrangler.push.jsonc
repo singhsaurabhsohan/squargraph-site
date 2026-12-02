@@ -1,0 +1,13 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "squargraph-push",
+  "main": "squargraph-push.js",
+  "compatibility_date": "2026-06-03",
+  "vars": {
+    "ALLOWED_ORIGIN": "https://squargraph.com",
+    "VAPID_SUBJECT": "mailto:squargraph@gmail.com"
+  },
+  "kv_namespaces": [
+    { "binding": "SUBSCRIPTIONS", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
+  ]
+}

@@ -5,7 +5,7 @@
   Never touches: forms (non-GET), /app, /auth, /admin, payment, API or third-party requests.
   Kill switch: ship a sw.js that calls self.registration.unregister() and bump VERSION.
 */
-const VERSION = 'sq-pwa-v1';
+const VERSION = 'sq-pwa-v2';
 const PAGES = VERSION + '-pages';
 const STATIC = VERSION + '-static';
 const OFFLINE_URL = '/offline.html';
@@ -41,7 +41,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          if (response.ok && response.type === 'basic') {
+          if (response.ok && response.type === 'basic' && !response.redirected) {
             const copy = response.clone();
             caches.open(PAGES).then((cache) => cache.put(request, copy)).then(() => trim(PAGES, MAX_PAGES));
           }
@@ -81,4 +81,65 @@ self.addEventListener('fetch', (event) => {
       )
     );
   }
+});
+
+/* Warm the page cache in the background so key pages open offline (requested by the page, skipped on Save-Data). */
+const WARM_ALLOWED = /^\/(?:|work\/|capabilities\/|engagements\/|intelligence|studio\/|project-direction\/|audit)$/;
+self.addEventListener('message', (event) => {
+  const data = event.data || {};
+  if (data.type !== 'warm' || !Array.isArray(data.urls)) return;
+  event.waitUntil(
+    caches.open(PAGES).then((cache) =>
+      Promise.all(data.urls.slice(0, 12).map((path) => {
+        const url = new URL(path, self.location.origin);
+        if (url.origin !== self.location.origin || !WARM_ALLOWED.test(url.pathname)) return null;
+        return fetch(url.href, { credentials: 'same-origin' })
+          .then((response) => (response.ok && response.type === 'basic' && !response.redirected ? cache.put(url.href, response) : null))
+          .catch(() => null);
+      }))
+    )
+  );
+});
+
+/* Journal alerts. A push may carry no payload; in that case show the newest published article. */
+async function latestEntry() {
+  try {
+    const res = await fetch('/assets/data/articles-index.json', { cache: 'no-store' });
+    const index = await res.json();
+    const entry = (index.entries || [])[0];
+    if (entry && entry.url && entry.title) return { title: entry.title, url: entry.url };
+  } catch (error) { /* fall through */ }
+  return null;
+}
+
+self.addEventListener('push', (event) => {
+  event.waitUntil((async () => {
+    let payload = null;
+    try { payload = event.data ? event.data.json() : null; } catch (error) { payload = null; }
+    const entry = payload && payload.title ? payload : await latestEntry();
+    const url = entry && typeof entry.url === 'string' && entry.url.startsWith('/') ? entry.url : '/intelligence';
+    await self.registration.showNotification('SQUARGRAPH\u2122 Journal', {
+      body: entry && entry.title ? entry.title : 'New research is live on the SQUARGRAPH\u2122 Journal.',
+      icon: '/assets/icons/icon-192.png',
+      badge: '/assets/icons/icon-192.png',
+      tag: 'sq-journal',
+      data: { url }
+    });
+  })());
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const target = new URL((event.notification.data && event.notification.data.url) || '/intelligence', self.location.origin);
+  if (target.origin !== self.location.origin) return;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+      for (const client of windows) {
+        if (new URL(client.url).origin === target.origin && 'focus' in client) {
+          return client.focus().then((focused) => ('navigate' in focused ? focused.navigate(target.href) : focused));
+        }
+      }
+      return self.clients.openWindow(target.href);
+    })
+  );
 });

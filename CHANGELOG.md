@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30
+
+### Added
+
+- Installable app (manifest, service worker, offline page, icons) and a bottom tab bar on phones and tablets
+- Smooth page transitions, pull-to-refresh in the installed app, background page warming for offline use
+- Menu quick actions (call, WhatsApp, share, save contact), share-into-app to the project brief, Audit shortcut
+- Journal alerts worker (`workers/squargraph-push.js`, not deployed) with regression test; client opt-in stays hidden until configured
+
 ## 2026-11-29
 
 ### Added
