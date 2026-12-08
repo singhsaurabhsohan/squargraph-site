@@ -50,3 +50,5 @@
   .studio-suite-grid { grid-template-columns: 1fr; }
   .studio-suite-card--featured { grid-column: span 1; }
 }
+
+.destination-section--dark .studio-fact span { color: var(--offwhite); }

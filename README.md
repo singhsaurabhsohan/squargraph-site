@@ -56,15 +56,15 @@ node tools/build-articles.mjs --preview <dir>    # noindex preview, directory mu
 
 Generated files are committed. Never hand-edit `blog/<slug>.html` for published slugs, `articles-index.json`, or the content between `journal:*` marker comments in `blog.html` and `sitemap.xml`.
 
-## App experience (PWA)
+## Responsive website
 
-The site installs as an app and uses an app-style layout at 1024px and below.
+The public site uses standard browser navigation at every screen size. At 1200px and below, a scrollable header menu replaces the desktop links. There are no bottom tabs, installation prompts, custom pull-to-refresh gestures or offline page warming.
 
-- `manifest.webmanifest`, `sw.js`, `offline.html`, `assets/icons/`, `assets/css/app-shell.css`. The shared chrome sync (`tools/sync-site-chrome.mjs`) adds the manifest link, viewport-fit and the bottom tab bar to every page, so edit `components/navigation.html.reference`, never individual pages.
-- Service worker: pages and code are network-first, media is stale-while-revalidate, key pages are warmed for offline use, forms/payments/auth are never intercepted. To retire it, ship an `sw.js` that unregisters itself and bump `VERSION`.
-- Menu quick actions: call, WhatsApp, share, save contact (`squargraph.vcf`). Content shared into the installed app lands in the project brief.
-- Journal alerts (web push) are off until `workers/squargraph-push.js` is deployed and `pushEndpoint` / `pushPublicKey` are set in `assets/js/config.js`. See `workers/PUSH_WORKER_DEPLOYMENT.md`.
-- `studio.squargraph.com` and `os.squargraph.com` are separate apps; see `docs/app-shell-for-subdomains.md`.
+- `assets/css/responsive.css` provides the shared responsive navigation and safe-area spacing. `tools/sync-site-chrome.mjs` adds it to pages and keeps the navigation/footer in sync. Edit `components/navigation.html.reference`, then run the sync and `npm run articles:build`.
+- `sw.js` is a retirement worker kept available for older installations. It unregisters itself and deletes only `sq-pwa-*` caches. The page also unregisters this site's old worker. Keep both paths available so returning visitors can migrate. `manifest.webmanifest` remains for legacy installations with `display: browser`; new pages do not advertise installation.
+- Menu quick actions support calling, WhatsApp, sharing and saving the business contact.
+- `studio.squargraph.com`, `os.squargraph.com` and the native `squargraph-app/` source are separate applications. Their UI is not changed by the public website layout.
+- `npm run website` checks safe worker retirement and repeated chrome synchronization.
 
 ## Sitemaps and robots
 

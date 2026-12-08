@@ -1,0 +1,73 @@
+/* Shared website layout. Loaded last so every public route uses the same navigation. */
+#nav .nav-inner { gap: 24px; }
+#nav .nav-logo { flex: 0 1 247px; min-width: 0; }
+#nav .nav-logo img { width: 100%; height: auto; }
+#nav .nav-links { gap: clamp(18px, 2.4vw, 40px); flex-shrink: 0; }
+#nav .nav-links a { white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; }
+#mob-menu {
+  top: 84px;
+  bottom: auto;
+  max-height: calc(100vh - 84px);
+  max-height: calc(100dvh - 84px);
+  padding: 20px var(--sg-page-x) max(28px, env(safe-area-inset-bottom));
+  justify-content: flex-start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--offwhite);
+  border-bottom: 1px solid var(--bordergray);
+}
+#mob-menu > * { flex-shrink: 0; }
+#mob-menu a:not(.mob-contact) { font-size: clamp(20px, 3vw, 28px); min-height: 48px; padding-block: 12px; letter-spacing: 0; }
+#mob-menu .mob-contact { margin-top: 16px; min-height: 44px; display: flex; align-items: center; }
+#mob-menu .menu-close {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--bordergray);
+  border-radius: var(--sg-radius);
+  background: transparent;
+  color: var(--textprimary);
+  font: inherit;
+  cursor: pointer;
+}
+.menu-close span { font-size: 24px; line-height: 1; }
+.mob-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 420px; margin-top: 12px; }
+#mob-menu .mob-action, #mob-menu a.mob-action:not(.mob-contact) {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 10px 12px; border: 1px solid var(--bordergray);
+  border-radius: var(--sg-radius); background: transparent; color: var(--textprimary);
+  font: inherit; font-size: 16px; text-align: center; cursor: pointer;
+}
+#mob-menu a:focus-visible, #mob-menu button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+#nav.menu-open { background: var(--offwhite); border-bottom: 1px solid var(--bordergray); }
+#nav.menu-open .nav-logo img { filter: none !important; }
+#nav.menu-open .pill-line { background: var(--textprimary) !important; }
+#nav.menu-open .pill-body { border-color: var(--textprimary) !important; }
+
+@media (max-width: 1200px) {
+  #nav .nav-links { display: none; }
+  #nav .hamburger { display: flex !important; flex: 0 0 44px; }
+  #nav .nav-inner { height: 72px; }
+  #mob-menu { top: 72px; max-height: calc(100vh - 72px); max-height: calc(100dvh - 72px); }
+}
+@media (min-width: 1201px) {
+  #nav .hamburger { display: none !important; }
+  #mob-menu { display: none; }
+}
+@media (max-width: 540px) {
+  #nav .nav-inner { gap: 16px; }
+  #nav .nav-logo { flex-basis: 247px; }
+  input, select, textarea { font-size: 16px; }
+}
+@media (max-width: 1024px) {
+  #back-to-top { bottom: max(20px, env(safe-area-inset-bottom)) !important; left: max(16px, env(safe-area-inset-left)) !important; }
+  #mobile-wa { bottom: max(20px, env(safe-area-inset-bottom)) !important; right: max(16px, env(safe-area-inset-right)) !important; }
+  #ai-chat-panel { bottom: calc(84px + env(safe-area-inset-bottom)); max-height: calc(100dvh - 168px); }
+  .site-footer { padding-bottom: max(36px, env(safe-area-inset-bottom)) !important; }
+}
+
+/* Keep floating tools out of the navigation dialog. */
+body:has(#mob-menu.open) :is(#mobile-wa, #back-to-top, #sticky-banner, #mobile-book-wrap, #ai-chat-panel) { visibility: hidden; }

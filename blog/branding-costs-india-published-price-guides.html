@@ -118,7 +118,6 @@
     sup.cite a{border-bottom:none;font-size:11px;padding:0 1px}
   </style>
   <link rel="stylesheet" href="/assets/css/site-refresh.css?v=20261110-forest" />
-  <link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -175,11 +174,7 @@
   <link rel="stylesheet" href="/assets/css/action-buttons.css?v=20261110-forest" />
   <link rel="stylesheet" href="/assets/css/footer-illustration.css?v=20261114-city-links">
   <link rel="stylesheet" href="/assets/css/inner-scenes.css?v=20261111-art">
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="stylesheet" href="/assets/css/responsive.css?v=20261207" />
 </head>
 <body data-page="article">
 
@@ -206,6 +201,7 @@
 </nav>
 
 <div id="mob-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true" inert>
+  <button type="button" class="menu-close" id="mob-close">Close menu <span aria-hidden="true">×</span></button>
   <a href="/work/" onclick="closeMob()">Work</a>
   <a href="/capabilities/" onclick="closeMob()">Capabilities</a>
   <a href="/engagements/" onclick="closeMob()">Engagements</a>
@@ -218,35 +214,10 @@
   <div class="mob-actions" aria-label="Quick actions">
     <a href="tel:+918588897488" class="mob-action" onclick="closeMob()">Call</a>
     <a href="https://wa.me/918588897488" class="mob-action" target="_blank" rel="noopener" onclick="closeMob()">WhatsApp</a>
-    <button type="button" class="mob-action" id="pwa-share">Share</button>
+    <button type="button" class="mob-action" id="site-share">Share</button>
     <a href="/squargraph.vcf" class="mob-action" download>Save contact</a>
   </div>
-  <button type="button" class="mob-install" id="pwa-install" hidden>Install the SQUARGRAPH™ app</button>
-  <button type="button" class="mob-install" id="pwa-notify" hidden>Get Journal alerts</button>
 </div>
-
-<nav id="app-tabbar" aria-label="App navigation">
-  <a href="/" class="tab">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
-    <span>Home</span>
-  </a>
-  <a href="/work/" class="tab">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
-    <span>Work</span>
-  </a>
-  <a href="/project-direction/" class="tab tab-primary">
-    <span class="tab-primary-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-    <span>Start</span>
-  </a>
-  <a href="/intelligence" class="tab" aria-current="page">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 8h4"/></svg>
-    <span>Intelligence</span>
-  </a>
-  <button type="button" class="tab" id="tab-more" aria-expanded="false" aria-controls="mob-menu">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
-    <span>More</span>
-  </button>
-</nav>
 
 <!-- ── ARTICLE CONTENT - scoped container, not body ── -->
 <main class="article-body">
@@ -258,7 +229,7 @@
   <div class="article-short"><p>No independent benchmark for branding costs in India turned up in this research. The price guides that do exist are written by agencies that sell branding, they overlap but differ, most on strategy and rebranding work, and none explains how its ranges were derived <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup><sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup><sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>. Use them as a sanity check, not a benchmark, and scope your quote by deliverables.</p></div>
   <h2>What three published guides say</h2>
   <p>The table records figures exactly as each page states them. All amounts are in rupees. Two of the three advise buyers to expect 18% GST on top of agency quotes <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup><sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>, and it is not clear whether their tabled ranges include it. The third states no GST treatment <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>.</p>
-  <div class="article-table"><table><caption>Published branding price ranges, read on 28 November 2026 and re-checked on 1 December 2026. Each is the publisher's own indicative range.</caption><thead><tr><th scope="col">Publisher (city)</th><th scope="col">Identity work</th><th scope="col">Strategy plus identity</th><th scope="col">Rebrand</th><th scope="col">Method disclosed</th></tr></thead><tbody><tr><td>30th Feb (New Delhi) <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup></td><td>Basic identity: 1 to 3 lakh. Complete identity: 3 to 5 lakh</td><td>Strategic branding: 5 to 10 lakh+. Strategy and identity: 5 to 15 lakh+</td><td>3 to 10 lakh+</td><td>None; calls the figures indicative</td></tr><tr><td>Akkenna (Coimbatore) <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup></td><td>Identity package: 50,000 to 3 lakh</td><td>1.5 to 6 lakh</td><td>4 to 15 lakh+</td><td>None; calls the figures illustrative</td></tr><tr><td>The Bumblebee (Chennai) <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup></td><td>Small design shop, logo, identity and some collateral: 75,000 to 2 lakh</td><td>Full-service identity and strategy: 3 to 5 lakh</td><td>Says rebrands cost 20 to 30% more than a new build (unsourced); separate multi-location full-system tier (not a rebrand price): 12 to 25 lakh+</td><td>None; says its price bands describe general Chennai market tiers and lists its own starting prices separately</td></tr></tbody></table></div>
+  <div class="article-table" role="region" aria-label="Published branding price ranges, read on 28 November 2026 and re-checked on 1 December 2026. Each is the publisher's own indicative range." tabindex="0"><table><caption>Published branding price ranges, read on 28 November 2026 and re-checked on 1 December 2026. Each is the publisher's own indicative range.</caption><thead><tr><th scope="col">Publisher (city)</th><th scope="col">Identity work</th><th scope="col">Strategy plus identity</th><th scope="col">Rebrand</th><th scope="col">Method disclosed</th></tr></thead><tbody><tr><td>30th Feb (New Delhi) <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup></td><td>Basic identity: 1 to 3 lakh. Complete identity: 3 to 5 lakh</td><td>Strategic branding: 5 to 10 lakh+. Strategy and identity: 5 to 15 lakh+</td><td>3 to 10 lakh+</td><td>None; calls the figures indicative</td></tr><tr><td>Akkenna (Coimbatore) <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup></td><td>Identity package: 50,000 to 3 lakh</td><td>1.5 to 6 lakh</td><td>4 to 15 lakh+</td><td>None; calls the figures illustrative</td></tr><tr><td>The Bumblebee (Chennai) <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup></td><td>Small design shop, logo, identity and some collateral: 75,000 to 2 lakh</td><td>Full-service identity and strategy: 3 to 5 lakh</td><td>Says rebrands cost 20 to 30% more than a new build (unsourced); separate multi-location full-system tier (not a rebrand price): 12 to 25 lakh+</td><td>None; says its price bands describe general Chennai market tiers and lists its own starting prices separately</td></tr></tbody></table></div>
   <h2>Where they disagree</h2>
   <p>On strategy combined with identity work, the ranges start and end at different points. One guide starts its strategy bands at 5 lakh <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>, another tops out at 6 lakh <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>, and a third puts full-service identity and strategy at 3 to 5 lakh <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>. On rebranding, the stated ranges are 3 to 10 lakh+ <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> and 4 to 15 lakh+ <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>. These differences may reflect different scopes, cities and client types rather than error, but the pages do not say.</p>
   <div class="article-callout"><p><strong>Editorial analysis.</strong> A buyer who averages these ranges would get a number that no one quoted and that no data supports. That is why this article does not offer a single benchmark.</p></div>

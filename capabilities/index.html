@@ -34,7 +34,6 @@
   <link rel="stylesheet" href="/assets/css/components.css?v=20261110-forest" />
   <link rel="stylesheet" href="/assets/css/animations.css" />
   <link rel="stylesheet" href="/assets/css/site-refresh.css?v=20261110-forest" />
-  <link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />
   <link rel="stylesheet" href="/assets/css/pages/destination.css?v=20260718-architecture" />
   <link rel="stylesheet" href="/assets/css/pages/capabilities.css?v=20260718-architecture" />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://squargraph.com/capabilities/#page","url":"https://squargraph.com/capabilities/","name":"Brand, Creative, Digital & Growth Capabilities","description":"Explore SQUARGRAPH™ capabilities across brand strategy, identity, websites, content, campaigns, media, influence, reputation and experiential marketing.","isPartOf":{"@id":"https://squargraph.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://squargraph.com/"},{"@type":"ListItem","position":2,"name":"Brand, Creative, Digital & Growth Capabilities","item":"https://squargraph.com/capabilities/"}]}]}</script>
@@ -44,11 +43,7 @@
   <link rel="stylesheet" href="/assets/css/action-buttons.css?v=20261110-forest" />
   <link rel="stylesheet" href="/assets/css/footer-illustration.css?v=20261114-city-links">
   <link rel="stylesheet" href="/assets/css/inner-scenes.css?v=20261111-art">
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="stylesheet" href="/assets/css/responsive.css?v=20261207" />
 </head>
 <body class="destination-page" data-page="capabilities">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KBN4JXZD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -75,6 +70,7 @@
 </nav>
 
 <div id="mob-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true" inert>
+  <button type="button" class="menu-close" id="mob-close">Close menu <span aria-hidden="true">×</span></button>
   <a href="/work/" onclick="closeMob()">Work</a>
   <a href="/capabilities/" aria-current="page" onclick="closeMob()">Capabilities</a>
   <a href="/engagements/" onclick="closeMob()">Engagements</a>
@@ -87,35 +83,10 @@
   <div class="mob-actions" aria-label="Quick actions">
     <a href="tel:+918588897488" class="mob-action" onclick="closeMob()">Call</a>
     <a href="https://wa.me/918588897488" class="mob-action" target="_blank" rel="noopener" onclick="closeMob()">WhatsApp</a>
-    <button type="button" class="mob-action" id="pwa-share">Share</button>
+    <button type="button" class="mob-action" id="site-share">Share</button>
     <a href="/squargraph.vcf" class="mob-action" download>Save contact</a>
   </div>
-  <button type="button" class="mob-install" id="pwa-install" hidden>Install the SQUARGRAPH™ app</button>
-  <button type="button" class="mob-install" id="pwa-notify" hidden>Get Journal alerts</button>
 </div>
-
-<nav id="app-tabbar" aria-label="App navigation">
-  <a href="/" class="tab">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
-    <span>Home</span>
-  </a>
-  <a href="/work/" class="tab">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
-    <span>Work</span>
-  </a>
-  <a href="/project-direction/" class="tab tab-primary">
-    <span class="tab-primary-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-    <span>Start</span>
-  </a>
-  <a href="/intelligence" class="tab">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 8h4"/></svg>
-    <span>Intelligence</span>
-  </a>
-  <button type="button" class="tab" id="tab-more" aria-expanded="false" aria-controls="mob-menu">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
-    <span>More</span>
-  </button>
-</nav>
 
   <main id="main-content">
 <section class="destination-hero"><div class="destination-shell destination-hero-grid"><div><p class="destination-eyebrow">Capabilities</p><h1>Connected capabilities. One accountable direction.</h1><img class="inner-scene inner-scene--intro" src="/assets/images/inner-scenes/129f38949aa1.svg?v=20261111-art" width="440" height="280" alt="" aria-hidden="true" loading="lazy" decoding="async" /></div><div class="destination-hero-copy"><p class="destination-lead">From brand foundation to market visibility, every capability is shaped to strengthen the same perception and business objective.</p><div class="destination-actions"><a class="destination-button" href="/project-direction/" data-sq-event="project_direction_start">Start a Project</a><a class="destination-button destination-button--outline" href="#brand-direction">Explore capabilities</a><a class="destination-button destination-button--outline" href="/services/">Browse services</a></div></div></div></section>

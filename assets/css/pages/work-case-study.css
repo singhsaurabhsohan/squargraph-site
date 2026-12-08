@@ -228,3 +228,6 @@ body[data-page="work-zucero"] .case-related-links a[href="/capabilities/#brand-d
     transition-duration: .01ms !important;
   }
 }
+
+.case-section--dark .case-kicker { color: var(--offwhite); }
+.case-visual figcaption { color: var(--sg-dark-muted); }

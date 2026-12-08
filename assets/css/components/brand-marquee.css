@@ -27,7 +27,7 @@
 
 .brand-marquee-note {
   margin: 0;
-  color: rgba(21, 20, 17, .58);
+  color: var(--textmuted);
   font-size: 12px;
   line-height: 1.55;
   text-align: right;
@@ -111,7 +111,8 @@
   white-space: nowrap;
 }
 
-.brand-marquee-mask:hover .brand-marquee-track {
+.brand-marquee-mask:hover .brand-marquee-track,
+.brand-marquee-mask:focus-within .brand-marquee-track {
   animation-play-state: paused;
 }
 

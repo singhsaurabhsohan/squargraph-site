@@ -1,15 +1,11 @@
 {
-  "name": "SQUARGRAPH™ | Brand strategy, creative and growth studio",
+  "name": "SQUARGRAPH\u2122 | Brand strategy, creative and growth studio",
   "short_name": "SQUARGRAPH",
   "description": "Brand strategy, creative direction and growth systems, with research-led intelligence from New Delhi.",
   "id": "/",
-  "start_url": "/?source=pwa",
+  "start_url": "/",
   "scope": "/",
-  "display": "standalone",
-  "display_override": [
-    "standalone",
-    "minimal-ui"
-  ],
+  "display": "browser",
   "orientation": "any",
   "background_color": "#14231c",
   "theme_color": "#14231c",
@@ -39,56 +35,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "shortcuts": [
-    {
-      "name": "Start a project",
-      "url": "/project-direction/?source=pwa-shortcut",
-      "icons": [
-        {
-          "src": "/assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Brand Growth Audit",
-      "url": "/audit?source=pwa-shortcut",
-      "icons": [
-        {
-          "src": "/assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Work",
-      "url": "/work/?source=pwa-shortcut",
-      "icons": [
-        {
-          "src": "/assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Intelligence",
-      "url": "/intelligence?source=pwa-shortcut",
-      "icons": [
-        {
-          "src": "/assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    }
-  ],
-  "share_target": {
-    "action": "/project-direction/",
-    "method": "GET",
-    "params": {
-      "title": "title",
-      "text": "text",
-      "url": "url"
-    }
-  }
+  ]
 }

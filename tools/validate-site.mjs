@@ -164,29 +164,28 @@ for (const entry of workData.entries || []) {
 }
 
 
-// App shell guards: installable manifest, service worker, offline fallback, tab bar on every page with the shared nav.
+// Website-only presentation and safe retirement of previously installed app shells.
 {
   const manifest = JSON.parse(await readFile(path.join(root, 'manifest.webmanifest'), 'utf8'));
-  if (manifest.display !== 'standalone') errors.push('manifest.webmanifest: display must be standalone');
+  if (manifest.display !== 'browser' || manifest.display_override) errors.push('manifest.webmanifest: legacy installs must open in the browser');
   if (!manifest.start_url || !manifest.scope) errors.push('manifest.webmanifest: start_url and scope required');
   const sizes = new Set((manifest.icons || []).map((icon) => `${icon.sizes}:${icon.purpose}`));
   ['192x192:any', '512x512:any', '512x512:maskable'].forEach((key) => { if (!sizes.has(key)) errors.push(`manifest.webmanifest: missing icon ${key}`); });
   for (const icon of manifest.icons || []) if (!(await exists(icon.src.replace(/^\//, '')))) errors.push(`manifest.webmanifest: icon file missing ${icon.src}`);
   const sw = await readFile(path.join(root, 'sw.js'), 'utf8');
-  if (!sw.includes("'/offline.html'")) errors.push('sw.js: offline fallback not referenced');
-  if (!/BYPASS\s*=.*app\|auth\|admin/.test(sw)) errors.push('sw.js: must bypass /app, /auth and /admin');
-  if (!/request\.method !== 'GET'\) return/.test(sw)) errors.push('sw.js: must ignore non-GET requests (forms, payments)');
+  if (!sw.includes('self.registration.unregister()')) errors.push('sw.js: must retire legacy registrations');
+  if (/addEventListener\(['"]fetch['"]/.test(sw)) errors.push('sw.js: retired worker must not intercept requests');
+  if (!sw.includes("key.startsWith('sq-pwa-')")) errors.push('sw.js: cleanup must only delete this site’s PWA caches');
   for (const file of publicHtml) {
     const relative = path.relative(root, file).replaceAll('\\', '/');
     const html = await readFile(file, 'utf8');
     if (!/id="nav"/.test(html)) continue;
-    if (!html.includes('rel="manifest" href="/manifest.webmanifest"')) errors.push(`${relative}: missing web app manifest link`);
+    if (/rel="manifest"|mobile-web-app-capable|id="(?:app-tabbar|pwa-install|pwa-notify)"/.test(html)) errors.push(`${relative}: legacy app presentation must not return`);
     if (!/viewport-fit=cover/.test(html)) errors.push(`${relative}: viewport lacks viewport-fit=cover`);
-    if (!html.includes('/assets/css/app-shell.css')) errors.push(`${relative}: missing app-shell.css`);
-    if (!/<nav\b[^>]*id="app-tabbar"/.test(html)) errors.push(`${relative}: missing app tab bar`);
-    for (const id of ['app-tabbar', 'mob-menu', 'pwa-install', 'pwa-share']) {
+    if (!html.includes('/assets/css/responsive.css') || html.includes('/assets/css/app-shell.css')) errors.push(`${relative}: must use responsive website styles`);
+    for (const id of ['nav', 'mob-toggle', 'mob-menu', 'mob-close', 'site-share']) {
       const count = (html.match(new RegExp(`id="${id}"`, 'g')) || []).length;
-      if (count > 1) errors.push(`${relative}: duplicate id="${id}" (${count}); the chrome sync must be idempotent`);
+      if (count !== 1) errors.push(`${relative}: expected exactly one id="${id}" (${count}); the chrome sync must be idempotent`);
     }
   }
 }
