@@ -26,7 +26,7 @@
     if (document.querySelector('link[data-brand-marquee-styles]')) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/assets/css/components/brand-marquee.css?v=20260915-4';
+    link.href = '/assets/css/components/brand-marquee.css?v=20261208-logo-fix';
     link.dataset.brandMarqueeStyles = '';
     document.head.appendChild(link);
   }
@@ -40,6 +40,10 @@
       var image = document.createElement('img');
       image.src = brand.src;
       image.alt = isDuplicate ? '' : brand.name;
+      // Keep intrinsic SVG sizes bounded even if the stylesheet cannot load.
+      image.width = 138;
+      image.height = 62;
+      image.style.objectFit = 'contain';
       image.decoding = 'async';
       image.loading = 'lazy';
       image.referrerPolicy = 'no-referrer';
