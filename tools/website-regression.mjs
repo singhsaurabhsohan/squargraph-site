@@ -61,3 +61,21 @@ try {
   await rm(fixture, { recursive: true, force: true });
 }
 console.log('Website regression passed: scoped PWA retirement and idempotent navigation migration.');
+
+// Cloudflare asset exclusions use gitignore semantics: an unanchored
+// components/ rule also removes assets/css/components/ from the deployed site.
+const assetFixture = await mkdtemp(path.join(tmpdir(), 'sq-assets-'));
+try {
+  await copyFile(new URL('../.assetsignore', import.meta.url), path.join(assetFixture, '.gitignore'));
+  execFileSync('git', ['init', '--quiet'], { cwd: assetFixture });
+  const publicAssets = ['assets/css/components/brand-marquee.css', 'assets/css/components.css', 'assets/js/home-previews.js'];
+  const privateSources = ['components/navigation.html.reference', 'workers/site-media.js', 'content/articles/draft.json', 'supabase/config.toml', 'squargraph-app/package.json'];
+  const ignored = new Set(execFileSync('git', ['check-ignore', '--no-index', '--stdin'], {
+    cwd: assetFixture, input: [...publicAssets, ...privateSources].join('\n') + '\n', encoding: 'utf8'
+  }).trim().split('\n'));
+  for (const asset of publicAssets) assert.equal(ignored.has(asset), false, `${asset} must be deployed`);
+  for (const source of privateSources) assert.equal(ignored.has(source), true, `${source} must stay private`);
+} finally {
+  await rm(assetFixture, { recursive: true, force: true });
+}
+console.log('Deployment exclusions passed: public component styles included, internal sources excluded.');
