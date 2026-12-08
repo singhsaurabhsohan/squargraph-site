@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-07
+
+### Fixed
+
+- Restored a responsive public website on mobile and tablet: removed bottom tabs, install prompts, app transitions, pull-to-refresh and background page warming. Legacy service workers now unregister and clean up only SQUARGRAPH PWA caches.
+- Added a shared, scrollable header menu through 1200px, with a keyboard-accessible close control, focus containment and scroll restoration when switching to desktop.
+- Corrected portfolio image cropping and the tablet Audit form grid; mobile and tablet forms now scroll with the document.
+- Improved accessible naming, reduced-motion scrolling, brand-strip keyboard access and contrast, and keyboard access to article comparison tables.
+- Made shared navigation synchronization idempotent with nested menu content; added regression coverage and excluded internal source directories from static deployment.
+- Public routes and subdomain app destinations are unchanged.
+
 ## 2026-12-01
 
 ### Added

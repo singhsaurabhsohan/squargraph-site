@@ -8,10 +8,11 @@
     "architecture": "node tools/audit-final-architecture.mjs",
     "social": "node tools/audit-social-metadata.mjs",
     "security": "node tools/security-regression.mjs",
-    "qa": "npm run validate && npm run architecture && npm run social && npm run security && npm run articles && npm run push",
+    "qa": "npm run validate && npm run architecture && npm run social && npm run security && npm run articles && npm run push && npm run website",
     "test": "npm run qa",
     "articles": "node tools/build-articles.mjs --check && node tools/articles-regression.mjs && node tools/journal-regression.mjs",
     "articles:build": "node tools/build-articles.mjs",
-    "push": "node tools/push-worker-regression.mjs"
+    "push": "node tools/push-worker-regression.mjs",
+    "website": "node tools/website-regression.mjs"
   }
 }

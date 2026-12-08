@@ -76,6 +76,9 @@
     head.appendChild(make('p', 'brand-marquee-note', 'Across SQUARGRAPH™ engagements and founder-led professional experience.'));
 
     var mask = make('div', 'brand-marquee-mask');
+    mask.tabIndex = 0;
+    mask.setAttribute('role', 'region');
+    mask.setAttribute('aria-label', 'Brands we have worked with');
     var track = make('div', 'brand-marquee-track');
     track.appendChild(brandGroup(false));
     track.appendChild(brandGroup(true));

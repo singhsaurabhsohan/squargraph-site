@@ -39,26 +39,36 @@ function renderNav(current) {
   return navReference.replace(/\{\{([A-Z_]+)\}\}/g, (_, token) => token === current ? ' aria-current="page"' : '');
 }
 
-const APP_CSS_LINK = '<link rel="stylesheet" href="/assets/css/app-shell.css?v=20261130-app" />';
-const APP_HEAD_TAGS = [
-  '<link rel="manifest" href="/manifest.webmanifest" />',
-  '<meta name="mobile-web-app-capable" content="yes" />',
-  '<meta name="apple-mobile-web-app-capable" content="yes" />',
-  '<meta name="apple-mobile-web-app-title" content="SQUARGRAPH" />',
-  '<meta name="apple-mobile-web-app-status-bar-style" content="default" />'
-];
-
-// Makes every page with the shared nav installable and app-like. Idempotent.
-function ensureAppHead(html) {
+// Retire the installed-app presentation and keep a single shared responsive stylesheet.
+function ensureWebsiteHead(html) {
   if (!/<nav\b[^>]*id="nav"/i.test(html) || !/<\/head>/i.test(html)) return html;
-  html = html.replace(/(<meta\s+name="viewport"\s+content="width=device-width,\s*initial-scale=1(?:\.0)?)("\s*\/?>)/i, '$1, viewport-fit=cover$2');
-  const missing = APP_HEAD_TAGS.filter((tag) => !html.includes(tag.slice(0, tag.indexOf(' />'))));
-  if (missing.length) html = html.replace(/<\/head>/i, `  ${missing.join('\n  ')}\n</head>`);
-  if (!html.includes('/assets/css/app-shell.css')) {
-    if (/(<link[^>]*site-refresh\.css[^>]*>)/i.test(html)) html = html.replace(/(<link[^>]*site-refresh\.css[^>]*>)/i, `$1\n  ${APP_CSS_LINK}`);
-    else html = html.replace(/<\/head>/i, `  ${APP_CSS_LINK}\n</head>`);
+  html = html.replace(/^[ \t]*<link[^>]*(?:rel="manifest"|href="[^\"]*app-shell\.css)[^>]*>\r?\n?/gmi, '');
+  html = html.replace(/^[ \t]*<meta[^>]*name="(?:mobile-web-app-capable|apple-mobile-web-app-[^\"]+)"[^>]*>\r?\n?/gmi, '');
+  if (!html.includes('/assets/css/responsive.css')) {
+    html = html.replace(/<\/head>/i, '  <link rel="stylesheet" href="/assets/css/responsive.css?v=20261207" />\n</head>');
   }
+  html = html.replace(/assets\/js\/core\.js\?[^"\s]+/g, 'assets/js/core.js?v=20261207');
   return html;
+}
+
+// Match the whole menu, including nested quick-action containers. A non-greedy
+// div regex leaves orphaned buttons and closing tags on the second sync.
+function replaceNavigation(html, navigation) {
+  const start = html.search(/<nav\b[^>]*id="nav"/i);
+  const menu = /<div\b[^>]*id="mob-menu"[^>]*>/i.exec(html.slice(start));
+  if (start < 0 || !menu) return html;
+  const menuStart = start + menu.index;
+  const tags = /<\/?div\b[^>]*>/gi;
+  tags.lastIndex = menuStart;
+  let depth = 0, end = 0, match;
+  while ((match = tags.exec(html))) {
+    depth += /^<\//.test(match[0]) ? -1 : 1;
+    if (depth === 0) { end = tags.lastIndex; break; }
+  }
+  if (!end) throw new Error('Unclosed mobile menu');
+  const oldTabs = /^\s*<nav\b[^>]*id="app-tabbar"[^>]*>[\s\S]*?<\/nav>/i.exec(html.slice(end));
+  if (oldTabs) end += oldTabs[0].length;
+  return html.slice(0, start) + navigation + html.slice(end);
 }
 
 const replacements = [
@@ -85,7 +95,7 @@ for (const file of await collect(root)) {
   }
 
   if (/<nav\b[^>]*id="nav"/i.test(html) && /<div\b[^>]*id="mob-menu"/i.test(html)) {
-    html = html.replace(/<nav\b[^>]*id="nav"[^>]*>[\s\S]*?<\/nav>\s*(?:<!--[\s\S]*?-->\s*)?<div\b[^>]*id="mob-menu"[^>]*>(?:[\s\S]*?<\/div>\s*<nav\b[^>]*id="app-tabbar"[^>]*>[\s\S]*?<\/nav>|[\s\S]*?<\/div>)/i, renderNav(currentFor(relative)).trim());
+    html = replaceNavigation(html, renderNav(currentFor(relative)).trim());
   }
   if (relative.replaceAll('\\', '/') === '404.html' && !/<nav\b[^>]*id="nav"/i.test(html)) {
     html = html.replace(/\s*<a href="\/" class="brand"[\s\S]*?<\/a>/i, '');
@@ -97,7 +107,7 @@ for (const file of await collect(root)) {
   }
   html = html.replace(/\s*<meta\s+name="keywords"[^>]*\/?>\s*/gi, '\n');
   replacements.forEach(([pattern, value]) => { html = html.replace(pattern, value); });
-  html = ensureAppHead(html);
+  html = ensureWebsiteHead(html);
 
   if (html !== original) {
     await writeFile(file, html, 'utf8');

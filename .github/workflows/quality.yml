@@ -58,3 +58,6 @@ jobs:
 
       - name: Verify conditional ratings
         run: node tools/ratings-regression.mjs
+
+      - name: Verify website navigation and PWA retirement
+        run: node tools/website-regression.mjs

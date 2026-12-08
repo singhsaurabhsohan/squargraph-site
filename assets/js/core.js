@@ -124,34 +124,44 @@ window.SQ.initNav = function () {
   var nav = document.getElementById('nav');
   var mobToggle = document.getElementById('mob-toggle');
   var mobMenu = document.getElementById('mob-menu');
-  var tabMore = document.getElementById('tab-more');
+  var menuClose = document.getElementById('mob-close');
+  var savedOverflow = '';
+  var inertElements = [];
+  var desktopQuery = window.matchMedia('(min-width: 1201px)');
   var menuOpen = false;
   var lastFocused = null;
   if (!nav || !mobToggle || !mobMenu) return;
 
   function focusableItems() {
-    return Array.prototype.slice.call(mobMenu.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'));
+    return Array.prototype.slice.call(mobMenu.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')).filter(function (el) { return !el.hidden && el.getClientRects().length > 0; });
   }
   function setMenu(open, restoreFocus) {
+    if (open === menuOpen) return;
     menuOpen = open;
     nav.classList.toggle('menu-open', menuOpen);
     mobToggle.classList.toggle('open', menuOpen);
     mobToggle.setAttribute('aria-expanded', String(menuOpen));
     mobToggle.setAttribute('aria-label', menuOpen ? 'Close navigation menu' : 'Open navigation menu');
-    if (tabMore) tabMore.setAttribute('aria-expanded', String(menuOpen));
     mobMenu.classList.toggle('open', menuOpen);
     mobMenu.setAttribute('aria-hidden', String(!menuOpen));
     if (menuOpen) {
       lastFocused = document.activeElement;
+      savedOverflow = document.body.style.overflow;
+      inertElements = Array.prototype.filter.call(document.body.children, function (el) {
+        return el !== nav && el !== mobMenu && !el.contains(nav) && !el.contains(mobMenu) && !el.inert && !/^(SCRIPT|STYLE|LINK)$/.test(el.tagName);
+      });
+      inertElements.forEach(function (el) { el.inert = true; });
       mobMenu.removeAttribute('inert');
       var first = focusableItems()[0];
-      if (first) window.setTimeout(function () { first.focus(); }, 0);
+      if (first) window.setTimeout(function () { if (menuOpen) first.focus(); }, 0);
     } else {
+      inertElements.forEach(function (el) { el.inert = false; });
+      inertElements = [];
       mobMenu.classList.remove('pointer-open');
       mobMenu.setAttribute('inert', '');
       if (restoreFocus !== false && lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
     }
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    document.body.style.overflow = menuOpen ? 'hidden' : savedOverflow;
   }
 
   function syncNavBackground() { nav.classList.toggle('scrolled', window.scrollY > 60); }
@@ -162,7 +172,8 @@ window.SQ.initNav = function () {
   mobToggle.addEventListener('pointerdown', function () { mobMenu.classList.add('pointer-open'); });
   mobToggle.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') mobMenu.classList.remove('pointer-open'); });
   mobToggle.addEventListener('click', function () { setMenu(!menuOpen, true); });
-  if (tabMore) tabMore.addEventListener('click', function () { setMenu(!menuOpen, true); });
+  if (menuClose) menuClose.addEventListener('click', function () { setMenu(false, true); });
+  desktopQuery.addEventListener('change', function (event) { if (event.matches && menuOpen) setMenu(false, false); });
   window.closeMob = function (restoreFocus) { setMenu(false, restoreFocus); };
 
   mobMenu.addEventListener('keydown', function (e) {
@@ -184,7 +195,7 @@ window.SQ.initNav = function () {
   }, { passive: true });
   mobMenu.addEventListener('touchend', function () { mobMenu.querySelectorAll('a').forEach(function (a) { a.classList.remove('finger-active'); }); }, { passive: true });
   document.addEventListener('click', function (e) {
-    if (menuOpen && !mobMenu.contains(e.target) && !mobToggle.contains(e.target) && !(tabMore && tabMore.contains(e.target))) window.closeMob();
+    if (menuOpen && !mobMenu.contains(e.target) && !mobToggle.contains(e.target)) window.closeMob();
   });
 };
 
@@ -285,47 +296,24 @@ document.addEventListener('DOMContentLoaded', function () {
   window.SQ.initAuditSubmitBridge();
 });
 
-/* App shell: service worker, install prompt, and keyboard-aware tab bar */
-window.SQ.initAppShell = function () {
-  var secure = window.location.protocol === 'https:' || window.location.hostname === 'localhost';
-  if ('serviceWorker' in navigator && secure) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+/* Retire only this site's legacy PWA; never unregister unrelated applications. */
+window.SQ.retireAppShell = function () {
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.getRegistrations().then(function (registrations) {
+    return Promise.all(registrations.filter(function (registration) {
+      var worker = registration.active || registration.waiting || registration.installing;
+      return worker && new URL(worker.scriptURL).origin === location.origin && new URL(worker.scriptURL).pathname === '/sw.js';
+    }).map(function (registration) { return registration.unregister(); }));
+  }).then(function () {
+    if (!('caches' in window)) return;
+    return caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (key) { return key.indexOf('sq-pwa-') === 0; }).map(function (key) { return caches.delete(key); }));
     });
-  }
-
-  var installButton = document.getElementById('pwa-install');
-  var deferredPrompt = null;
-  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
-  if (installButton && !standalone) {
-    window.addEventListener('beforeinstallprompt', function (event) {
-      event.preventDefault();
-      deferredPrompt = event;
-      installButton.hidden = false;
-    });
-    installButton.addEventListener('click', function () {
-      if (!deferredPrompt) return;
-      deferredPrompt.prompt();
-      deferredPrompt.userChoice.then(function () { deferredPrompt = null; installButton.hidden = true; });
-    });
-    window.addEventListener('appinstalled', function () { installButton.hidden = true; });
-  }
-
-  function isTextEntry(el) {
-    return !!el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) && !/^(checkbox|radio|button|submit|range|file)$/.test(el.type || '');
-  }
-  document.addEventListener('focusin', function (e) { if (isTextEntry(e.target)) document.body.classList.add('sq-kbd'); });
-  document.addEventListener('focusout', function () { document.body.classList.remove('sq-kbd'); });
+  }).catch(function () {});
 };
 
-document.addEventListener('DOMContentLoaded', function () { window.SQ.initAppShell(); });
-
-/* App behaviours: share, shared-in content, warm cache, pull-to-refresh, journal alerts */
-window.SQ.initAppFeatures = function () {
-  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
-
-  // Share this page (native sheet, clipboard fallback)
-  var shareButton = document.getElementById('pwa-share');
+window.SQ.initWebsiteActions = function () {
+  var shareButton = document.getElementById('site-share');
   if (shareButton) {
     shareButton.addEventListener('click', function () {
       var data = { title: document.title, url: window.location.href.split('#')[0] };
@@ -334,93 +322,21 @@ window.SQ.initAppFeatures = function () {
         navigator.clipboard.writeText(data.url).then(function () {
           shareButton.textContent = 'Link copied';
           setTimeout(function () { shareButton.textContent = 'Share'; }, 2000);
-        }).catch(function () {});
+        }).catch(function () { shareButton.textContent = 'Copy the address to share'; });
+      } else {
+        shareButton.textContent = 'Copy the address to share';
       }
     });
   }
-
-  // Content shared into the installed app lands in the project brief
   var goal = document.getElementById('project-goal');
   if (goal && !goal.value) {
     var q = new URLSearchParams(window.location.search);
     var shared = [q.get('title'), q.get('text'), q.get('url')].filter(Boolean).join('\n').slice(0, 1500);
     if (shared) goal.value = shared;
   }
-
-  // Warm the cache for key pages so they open offline
-  var saveData = navigator.connection && navigator.connection.saveData;
-  if ('serviceWorker' in navigator && !saveData) {
-    var warm = function () {
-      navigator.serviceWorker.ready.then(function (reg) {
-        if (reg.active) reg.active.postMessage({ type: 'warm', urls: ['/', '/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/project-direction/', '/audit'] });
-      }).catch(function () {});
-    };
-    if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 8000 }); else setTimeout(warm, 4000);
-  }
-
-  // Pull to refresh (installed app only; the browser provides its own otherwise)
-  if (standalone && window.matchMedia('(pointer: coarse)').matches) {
-    var startY = null, pulled = 0, bar = null;
-    var blocked = function (el) { return !!(el && el.closest && el.closest('#mob-menu, #ai-chat-panel, textarea, [role="dialog"], .modal-overlay')); };
-    document.addEventListener('touchstart', function (e) {
-      startY = (window.scrollY <= 0 && !blocked(e.target) && e.touches.length === 1) ? e.touches[0].clientY : null;
-      pulled = 0;
-    }, { passive: true });
-    document.addEventListener('touchmove', function (e) {
-      if (startY === null) return;
-      pulled = e.touches[0].clientY - startY;
-      if (pulled <= 8 || window.scrollY > 0) { if (bar) bar.style.opacity = '0'; return; }
-      if (!bar) { bar = document.createElement('div'); bar.className = 'sq-ptr'; bar.setAttribute('aria-hidden', 'true'); bar.textContent = 'Pull to refresh'; document.body.appendChild(bar); }
-      bar.style.opacity = '1';
-      bar.style.transform = 'translateY(' + Math.min(pulled, 110) / 2 + 'px)';
-      bar.textContent = pulled > 90 ? 'Release to refresh' : 'Pull to refresh';
-    }, { passive: true });
-    document.addEventListener('touchend', function () {
-      var refresh = startY !== null && pulled > 90 && window.scrollY <= 0;
-      startY = null;
-      if (bar) { bar.style.opacity = '0'; bar.style.transform = 'translateY(0)'; }
-      if (refresh) window.location.reload();
-    }, { passive: true });
-  }
-
-  // Journal alerts (hidden until a push endpoint and public key are configured)
-  var cfg = window.SQ.config || {};
-  var notify = document.getElementById('pwa-notify');
-  var isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  if (notify && cfg.pushEndpoint && cfg.pushPublicKey && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window && (!isIos || standalone)) {
-    var toBytes = function (b64) {
-      var pad = '='.repeat((4 - b64.length % 4) % 4);
-      var raw = atob((b64 + pad).replace(/-/g, '+').replace(/_/g, '/'));
-      return Uint8Array.from(raw, function (c) { return c.charCodeAt(0); });
-    };
-    var label = function (on) { notify.textContent = on ? 'Turn off Journal alerts' : 'Get Journal alerts'; };
-    navigator.serviceWorker.ready.then(function (reg) {
-      return reg.pushManager.getSubscription().then(function (sub) {
-        notify.hidden = Notification.permission === 'denied';
-        label(!!sub);
-        notify.addEventListener('click', function () {
-          reg.pushManager.getSubscription().then(function (current) {
-            if (current) {
-              var gone = current.toJSON();
-              return current.unsubscribe().then(function () {
-                fetch(cfg.pushEndpoint + '/unsubscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: gone.endpoint }) }).catch(function () {});
-                label(false);
-              });
-            }
-            return Notification.requestPermission().then(function (perm) {
-              if (perm !== 'granted') { notify.hidden = perm === 'denied'; return null; }
-              return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: toBytes(cfg.pushPublicKey) }).then(function (sub) {
-                return fetch(cfg.pushEndpoint + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sub.toJSON()) }).then(function (res) {
-                  if (!res.ok) { sub.unsubscribe(); throw new Error('subscribe failed'); }
-                  label(true);
-                });
-              });
-            });
-          }).catch(function () { notify.textContent = 'Could not update alerts'; });
-        });
-      });
-    }).catch(function () {});
-  }
 };
 
-document.addEventListener('DOMContentLoaded', function () { window.SQ.initAppFeatures(); });
+document.addEventListener('DOMContentLoaded', function () {
+  window.SQ.retireAppShell();
+  window.SQ.initWebsiteActions();
+});

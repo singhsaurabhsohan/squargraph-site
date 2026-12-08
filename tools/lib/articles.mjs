@@ -138,7 +138,7 @@ function renderBlock(b) {
     case 'ul': return `<ul>${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>`;
     case 'ol': return `<ol>${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ol>`;
     case 'callout': return `<div class="article-callout"><p><strong>${inline(b.label)}</strong> ${inline(b.text)}</p></div>`;
-    case 'table': return `<div class="article-table"><table>${b.caption ? `<caption>${inline(b.caption)}</caption>` : ''}<thead><tr>${b.head.map((h) => `<th scope="col">${inline(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    case 'table': return `<div class="article-table" role="region" aria-label="${esc(b.caption || 'Comparison table')}" tabindex="0"><table>${b.caption ? `<caption>${inline(b.caption)}</caption>` : ''}<thead><tr>${b.head.map((h) => `<th scope="col">${inline(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     default: throw new Error(`unknown block type ${b.type}`);
   }
 }
