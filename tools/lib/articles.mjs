@@ -62,6 +62,12 @@ export async function validateArticle(a, { now = new Date(), allSlugs = new Set(
     else if (!(await exists(path.join(root, a.image)))) err(`image file not found: ${a.image}`);
     if (!a.imageAlt || a.imageAlt.length < 20) err('imageAlt (a real description of the image, 20+ characters) is required with image');
   }
+  for (const b of Array.isArray(a.body) ? a.body : []) {
+    if (b.type !== 'figure') continue;
+    if (!/^\/assets\/images\/journal\/[a-z0-9-]+\.(webp|png|jpg)$/.test(b.src || '')) err('figure src must be a file under /assets/images/journal/');
+    else if (!(await exists(path.join(root, b.src)))) err(`figure file not found: ${b.src}`);
+    if (!b.alt || b.alt.length < 20) err('figure alt (20+ characters) is required');
+  }
   if (!a.shortAnswer) err('shortAnswer (opening that answers the reader question) is required');
   if (!Array.isArray(a.body) || a.body.length < 3) err('body needs at least 3 blocks');
   if (!a.methodology) err('methodology is required');
@@ -145,6 +151,7 @@ function renderBlock(b) {
     case 'ol': return `<ol>${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ol>`;
     case 'callout': return `<div class="article-callout"><p><strong>${inline(b.label)}</strong> ${inline(b.text)}</p></div>`;
     case 'table': return `<div class="article-table" role="region" aria-label="${esc(b.caption || 'Comparison table')}" tabindex="0"><table>${b.caption ? `<caption>${inline(b.caption)}</caption>` : ''}<thead><tr>${b.head.map((h) => `<th scope="col">${inline(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    case 'figure': return `<figure class="article-figure" style="margin:8px 0 28px"><img src="${esc(b.src)}" width="${b.width || 1600}" height="${b.height || 900}" alt="${esc(b.alt)}" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px" />${b.caption ? `<figcaption style="font-size:13px;color:var(--textsecondary);padding-top:8px">${inline(b.caption)}</figcaption>` : ''}</figure>`;
     default: throw new Error(`unknown block type ${b.type}`);
   }
 }
