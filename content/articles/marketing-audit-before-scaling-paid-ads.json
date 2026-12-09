@@ -4,12 +4,12 @@
   "pillar": "Journal",
   "title": "What to Audit Before You Scale Paid Ads",
   "description": "A pre-scaling checklist built from official Google and Meta documentation: tracking, learning phases, landing pages, attribution limits and brand fundamentals.",
-  "shortAnswer": "Before raising ad spend, check that the platforms are counting the right actions, that you know what each platform's own documentation says about learning periods, that the landing page is clear, and that you understand how attribution settings change reported results [S1][S3][S5][S7][S9]. If all of that holds and results are still weak, the constraint may sit in positioning and messaging rather than in the ad account. The order of this checklist and that last framing are SQUARGRAPH's editorial proposal, not something the platforms prescribe.",
+  "shortAnswer": "Before raising ad spend, check that the platforms are counting the right actions, that you know what each platform's own documentation says about learning periods, that the landing page is clear, and that you understand how attribution settings change reported results [S1][S3][S5][S7][S9]. If all of that holds and results are still weak, the constraint may sit in positioning and messaging rather than in the ad account. The order of this checklist and that last framing are SQUARGRAPH™'s editorial proposal, not something the platforms prescribe.",
   "body": [
     {
       "type": "callout",
       "label": "Editorial proposal.",
-      "text": "The checklist order below, and the idea that brand fundamentals can be the real bottleneck, are SQUARGRAPH's own framing. The platform pages cited describe how their tools work. None of them says this is the order to follow, and none promises any result from following it."
+      "text": "The checklist order below, and the idea that brand fundamentals can be the real bottleneck, are SQUARGRAPH™'s own framing. The platform pages cited describe how their tools work. None of them says this is the order to follow, and none promises any result from following it."
     },
     {
       "type": "h2",
@@ -70,7 +70,7 @@
     },
     {
       "type": "p",
-      "text": "If tracking is sound, the learning periods are respected and the landing page is clear, but the cost of winning customers stays high, the cause may be upstream: unclear positioning, weak differentiation or messaging that does not explain why the brand over the alternatives. That is SQUARGRAPH's editorial hypothesis, and it is not proven by any source here. The platforms measure responses to ads. They do not diagnose why a market finds a brand unremarkable."
+      "text": "If tracking is sound, the learning periods are respected and the landing page is clear, but the cost of winning customers stays high, the cause may be upstream: unclear positioning, weak differentiation or messaging that does not explain why the brand over the alternatives. That is SQUARGRAPH™'s editorial hypothesis, and it is not proven by any source here. The platforms measure responses to ads. They do not diagnose why a market finds a brand unremarkable."
     },
     {
       "type": "p",
@@ -78,7 +78,7 @@
     },
     {
       "type": "table",
-      "caption": "SQUARGRAPH's proposed pre-scaling checklist. Order is our editorial proposal; the source column shows where each underlying statement comes from.",
+      "caption": "SQUARGRAPH™'s proposed pre-scaling checklist. Order is our editorial proposal; the source column shows where each underlying statement comes from.",
       "head": [
         "Step",
         "Question to answer",
@@ -114,11 +114,11 @@
     },
     {
       "type": "h2",
-      "text": "Where SQUARGRAPH's audit fits, and where it does not"
+      "text": "Where SQUARGRAPH™'s audit fits, and where it does not"
     },
     {
       "type": "p",
-      "text": "SQUARGRAPH's [Brand Growth Audit](/audit) page describes a structured audit of positioning, digital presence and competitive standing, with a brand positioning assessment, competitor benchmarking, a brand communication review, a digital experience audit covering website UX, mobile performance, conversion structure and SEO signals, and an executive report. The page says every audit is reviewed by the founder, and that its AI-assisted outputs are directional guidance, not definitive conclusions. It does not say it audits ad accounts, pixels or conversion tracking, so steps 1, 2 and 4 above need a person with access to your ad platforms. The audit is relevant mainly to steps 3 and 5."
+      "text": "SQUARGRAPH™'s [Brand Growth Audit](/audit) page describes a structured audit of positioning, digital presence and competitive standing, with a brand positioning assessment, competitor benchmarking, a brand communication review, a digital experience audit covering website UX, mobile performance, conversion structure and SEO signals, and an executive report. The page says every audit is reviewed by the founder, and that its AI-assisted outputs are directional guidance, not definitive conclusions. It does not say it audits ad accounts, pixels or conversion tracking, so steps 1, 2 and 4 above need a person with access to your ad platforms. The audit is relevant mainly to steps 3 and 5."
     },
     {
       "type": "h2",
@@ -136,7 +136,7 @@
     }
   ],
   "methodology": "On 8 and 9 December 2026 we looked for official Google Ads and Meta documentation on conversion measurement, enhanced conversions, the Conversions API, learning periods, attribution and landing page experience, plus one independent practitioner source on Meta attribution and one industry-body page on brand versus short-term effectiveness. We opened ten pages [S1][S2][S3][S4][S5][S6][S7][S8][S9][S10] through an automated fetcher, quoted only wording it returned verbatim, re-checking each quote against the fetched text on 9 December 2026, and left out any claim a page did not support. Meta Business Help pages on the learning phase returned no readable text and were dropped. The checklist order and the brand-bottleneck framing are editorial and are labelled as such. We did not test any ad account.",
-  "disclosure": "SQUARGRAPH sells a Brand Growth Audit and marketing and brand services, so it has a commercial interest in readers concluding that brand fundamentals deserve attention before scaling spend. No platform or publisher named here paid for or reviewed this article. SQUARGRAPH's audit is described only as its own page states it, and no price is given. Sources were last read on 9 December 2026 and may have changed since.",
+  "disclosure": "SQUARGRAPH™ sells a Brand Growth Audit and marketing and brand services, so it has a commercial interest in readers concluding that brand fundamentals deserve attention before scaling spend. No platform or publisher named here paid for or reviewed this article. SQUARGRAPH™'s audit is described only as its own page states it, and no price is given. Sources were last read on 9 December 2026 and may have changed since.",
   "author": {
     "name": "Saurabh Sohan Singh",
     "url": "/saurabh-sohan-singh",
@@ -230,7 +230,7 @@
   ],
   "cta": {
     "heading": "If brand fundamentals may be your bottleneck",
-    "text": "SQUARGRAPH's Brand Growth Audit is a structured review of positioning, digital presence and competitive standing.",
+    "text": "SQUARGRAPH™'s Brand Growth Audit is a structured review of positioning, digital presence and competitive standing.",
     "label": "See the Brand Growth Audit",
     "href": "/audit"
   },

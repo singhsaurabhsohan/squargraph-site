@@ -137,3 +137,5 @@
   .np-contribute-btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .np-front a, .np-sections a { transition: none; } }
+
+.np-tm { font-size: 0.18em; vertical-align: top; position: relative; top: 0.5em; margin-left: 0.04em; font-weight: 500; }
