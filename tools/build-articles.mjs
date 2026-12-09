@@ -38,14 +38,15 @@ const published = selectPublished(loaded);
 const paths = {
   index: path.join(root, 'assets', 'data', 'articles-index.json'),
   blog: path.join(root, 'blog.html'),
-  sitemap: path.join(root, 'sitemap.xml')
+  sitemap: path.join(root, 'sitemap.xml'),
+  intelligence: path.join(root, 'intelligence.html')
 };
 const read = async (p) => readFile(p, 'utf8').catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
 const pagePath = (slug) => path.join(root, 'blog', `${slug}.html`);
 
 let outputs;
 try {
-  outputs = computeOutputs({ published, blogHtml: await readFile(paths.blog, 'utf8'), sitemapXml: await readFile(paths.sitemap, 'utf8') });
+  outputs = computeOutputs({ published, blogHtml: await readFile(paths.blog, 'utf8'), sitemapXml: await readFile(paths.sitemap, 'utf8'), intelligenceHtml: await readFile(paths.intelligence, 'utf8') });
 } catch (e) { console.error(`error: ${e.message}`); process.exit(1); }
 const pages = new Map();
 for (const a of published) pages.set(a.slug, stampGenerated(await renderArticle(a)));
@@ -64,6 +65,7 @@ if (flag('--check')) {
   const drift = [];
   if ((await read(paths.index)) !== outputs.index) drift.push('assets/data/articles-index.json is out of date');
   if ((await read(paths.blog)) !== outputs.blogHtml) drift.push('blog.html Journal blocks are out of date');
+  if ((await read(paths.intelligence)) !== outputs.intelligenceHtml) drift.push('intelligence.html Journal front page is out of date');
   if ((await read(paths.sitemap)) !== outputs.sitemapXml) drift.push('sitemap.xml Journal block is out of date');
   for (const [slug, html] of pages) if ((await read(pagePath(slug))) !== html) drift.push(`blog/${slug}.html is missing or out of date`);
   for (const slug of stale) drift.push(`blog/${slug}.html exists but the article is not published`);
@@ -79,4 +81,5 @@ await mkdir(path.dirname(paths.index), { recursive: true });
 await writeFile(paths.index, outputs.index);
 await writeFile(paths.blog, outputs.blogHtml);
 await writeFile(paths.sitemap, outputs.sitemapXml);
+await writeFile(paths.intelligence, outputs.intelligenceHtml);
 console.log(`Built ${published.length} published article(s)${stale.length + orphans.length ? `, removed ${stale.length + orphans.length} stale page(s)` : ''}. Drafts and review items were not written to the site.`);

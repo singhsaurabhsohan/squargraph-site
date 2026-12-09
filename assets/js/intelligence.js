@@ -373,3 +373,12 @@
     return dateStr;
   }
 })();
+
+/* Dateline: today's date in India, set on load so the static page never shows a stale date */
+document.addEventListener("DOMContentLoaded", function () {
+  var el = document.getElementById("np-date");
+  if (!el) return;
+  try {
+    el.textContent = new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
+  } catch (e) { /* keep static text */ }
+});

@@ -175,5 +175,7 @@
   "editorNotes": [
     "Resolved 2026-12-01: GST wording, Bumblebee rate-card claim, multi-location tier, 'conflict' wording and metadata-only dates were corrected after re-reading every source.",
     "Still open: add a cover image (image/imageAlt) or accept the default Journal social image."
-  ]
+  ],
+  "image": "/assets/images/journal/branding-costs-india-published-price-guides.webp",
+  "imageAlt": "Bar chart of the strategy-plus-identity price ranges published by three agencies: 30th Feb 5 to 15+ lakh, Akkenna 1.5 to 6 lakh, The Bumblebee 3 to 5 lakh"
 }

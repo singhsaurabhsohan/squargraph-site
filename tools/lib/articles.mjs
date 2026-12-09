@@ -30,6 +30,7 @@ function strings(value, out = []) {
   return out;
 }
 
+export const absoluteUrl = (u) => (/^https?:\/\//.test(u) ? u : `https://squargraph.com${u}`);
 async function exists(p) { try { await access(p); return true; } catch { return false; } }
 
 export async function routeExists(href) {
@@ -56,6 +57,11 @@ export async function validateArticle(a, { now = new Date(), allSlugs = new Set(
   if (!PILLARS.includes(a.pillar)) err(`pillar must be one of ${PILLARS.join(', ')}`);
   if (!a.title || a.title.length > 70) err('title required, max 70 characters');
   if (!a.description || a.description.length < 70 || a.description.length > 170) err('description must be 70-170 characters');
+  if (a.image) {
+    if (!/^\/assets\/images\/journal\/[a-z0-9-]+\.(webp|png|jpg)$/.test(a.image)) err('image must be a file under /assets/images/journal/');
+    else if (!(await exists(path.join(root, a.image)))) err(`image file not found: ${a.image}`);
+    if (!a.imageAlt || a.imageAlt.length < 20) err('imageAlt (a real description of the image, 20+ characters) is required with image');
+  }
   if (!a.shortAnswer) err('shortAnswer (opening that answers the reader question) is required');
   if (!Array.isArray(a.body) || a.body.length < 3) err('body needs at least 3 blocks');
   if (!a.methodology) err('methodology is required');
@@ -153,7 +159,7 @@ export async function renderArticle(a, { preview = false } = {}) {
   const [pre, rest] = tpl.split('<main class="article-body">');
   const post = rest.split('</main>').slice(1).join('</main>');
   const url = `https://squargraph.com/blog/${a.slug}`;
-  const image = a.image || 'https://squargraph.com/assets/images/social/og-v20260720/og-blog-v20260720.webp';
+  const image = 'https://squargraph.com/assets/images/social/og-v20260720/og-blog-v20260720.webp';
   const imageAlt = a.imageAlt || 'SQUARGRAPH™ Journal article';
   const robots = preview || a.status !== 'published' ? 'noindex, nofollow' : 'index, follow';
   const title = `${a.title} | SQUARGRAPH™`;
@@ -195,6 +201,7 @@ export async function renderArticle(a, { preview = false } = {}) {
   <span class="eyebrow">${esc(a.pillar)}</span>
   <h1>${esc(a.title)}</h1>
   <p class="article-byline">Written by <a href="${esc(a.author.url)}">${esc(a.author.name)}</a>${a.author.role ? `, ${esc(a.author.role)}` : ''}. ${dates}</p>
+  ${a.image ? `<figure class="article-cover" style="margin:24px 0 8px"><img src="${esc(a.image)}" width="1600" height="900" alt="${esc(a.imageAlt)}" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px" /></figure>` : ''}
   <div class="article-short"><p>${inline(a.shortAnswer)}</p></div>
   ${a.body.map(renderBlock).join('\n  ')}
   <h2>How this was researched</h2>

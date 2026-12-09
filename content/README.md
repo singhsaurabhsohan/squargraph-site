@@ -25,3 +25,14 @@ Sources older than 120 days warn; older than 180 days block publication.
 - Repository setting needed once: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 
 Current schedule: 2026-12-01 branding costs guide (live), 2026-12-08 agency types comparison, 2026-12-15 brand vs performance budgets.
+
+## Scheduled queue (as of 2026-12-09)
+
+| Date | Article |
+| --- | --- |
+| 2026-12-15 | Brand vs performance marketing: Indian startup budget |
+| 2026-12-22 | How to read directories when shortlisting a Delhi NCR branding agency |
+| 2026-12-29 | How to evaluate a brand beyond its logo |
+| 2027-01-05 | Marketing audit before scaling paid ads |
+
+Set `image` (under `/assets/images/journal/`) and `imageAlt` on each article. The Intelligence front page rebuilds from `node tools/build-articles.mjs`.
