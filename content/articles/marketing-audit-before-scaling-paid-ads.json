@@ -1,0 +1,248 @@
+{
+  "slug": "marketing-audit-before-scaling-paid-ads",
+  "status": "published",
+  "pillar": "Journal",
+  "title": "What to Audit Before You Scale Paid Ads",
+  "description": "A pre-scaling checklist built from official Google and Meta documentation: tracking, learning phases, landing pages, attribution limits and brand fundamentals.",
+  "shortAnswer": "Before raising ad spend, check that the platforms are counting the right actions, that you know what each platform's own documentation says about learning periods, that the landing page is clear, and that you understand how attribution settings change reported results [S1][S3][S5][S7][S9]. If all of that holds and results are still weak, the constraint may sit in positioning and messaging rather than in the ad account. The order of this checklist and that last framing are SQUARGRAPH's editorial proposal, not something the platforms prescribe.",
+  "body": [
+    {
+      "type": "callout",
+      "label": "Editorial proposal.",
+      "text": "The checklist order below, and the idea that brand fundamentals can be the real bottleneck, are SQUARGRAPH's own framing. The platform pages cited describe how their tools work. None of them says this is the order to follow, and none promises any result from following it."
+    },
+    {
+      "type": "h2",
+      "text": "1. Can you trust what is being counted?"
+    },
+    {
+      "type": "p",
+      "text": "Scaling spend multiplies whatever the account is optimising toward, so the first check is what counts as a conversion. Google's help page says conversions \"provide insights into your campaign performance\" and that you choose what counts as valuable, such as a purchase, sign-up or phone call [S1]. It also says conversion data lets you \"understand your return on investment (ROI) and make better informed decisions about your ad spend\" [S1]. Ask whether every counted action is one the business actually values, and whether a test submission shows up where you expect it."
+    },
+    {
+      "type": "p",
+      "text": "Both platforms document ways to supplement browser-based counting. Google says enhanced conversions \"supplements your existing conversion\" by sending hashed first-party conversion data [S2]. Meta says \"for optimal ad performance, we recommend that advertisers implement the Conversions API alongside their Meta Pixel\" [S3], and that it determines whether events are identical \"based on their ID and name\" [S3]. Meta's best-practice page recommends including the external_id and event_id parameters for all events [S4]. Meta calls running both a \"redundant setup\" [S3]. Our own inference is that the deduplication fields are worth checking before you trust the numbers."
+    },
+    {
+      "type": "h2",
+      "text": "2. What does each platform say about learning periods?"
+    },
+    {
+      "type": "p",
+      "text": "Google's Smart Bidding page says its \"Learning\" status \"never lasts more than 7 days\" [S5]. It lists structural changes as triggers, including a new or reactivated bid strategy, campaigns, ad groups or keywords added or removed, and a significant change to conversion goals [S5]. For budget it says something narrower than many practitioner posts: the page says updates to budgets, ROI targets or targeting settings \"never trigger “Learning” status\" [S5]. The same page adds that it \"can take up to 1 to 2 conversion cycles for performance to stabilize to your new ROI goal\", although it can be faster depending on the amount of conversion data [S5]. So the status label and the time performance takes to settle are different things."
+    },
+    {
+      "type": "p",
+      "text": "Meta's developer reference describes an ad set's learning phase with three states: LEARNING (\"the ad set is still learning\"), SUCCESS (\"the ad set exited the learning phase\") and FAIL (\"the ad set isn't generating enough results to exit the learning phase\") [S6]. Its conversions field is described as the number of conversions the ad set generated \"since the time of its last significant edit during the learning phase\" [S6]. We could not read Meta's consumer-facing Business Help pages on learning, learning limited or budget edits, so we make no claim here about how much of a budget increase Meta treats as a significant edit."
+    },
+    {
+      "type": "callout",
+      "label": "What this means.",
+      "text": "Read each platform's own current documentation on what resets learning before you change budget, targets or structure. Do not assume the rule is the same on Google and Meta. On the pages we could read, they are described differently."
+    },
+    {
+      "type": "h2",
+      "text": "3. Is the landing page clear about the offer?"
+    },
+    {
+      "type": "p",
+      "text": "Google defines landing page experience as a measure it uses \"to estimate how relevant and useful your website's landing page will be\" [S9]. It says higher-rated pages \"are usually well organized and have text that relates to a person's search terms\", and tells advertisers to make the page \"clear and useful\" [S9]. This is Google's guidance for Google Ads. It is a reasonable prompt for any paid channel, but the page does not claim it applies to other platforms."
+    },
+    {
+      "type": "p",
+      "text": "A practical test, which is our own suggestion: can a first-time visitor say what is offered, for whom and what to do next without scrolling? If not, more traffic mostly buys more confusion."
+    },
+    {
+      "type": "h2",
+      "text": "4. What do the attribution settings actually report?"
+    },
+    {
+      "type": "p",
+      "text": "Google says the default attribution model for most conversion actions is data-driven, which \"distributes credit for the conversion based on your past data for this conversion action\", and that the model you choose \"affects how conversions are counted\" in your Conversions and All conversions columns [S7]. It also says the model applies only to the conversion action it is set on [S7]. Last click remains supported and gives all credit to the last-clicked ad [S7]."
+    },
+    {
+      "type": "p",
+      "text": "On Meta, independent practitioner Jon Loomer writes that \"it's critical to remember that the Attribution Setting you use determines how results are reported\" and that changing it can change how an ad set is optimised for delivery [S8]. His page showed no author date when we read it, and it is a practitioner view, not Meta documentation. The point for scaling: two platforms reporting different numbers for the same sale can be expected, because each counts credit in its own way (our inference, not a quoted claim). Decide which number you will use for decisions before spending more."
+    },
+    {
+      "type": "h2",
+      "text": "5. When the bottleneck may be the brand, not the account"
+    },
+    {
+      "type": "p",
+      "text": "If tracking is sound, the learning periods are respected and the landing page is clear, but the cost of winning customers stays high, the cause may be upstream: unclear positioning, weak differentiation or messaging that does not explain why the brand over the alternatives. That is SQUARGRAPH's editorial hypothesis, and it is not proven by any source here. The platforms measure responses to ads. They do not diagnose why a market finds a brand unremarkable."
+    },
+    {
+      "type": "p",
+      "text": "There is credible long-running research behind the broader concern about over-weighting short-term metrics. The UK Institute of Practitioners in Advertising (IPA) summarises Les Binet and Will Davis, in an October 2025 conference presentation (\"Go big or go home\"), as arguing the industry has moved toward \"efficiency, targeting, and short-term metrics at the expense of scale, reach, and true brand-building effectiveness\" [S10]. That is the authors' argument as the IPA presents it, and it does not show that any particular Indian business is held back by its brand."
+    },
+    {
+      "type": "table",
+      "caption": "SQUARGRAPH's proposed pre-scaling checklist. Order is our editorial proposal; the source column shows where each underlying statement comes from.",
+      "head": [
+        "Step",
+        "Question to answer",
+        "Source for the underlying statement"
+      ],
+      "rows": [
+        [
+          "1. Measurement",
+          "Do counted conversions match valuable business actions, and are duplicate events controlled?",
+          "[S1][S2][S3][S4]"
+        ],
+        [
+          "2. Learning periods",
+          "What does each platform say resets learning, and will planned changes trigger it?",
+          "[S5][S6]"
+        ],
+        [
+          "3. Landing page and offer",
+          "Is the page clear and relevant to what the ad promised?",
+          "[S9]"
+        ],
+        [
+          "4. Attribution",
+          "Which attribution setting and which number will decide spend?",
+          "[S7][S8]"
+        ],
+        [
+          "5. Brand fundamentals",
+          "Can the brand state who it is for and why it is chosen, in one sentence?",
+          "Editorial proposal; context in [S10]"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where SQUARGRAPH's audit fits, and where it does not"
+    },
+    {
+      "type": "p",
+      "text": "SQUARGRAPH's [Brand Growth Audit](/audit) page describes a structured audit of positioning, digital presence and competitive standing, with a brand positioning assessment, competitor benchmarking, a brand communication review, a digital experience audit covering website UX, mobile performance, conversion structure and SEO signals, and an executive report. The page says every audit is reviewed by the founder, and that its AI-assisted outputs are directional guidance, not definitive conclusions. It does not say it audits ad accounts, pixels or conversion tracking, so steps 1, 2 and 4 above need a person with access to your ad platforms. The audit is relevant mainly to steps 3 and 5."
+    },
+    {
+      "type": "h2",
+      "text": "Limitations"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Platform documentation changes often. Most pages cited show no date, so read the current version before acting.",
+        "Our fetcher returned stored copies of several pages, retrieved on dates between 27 October and 8 December 2026, and summarised them. We used only wording it returned in quotation marks, but confirm any quoted sentence on the live page.",
+        "Meta's consumer Business Help pages on the learning phase and budget edits could not be read, so the Meta learning evidence here is limited to the developer reference [S6].",
+        "Only one Meta attribution source is a practitioner post, not Meta documentation [S8].",
+        "Nothing here predicts, or promises, any return on ad spend. Results depend on the market, the product and execution."
+      ]
+    }
+  ],
+  "methodology": "On 8 and 9 December 2026 we looked for official Google Ads and Meta documentation on conversion measurement, enhanced conversions, the Conversions API, learning periods, attribution and landing page experience, plus one independent practitioner source on Meta attribution and one industry-body page on brand versus short-term effectiveness. We opened ten pages [S1][S2][S3][S4][S5][S6][S7][S8][S9][S10] through an automated fetcher, quoted only wording it returned verbatim, re-checking each quote against the fetched text on 9 December 2026, and left out any claim a page did not support. Meta Business Help pages on the learning phase returned no readable text and were dropped. The checklist order and the brand-bottleneck framing are editorial and are labelled as such. We did not test any ad account.",
+  "disclosure": "SQUARGRAPH sells a Brand Growth Audit and marketing and brand services, so it has a commercial interest in readers concluding that brand fundamentals deserve attention before scaling spend. No platform or publisher named here paid for or reviewed this article. SQUARGRAPH's audit is described only as its own page states it, and no price is given. Sources were last read on 9 December 2026 and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2027-01-05",
+  "dateModified": "2027-01-05",
+  "lastVerified": "2026-12-09",
+  "sources": [
+    {
+      "title": "About conversion measurement",
+      "url": "https://support.google.com/google-ads/answer/1722022?hl=en",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-09",
+      "establishes": "What Google says conversions are and why advertisers measure them.",
+      "limitation": "No date shown on the page."
+    },
+    {
+      "title": "About enhanced conversions",
+      "url": "https://support.google.com/google-ads/answer/9888656",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-09",
+      "establishes": "That enhanced conversions supplement existing conversion tags with hashed first-party data.",
+      "limitation": "No date shown on the page."
+    },
+    {
+      "title": "Handling Duplicate Pixel and Conversions API Events",
+      "url": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "publisher": "Meta for Developers",
+      "accessed": "2026-12-09",
+      "establishes": "Meta's recommendation to run the Conversions API alongside the Pixel and how it identifies duplicates.",
+      "limitation": "No calendar date shown; developer documentation, not Business Help."
+    },
+    {
+      "title": "Best Practices - Conversions API",
+      "url": "https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices",
+      "publisher": "Meta for Developers",
+      "accessed": "2026-12-09",
+      "establishes": "Meta's recommended event parameters for Conversions API events.",
+      "limitation": "No date shown; mentions Graph API version 13.0, which is not a date."
+    },
+    {
+      "title": "About Smart Bidding learning",
+      "url": "https://support.google.com/google-ads/answer/13020501",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-09",
+      "establishes": "How long Smart Bidding's Learning status lasts and which changes do or do not trigger it.",
+      "limitation": "No date shown on the page."
+    },
+    {
+      "title": "Ad campaign learning stage info",
+      "url": "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign-learning-stage-info",
+      "publisher": "Meta for Developers",
+      "accessed": "2026-12-09",
+      "establishes": "The learning phase states Meta exposes for an ad set.",
+      "limitation": "API reference (v26.0); does not define a significant edit or give budget thresholds."
+    },
+    {
+      "title": "About attribution models",
+      "url": "https://support.google.com/google-ads/answer/6259715",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-09",
+      "establishes": "Google's default attribution model and what the setting changes in reported conversions.",
+      "limitation": "No date shown on the page."
+    },
+    {
+      "title": "Meta Ads Attribution Setting: A Complete Guide",
+      "url": "https://www.jonloomer.com/meta-ads-attribution-setting-a-complete-guide/",
+      "publisher": "Jon Loomer Digital",
+      "accessed": "2026-12-09",
+      "establishes": "A practitioner's statement that Meta's attribution setting determines how results are reported.",
+      "limitation": "Independent practitioner post, not Meta documentation; no author or date shown on the fetched copy."
+    },
+    {
+      "title": "Landing page experience: Definition",
+      "url": "https://support.google.com/google-ads/answer/1659694/",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-09",
+      "establishes": "Google's description of landing page experience for Google Ads.",
+      "limitation": "Applies to Google Ads; no date shown."
+    },
+    {
+      "title": "Les Binet and Peter Field",
+      "url": "https://ipa.co.uk/knowledge/effectiveness-research-analysis/les-binet-peter-field",
+      "publisher": "Institute of Practitioners in Advertising (IPA)",
+      "date": "October 2025 (item \"Go big or go home\", conference presentation)",
+      "accessed": "2026-12-09",
+      "establishes": "How the IPA page presents Binet and Davis on short-term metrics versus brand building.",
+      "limitation": "Summary page only; the 60:40 rule is mentioned but not explained on the page; the page does not state where the research was conducted."
+    }
+  ],
+  "cta": {
+    "heading": "If brand fundamentals may be your bottleneck",
+    "text": "SQUARGRAPH's Brand Growth Audit is a structured review of positioning, digital presence and competitive standing.",
+    "label": "See the Brand Growth Audit",
+    "href": "/audit"
+  },
+  "related": [
+    "/intelligence",
+    "/engagements/"
+  ],
+  "editorNotes": [
+    "Re-read 2026-12-09 against fetched text; fetcher returned stored copies retrieved 2026-10-27 to 2026-12-08, so re-check in a browser before publication.",
+    "Fixes: S5 source title corrected; S6 conversions-field wording quoted; S9 quote shortened to \"clear and useful\"; S10 described as a conference presentation, UK-research claim removed; S3 \"decides duplicates\" changed to \"identical\", double-count claim marked as our inference; Jon Loomer \"sells training\" removed (unverified).",
+    "Meta Business Help learning phase pages were not readable and were dropped."
+  ],
+  "image": "/assets/images/journal/marketing-audit-before-scaling-paid-ads.webp",
+  "imageAlt": "Five numbered boxes: Counting, Learning, Landing page, Attribution and Brand, shown as the order of checks before scaling paid ads"
+}

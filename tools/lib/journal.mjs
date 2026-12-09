@@ -11,6 +11,7 @@ export const PROTECTED_PAGES = new Set([TEMPLATE_SLUG]);
 export const GENERATED_MARK = '<!-- sq-generated: tools/build-articles.mjs. Do not edit by hand. -->';
 export const BLOG_MARKERS = { filters: 'journal:filters', cards: 'journal:cards' };
 export const SITEMAP_MARKER = 'journal:sitemap';
+export const FRONT_MARKER = 'journal:front';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -37,7 +38,8 @@ export function buildIndex(published) {
     entries: published.map((a) => ({
       slug: a.slug, url: `/blog/${a.slug}`, title: a.title, description: a.description, pillar: a.pillar,
       datePublished: a.datePublished, dateModified: a.dateModified, lastVerified: a.lastVerified,
-      readingTime: `${readingMinutes(a)} min read`
+      readingTime: `${readingMinutes(a)} min read`,
+      ...(a.image ? { image: a.image, imageAlt: a.imageAlt } : {})
     }))
   };
 }
@@ -72,6 +74,38 @@ export function renderJournalCards(published) {
   }).join('\n').replace(/\n$/, '');
 }
 
+
+const frontImage = (a, eager) => (a.image ? `<img src="${esc(a.image)}" width="1600" height="900" alt="${esc(a.imageAlt || '')}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />` : '');
+
+/** Newspaper front page of the Journal on /intelligence: newest article leads, the next three form the rail. */
+export function renderJournalFront(published) {
+  if (!published.length) return '      <p class="np-empty">The first Journal articles are on their way.</p>';
+  const [lead, ...rest] = published;
+  const rail = rest.slice(0, 3);
+  const url = (a) => `/blog/${esc(a.slug)}`;
+  const meta = (a) => `By ${esc(a.author.name)} · ${readingMinutes(a)} min read`;
+  const leadHtml = `      <article class="np-lead" data-journal-slug="${esc(lead.slug)}">
+        ${lead.image ? `<a class="np-lead-media" href="${url(lead)}" tabindex="-1" aria-hidden="true">${frontImage(lead, true)}</a>` : ''}
+        <p class="np-kicker">${esc(lead.pillar)} <span aria-hidden="true">·</span> <time datetime="${esc(lead.datePublished)}">${esc(fmtDate(lead.datePublished))}</time></p>
+        <h2 class="np-lead-title"><a href="${url(lead)}">${esc(lead.title)}</a></h2>
+        <p class="np-lead-dek">${esc(lead.description)}</p>
+        <p class="np-meta">${meta(lead)}</p>
+      </article>`;
+  const railHtml = rail.length ? `      <aside class="np-rail" aria-label="More from the Journal">
+        <h3 class="np-rail-head">More from the Journal</h3>
+${rail.map((a) => `        <article class="np-story" data-journal-slug="${esc(a.slug)}">
+          <div class="np-story-text">
+            <p class="np-kicker">${esc(a.pillar)} <span aria-hidden="true">·</span> <time datetime="${esc(a.datePublished)}">${esc(fmtDate(a.datePublished))}</time></p>
+            <h3 class="np-story-title"><a href="${url(a)}">${esc(a.title)}</a></h3>
+            <p class="np-story-dek">${esc(a.description)}</p>
+            <p class="np-meta">${meta(a)}</p>
+          </div>
+          ${a.image ? `<a class="np-story-media" href="${url(a)}" tabindex="-1" aria-hidden="true">${frontImage(a, false)}</a>` : ''}
+        </article>`).join('\n')}
+      </aside>` : '';
+  return `${leadHtml}\n${railHtml}`.replace(/\n$/, '');
+}
+
 const markerPair = (name) => [`<!-- ${name}:start -->`, `<!-- ${name}:end -->`];
 const count = (s, needle) => s.split(needle).length - 1;
 
@@ -101,10 +135,11 @@ export function buildSitemap(xml, published) {
 }
 
 /** Every generated public file, computed from the published set and the current text of the two hand-maintained files. */
-export function computeOutputs({ published, blogHtml, sitemapXml }) {
+export function computeOutputs({ published, blogHtml, sitemapXml, intelligenceHtml }) {
   let blog = replaceBetweenMarkers(blogHtml, BLOG_MARKERS.filters, renderJournalFilters(published));
   blog = replaceBetweenMarkers(blog, BLOG_MARKERS.cards, renderJournalCards(published));
-  return { index: serializeIndex(buildIndex(published)), blogHtml: blog, sitemapXml: buildSitemap(sitemapXml, published) };
+  const intel = intelligenceHtml === undefined ? undefined : replaceBetweenMarkers(intelligenceHtml, FRONT_MARKER, renderJournalFront(published));
+  return { index: serializeIndex(buildIndex(published)), blogHtml: blog, sitemapXml: buildSitemap(sitemapXml, published), intelligenceHtml: intel };
 }
 
 /** Stamps a rendered article page as pipeline-owned. The comment goes after the doctype so the page stays standards-mode. */

@@ -165,5 +165,7 @@
   "editorNotes": [
     "Resolved 2026-12-01: Wikipedia banner wording, S3 date note, S4 'traditional agencies' attribution, 'regulated' claim and S2 'does not say' cell were corrected after re-reading every source.",
     "Still open: the Wikipedia entry changes over time; re-check the overlap claim if this article is updated."
-  ]
+  ],
+  "image": "/assets/images/journal/branding-agency-vs-advertising-agency-vs-growth-studio.webp",
+  "imageAlt": "Three overlapping circles labelled Branding, Advertising and Growth, with the overlap marked where the labels overlap"
 }

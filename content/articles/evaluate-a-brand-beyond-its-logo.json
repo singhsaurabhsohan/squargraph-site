@@ -1,0 +1,240 @@
+{
+  "slug": "evaluate-a-brand-beyond-its-logo",
+  "status": "published",
+  "pillar": "Journal",
+  "title": "How to Evaluate a Brand Beyond Its Logo",
+  "description": "What published brand-audit and brand-equity frameworks measure, what they leave unscored, and a four-lens way for founders to evaluate a brand.",
+  "shortAnswer": "Published audit checklists tend to treat consistency as something you inspect in your own materials, while equity models such as Keller's and Aaker's centre on what customers think, feel and do [S1][S2][S3]. The sources read here do not show how to combine the two into one judgment. A founder can evaluate a brand across identity, messaging, experience and perception, scoring the first three from assets and the journey and the last from outside voices. The scoring scale in this article is SQUARGRAPH's own proposal, not a sourced standard.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What published frameworks actually measure"
+    },
+    {
+      "type": "p",
+      "text": "A logo is one visible output of a brand, not the brand. The usability researchers at Nielsen Norman Group note that the term \"brand\" is \"commonly misused to mean a product name, visual identity, or logo\" [S4]. The published audit and equity frameworks read for this article look well beyond the mark, but they measure different things, and the differences matter when you choose what to check first."
+    },
+    {
+      "type": "table",
+      "caption": "What each source frames as the thing to examine. Wording is paraphrased from the pages read on 8 December 2026 and rechecked on 9 December 2026; the Aaker source is an abstract only.",
+      "head": [
+        "Source",
+        "What it examines",
+        "Where it sits on the consistency to perception range"
+      ],
+      "rows": [
+        [
+          "Frontify brand audit guide [S1]",
+          "A ten-step checklist that includes reviewing brand collateral, competitive analysis, audience and customer surveys, a consistency step, a visibility step and a reputation step",
+          "Consistency has its own step, covering visual identity and messaging across teams and channels. Perception and sentiment are measured separately, using reviews, surveys and customer feedback"
+        ],
+        [
+          "Keller, customer-based brand equity [S2]",
+          "Six building blocks: salience, performance, imagery, judgments, feelings and resonance, arranged as four questions from identity to relationships",
+          "Mostly customer perception, with performance covering functional needs. The model starts from the premise that the power of a brand resides in the minds of customers"
+        ],
+        [
+          "Aaker, brand equity measurement article [S3]",
+          "Ten sets of measures grouped into five categories: loyalty, perceived quality, associations, awareness and market behavior",
+          "Customer perception plus market behavior. The abstract does not describe any check of a company's own assets"
+        ],
+        [
+          "Nielsen Norman Group on brand terms [S4]",
+          "Brand as a promise about what a company stands for, and the user experience that has to match it",
+          "Asks how designers can bridge the gap between the intended brand promise and the reality of the user experience"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the Frontify guide covers"
+    },
+    {
+      "type": "p",
+      "text": "Frontify's guide is a practical checklist rather than a theory. It says a brand audit \"takes a strategic look at your brand's accomplishments\" and sets out a ten-step checklist, from preparing the audit to developing an action plan [S1]. The steps we read include \"Review brand collateral\", \"Perform competitive analysis\", \"Conduct audience & customer surveys\", \"Analyze brand consistency\", \"Assess brand visibility\" and \"Evaluate brand reputation\" [S1]."
+    },
+    {
+      "type": "p",
+      "text": "Two lines in its overview table show the split between consistency and perception most clearly. One is to \"Evaluate consistency of visual identity and messaging across teams and channels.\" The other is to \"Measure trust, sentiment, and perception using reviews, surveys, and customer feedback\" [S1]. The first can be done by looking at your own materials. The second needs evidence from people outside the company. The page names metrics such as brand awareness, share of search and share of voice (visibility step) and brand preference, brand loyalty and Net Promoter Score (reputation step), and says to use them to \"make your brand reputation measurable, so you can track changes over time\" [S1]."
+    },
+    {
+      "type": "h2",
+      "text": "What Keller and Aaker add"
+    },
+    {
+      "type": "p",
+      "text": "Keller's customer-based brand equity model, in a Marketing Science Institute working paper, begins from the idea that \"the power of a brand resides in the minds of customers\" [S2]. It defines brand salience as relating to \"aspects of customer awareness of the brand\", brand performance as how a product or service \"attempts to meet customers' more functional needs\", brand imagery as \"how people think about a brand abstractly rather than what they think the brand actually does\", brand judgments as \"customers' personal opinions and evaluations\", and brand feelings as \"customers' emotional responses and reactions\" [S2]. Resonance, which the paper calls the most valuable block, \"occurs when all the other brand-building blocks are established\" [S2]. The paper says the model offers a yardstick for assessing progress and that candidate measures for the six blocks appear in its appendix [S2]."
+    },
+    {
+      "type": "p",
+      "text": "Aaker's measurement article, published in California Management Review, presents \"a framework for measuring the strength of a brand\" through ten sets of measures in five categories: loyalty, perceived quality, associations, awareness and market behavior [S3]. Its abstract also warns that \"Employing these measures can be difficult and their results must be used carefully\" [S3]. We read only that abstract, so we do not describe the individual measures."
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Read together, the sources suggest a pattern. Audit checklists tend to treat consistency as something you inspect in your own materials, and equity models treat strength as something that lives in customer minds. A founder who runs only the first kind of check can pass it while the second kind goes unexamined. This is our reading of the sources, not a finding any of them states."
+    },
+    {
+      "type": "h2",
+      "text": "What the frameworks leave unscored"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Frontify names metrics to track and says they make reputation measurable [S1]. Its consistency step mentions giving each department a score, but in the text we read no scale is defined and none is given for combining consistency and perception findings into one judgment.",
+        "Keller's paper points to candidate measures in an appendix [S2]. Which of them a small company can realistically collect is not something the summary we read settles.",
+        "Aaker's abstract says the measures can be difficult to employ and must be used carefully [S3]. That is a caution about the evidence, not a method for a founder with no research budget.",
+        "Nielsen Norman Group asks how designers can bridge the gap between the intended promise and the lived experience [S4], and the pages we read do not say how to put a number on that gap.",
+        "Some consistency claims come from vendor reports. A brand-consistency report on the Lucidpress site says it features responses from over 450 constituents. A 10 to 20 percent revenue figure appears on the page next to the words \"If the brand was consistent, revenue would increase by\", but the page layout makes the link ambiguous and describes no survey method [S5]. We do not use the figure as evidence."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A practical way to evaluate a brand across four lenses"
+    },
+    {
+      "type": "callout",
+      "label": "SQUARGRAPH editorial proposal.",
+      "text": "The four lenses and the 0 to 3 scale below are our own working proposal for founders. They are not a sourced standard, have not been validated against outcomes, and are not the Brand Quotient analysis, which on our Intelligence page produces a Tension, an Observation and an Implication rather than scores."
+    },
+    {
+      "type": "p",
+      "text": "The lenses borrow from the sources: identity and messaging map onto the consistency work in the Frontify guide [S1], experience onto the promise and delivery gap described by Nielsen Norman Group [S4], and perception onto Keller's focus on what lives in customers' minds [S2] and the awareness, loyalty and quality categories in Aaker's framework [S3]. The grouping into four is ours."
+    },
+    {
+      "type": "table",
+      "caption": "Proposed lenses. Score each 0 (absent or contradictory), 1 (partial), 2 (mostly coherent), 3 (clear and repeatable). Evidence for the first three can be gathered by the founder; the fourth needs outside people.",
+      "head": [
+        "Lens",
+        "Question to answer",
+        "Evidence to gather",
+        "Who should judge"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Does the visual system look like one brand wherever it appears?",
+          "Logo use, colour, type and imagery across the website, social profiles, packaging, decks and documents",
+          "Founder, then one person outside the team"
+        ],
+        [
+          "Messaging",
+          "Do the words say the same, specific thing everywhere?",
+          "Homepage, bios, sales decks and ads; whether each states who it is for and what is different",
+          "Founder and a sales or support colleague"
+        ],
+        [
+          "Experience",
+          "Does what happens when someone buys or uses the product match the promise made?",
+          "A walk through enquiry, purchase, delivery and support; the gap between promise and reality [S4]",
+          "A mystery shopper or a recent customer"
+        ],
+        [
+          "Perception",
+          "What do people outside the company say and choose?",
+          "Short interviews or surveys, reviews and unprompted descriptions; awareness, preference and loyalty questions of the kind named in [S1] and [S3]",
+          "Customers and non-customers, never the team alone"
+        ]
+      ]
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Pick a scope: one product line, one audience, one market.",
+        "Score identity and messaging from the assets themselves, and write down the evidence for each score.",
+        "Score experience by walking the journey as a customer, not by reading your own process document.",
+        "Score perception last, from at least a handful of outside voices, and ask for their words before you show them yours.",
+        "Compare the lenses. A brand that scores high on identity and low on perception has a different problem from one that scores low on both. The gap is the useful output, not the average.",
+        "Repeat on a schedule so you can see change over time [S1]."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "It cannot say that a brand scoring well on our proposed scale will perform better commercially. No source read here tests our scale.",
+        "It uses four sources plus one vendor report. Many other audit guides and equity models exist, and the pages change.",
+        "The Aaker source was an abstract and the Keller source a working paper from 2001; neither was read as a full modern practitioner guide.",
+        "Where we say a page gives no scale or method, that statement describes the text our fetcher returned, which may not include every part of a page.",
+        "Our proposal depends on honest outside input. Friends and staff often rate a brand more kindly than strangers do, though we have not measured that here."
+      ]
+    }
+  ],
+  "methodology": "On 8 December 2026 we searched for brand audit and brand equity sources and opened five pages [S1][S2][S3][S4][S5]; all five were rechecked 2026-12-09 against the quoted wording and claims in this article, and anything not confirmed was corrected or removed. For each page we recorded the claims we could tie to the page text, set aside anything we could not, and kept a ledger of quoted wording and URLs. Pages were read through an automated fetcher that returns summaries, quoted passages and sometimes stored copies, so confirm any wording on the page before relying on it. The search tool was US-based, so results may differ for readers in India. The Aaker source was an abstract only, and the Keller source is a copy hosted on a course site. We did not run interviews or test the proposed scale on real brands.",
+  "disclosure": "SQUARGRAPH is a brand strategy studio that offers brand audits, including the [Brand Growth Audit](/audit), and runs the Brand Quotient analysis described on its [Intelligence page](/intelligence). It therefore has a commercial interest in readers taking brand evaluation seriously. No publisher named here paid for or reviewed this article. The four-lens scale is SQUARGRAPH's editorial proposal and is separate from its audit and Brand Quotient work. Pages were read on 8 December 2026, rechecked on 9 December 2026, and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "lastVerified": "2026-12-08",
+  "sources": [
+    {
+      "title": "Brand audit guide",
+      "url": "https://frontify.com/en/guide/brand-audit",
+      "publisher": "Frontify",
+      "date": "page states last updated 3 June 2026",
+      "accessed": "2026-12-08",
+      "establishes": "A ten-step audit checklist with separate consistency and reputation steps, and named metrics such as awareness, preference, loyalty and Net Promoter Score.",
+      "limitation": "Published by a brand management software vendor; defines no common scale for combining findings in the text we read."
+    },
+    {
+      "title": "Building Customer-Based Brand Equity: A Blueprint for Creating Strong Brands (Working Paper No. 01-107)",
+      "url": "https://moodle.novasbe.pt/pluginfile.php/672507/mod_resource/content/1/Customer_Basedbrand_Equity_Model.pdf",
+      "publisher": "Marketing Science Institute, by Kevin Lane Keller (copy hosted on a course site)",
+      "date": "2001",
+      "accessed": "2026-12-08",
+      "establishes": "Keller's six brand-building blocks and four-question ladder, and the premise that brand power resides in customers' minds.",
+      "limitation": "A 2001 working paper read through a course-hosted copy."
+    },
+    {
+      "title": "Measuring Brand Equity Across Products and Markets (abstract)",
+      "url": "https://cmr-mig.berkeley.edu/1996/05/38-3-measuring-brand-equity-across-products-and-markets",
+      "publisher": "California Management Review, by David Aaker",
+      "date": "not shown on the page",
+      "accessed": "2026-12-08",
+      "establishes": "Ten sets of brand-strength measures in five categories, with a caution that they can be difficult to use.",
+      "limitation": "Only the abstract was read."
+    },
+    {
+      "title": "UX Brand Terms Defined",
+      "url": "https://www.nngroup.com/articles/ux-brand-terms-defined/",
+      "publisher": "Nielsen Norman Group, by Sarah Gibbons and Kate Kaplan",
+      "date": "21 May 2017",
+      "accessed": "2026-12-08",
+      "establishes": "Brand as a promise, the common misuse of the term to mean a logo, and a question about bridging the gap between intended promise and user experience.",
+      "limitation": "A usability-research view; does not offer a scoring method."
+    },
+    {
+      "title": "The state of brand consistency",
+      "url": "https://pub.lucidpress.com/brand-consistency/",
+      "publisher": "Lucidpress",
+      "date": "refers to a 2021 edition",
+      "accessed": "2026-12-08",
+      "establishes": "That a vendor's consistency report features responses from over 450 constituents and shows a 10 to 20 percent revenue figure whose link to the survey and method the page does not make clear.",
+      "limitation": "Vendor marketing report; used only as an example of weakly documented consistency claims."
+    }
+  ],
+  "cta": {
+    "heading": "If you want an outside read on your brand",
+    "text": "A discovery session is a focused conversation about what you want to learn and which of these lenses matters most for your situation.",
+    "label": "Book a discovery session",
+    "href": "/discovery"
+  },
+  "related": [
+    "/intelligence",
+    "/audit"
+  ],
+  "editorNotes": [
+    "Drafted 2026-12-08; rechecked against all five sources 2026-12-09. Re-read every source again before the 2026-12-29 publish date.",
+    "Corrections 2026-12-09: removed the 'Brand Equity Ten' name and the inferred 1996 Aaker date (neither on the abstract page); stages changed to steps per Frontify; Lucidpress no longer described as template software and its revenue figure link flagged as ambiguous; NN/g gap wording softened to the question it asks; removed the claim that few frameworks combine consistency and perception.",
+    "Still open: add a cover image or accept the default Journal social image."
+  ],
+  "image": "/assets/images/journal/evaluate-a-brand-beyond-its-logo.webp",
+  "imageAlt": "Four squares labelled Identity, Messaging, Experience and Perception, with the logo shown as only one of the four"
+}

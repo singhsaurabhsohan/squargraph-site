@@ -105,13 +105,14 @@ for (const { data } of real.filter((l) => l.data.status !== 'published')) {
 const ignore = await readFile(path.join(root, '.assetsignore'), 'utf8');
 check('.assetsignore still excludes content/ and tools/', ignore.split(/\r?\n/).includes('content/') && ignore.split(/\r?\n/).includes('tools/'));
 const intel = await readFile(path.join(root, 'intelligence.html'), 'utf8');
-check('Intelligence page links to the Journal', /<a href="\/blog">Read the Journal/.test(intel));
+check('Intelligence page links to the Journal', /<a href="\/blog">/.test(intel));
+check('Intelligence front page markers and contributor call exist', intel.includes('<!-- journal:front:start -->') && intel.includes('<!-- journal:front:end -->') && intel.includes('id="write-for-us"') && intel.includes('mailto:squargraph@gmail.com'));
 
 // ---- 3. Throwaway site: build, rerun, demote, drift, reserved slug --------------------------------------------------
 const tmp = await mkdtemp(path.join(tmpdir(), 'sq-journal-'));
 try {
-  for (const d of ['blog', 'assets/data', 'content/articles']) await mkdir(path.join(tmp, d), { recursive: true });
-  for (const f of ['blog.html', 'sitemap.xml', 'audit.html', '.assetsignore', 'saurabh-sohan-singh.html']) await copyFile(path.join(root, f), path.join(tmp, f));
+  for (const d of ['blog', 'assets/data', 'content/articles', 'assets/images/journal']) await mkdir(path.join(tmp, d), { recursive: true });
+  for (const f of ['blog.html', 'intelligence.html', 'sitemap.xml', 'audit.html', '.assetsignore', 'saurabh-sohan-singh.html']) await copyFile(path.join(root, f), path.join(tmp, f));
   await copyFile(path.join(root, 'blog', `${TEMPLATE_SLUG}.html`), path.join(tmp, 'blog', `${TEMPLATE_SLUG}.html`));
   const put = (a) => writeFile(path.join(tmp, 'content', 'articles', `${a.slug}.json`), JSON.stringify(a, null, 2));
   for (const a of [pub, rev, drf]) await put(a);

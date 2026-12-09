@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-09
+
+### Added
+
+- Intelligence page redesigned as a digital newspaper front page: dated masthead, section strip, lead story with rail, and the existing studies, signals and field notes re-skinned in newspaper columns. The Journal front is generated at build time (static HTML for search) and checked for drift.
+- Original editorial cover graphics for every Journal article (`/assets/images/journal/`); the validator requires an image and 20+ character alt text when an image is set.
+- "Write for us" contributor call on the Intelligence page (email and WhatsApp pitch links).
+- Three further reviewed articles, scheduled weekly: 22 Dec 2026, 29 Dec 2026 and 5 Jan 2027. They stay out of public output until their date.
+
 ## 2026-12-07
 
 ### Fixed
