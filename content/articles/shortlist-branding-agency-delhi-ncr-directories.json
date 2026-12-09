@@ -4,7 +4,7 @@
   "pillar": "Journal",
   "title": "How to Read Directories When Shortlisting a Delhi NCR Branding Agency",
   "description": "What Clutch and DesignRush listings can and cannot tell a Delhi NCR buyer, from sponsored placement to self-reported fields, plus a six-point shortlisting checklist.",
-  "shortAnswer": "A directory is a starting list, not a verdict. The Clutch Delhi branding page says it may earn a fee for some placements [S1], and Clutch's methodology page says companies can pay a fee for higher placement and that sponsored listings appear above organic results without changing the underlying rank score [S2]. Many listing fields are self-reported [S2][S3]. Use directories to build a long list, then shortlist on evidence you request yourself, using the checklist below, which is SQUARGRAPH's own editorial proposal.",
+  "shortAnswer": "A directory is a starting list, not a verdict. The Clutch Delhi branding page says it may earn a fee for some placements [S1], and Clutch's methodology page says companies can pay a fee for higher placement and that sponsored listings appear above organic results without changing the underlying rank score [S2]. Many listing fields are self-reported [S2][S3]. Use directories to build a long list, then shortlist on evidence you request yourself, using the checklist below, which is SQUARGRAPH™'s own editorial proposal.",
   "body": [
     {
       "type": "h2",
@@ -63,7 +63,7 @@
     },
     {
       "type": "p",
-      "text": "Clutch says every review is checked by a human editor before it is published [S2], and its Delhi page says \"We verify reviews and evaluate companies so you can choose with confidence\" [S1]. A high count therefore says something about how many client relationships an agency has chosen to document on that platform. It does not say whether those clients had a problem like yours, whether the work was done by the team you will meet, or whether the project was in your sector. A listing with no reviews is also not evidence of poor work. A newer agency may simply not have collected any; SQUARGRAPH's own profiles, for example, show a 2026 founding year and no reviews [S4][S5]."
+      "text": "Clutch says every review is checked by a human editor before it is published [S2], and its Delhi page says \"We verify reviews and evaluate companies so you can choose with confidence\" [S1]. A high count therefore says something about how many client relationships an agency has chosen to document on that platform. It does not say whether those clients had a problem like yours, whether the work was done by the team you will meet, or whether the project was in your sector. A listing with no reviews is also not evidence of poor work. A newer agency may simply not have collected any; SQUARGRAPH™'s own profiles, for example, show a 2026 founding year and no reviews [S4][S5]."
     },
     {
       "type": "callout",
@@ -85,16 +85,16 @@
     },
     {
       "type": "h2",
-      "text": "A shortlisting checklist (SQUARGRAPH's editorial proposal)"
+      "text": "A shortlisting checklist (SQUARGRAPH™'s editorial proposal)"
     },
     {
       "type": "callout",
       "label": "Not a sourced standard.",
-      "text": "The checklist below is SQUARGRAPH's own proposal, drawn from our experience of how briefs and proposals go wrong. No directory, regulator or industry body publishes it, and it has not been tested against outcomes."
+      "text": "The checklist below is SQUARGRAPH™'s own proposal, drawn from our experience of how briefs and proposals go wrong. No directory, regulator or industry body publishes it, and it has not been tested against outcomes."
     },
     {
       "type": "table",
-      "caption": "Six checks to run on each agency before you ask for a proposal. SQUARGRAPH editorial proposal.",
+      "caption": "Six checks to run on each agency before you ask for a proposal. SQUARGRAPH™ editorial proposal.",
       "head": [
         "Check",
         "What to ask",
@@ -161,7 +161,7 @@
     }
   ],
   "methodology": "On 8 December 2026 we searched for the Clutch and DesignRush pages covering branding agencies in Delhi and their published ranking methods, using a US-based search tool, so results may differ for readers in India. We opened six pages [S1][S2][S3][S4][S5][S6]. Page text was read through an automated fetcher that summarises pages, and for some pages it returned a stored copy with an earlier retrieval date, noted under each source. For the Clutch Delhi page the fetcher summarised the full text in two parts, and its answers about the second part were less complete. We recorded each claim as the publisher states it and set aside any we could not tie to a page, including the page's sponsored-tag details beyond what the fetcher reported. We did not contact either directory, test any ranking, or interview agencies or buyers. We rechecked all six pages on 2026-12-09; the fetcher again returned stored copies, with the retrieval dates given in each source's limitation. Several claims in earlier drafts that the rechecked text did not support were corrected or removed. Confirm any figure on the page before relying on it.",
-  "disclosure": "SQUARGRAPH is itself a Delhi branding agency with profiles on Clutch and DesignRush, so it has a commercial interest in how buyers read directories. Its Clutch profile shows \"Founded 2026\" and \"Not yet reviewed\" [S4], and its DesignRush profile shows no reviews [S5]. No publisher named in this article paid for or reviewed it. No agency is named as better or worse than another here. Pages were read on 8 December 2026 and may have changed since.",
+  "disclosure": "SQUARGRAPH™ is itself a Delhi branding agency with profiles on Clutch and DesignRush, so it has a commercial interest in how buyers read directories. Its Clutch profile shows \"Founded 2026\" and \"Not yet reviewed\" [S4], and its DesignRush profile shows no reviews [S5]. No publisher named in this article paid for or reviewed it. No agency is named as better or worse than another here. Pages were read on 8 December 2026 and may have changed since.",
   "author": {
     "name": "Saurabh Sohan Singh",
     "url": "/saurabh-sohan-singh",
@@ -198,19 +198,19 @@
       "limitation": "No publication or revision date on the page; does not say whether paid membership affects rank; fetcher returned a stored copy retrieved 9 December 2026 (UTC)."
     },
     {
-      "title": "SQUARGRAPH profile on Clutch",
+      "title": "SQUARGRAPH™ profile on Clutch",
       "url": "https://clutch.co/profile/squargraph",
       "publisher": "Clutch",
       "accessed": "2026-12-08",
-      "establishes": "SQUARGRAPH's own Clutch listing facts, relevant to the disclosure.",
+      "establishes": "SQUARGRAPH™'s own Clutch listing facts, relevant to the disclosure.",
       "limitation": "Self-reported fields; no capture date on page; fetcher returned a stored copy retrieved 16 November 2026."
     },
     {
-      "title": "SQUARGRAPH agency profile",
+      "title": "SQUARGRAPH™ agency profile",
       "url": "https://www.designrush.com/agency/profile/squargraph",
       "publisher": "DesignRush",
       "accessed": "2026-12-08",
-      "establishes": "SQUARGRAPH's own DesignRush listing facts, relevant to the disclosure.",
+      "establishes": "SQUARGRAPH™'s own DesignRush listing facts, relevant to the disclosure.",
       "limitation": "Fetcher returned a stored copy retrieved 19 November 2026; page does not show whether the agency verified it."
     },
     {
