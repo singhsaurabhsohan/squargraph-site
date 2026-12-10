@@ -1,0 +1,204 @@
+{
+  "slug": "founder-led-thought-leadership-what-the-research-says",
+  "status": "published",
+  "pillar": "Journal",
+  "title": "Founder-Led Thought Leadership: What the Research Says",
+  "description": "What Edelman, LinkedIn and Trust Barometer research says about thought leadership and B2B trust, what it does not show, and a four-step cadence for founders.",
+  "shortAnswer": "The research most often cited on this topic is about organizations, not founders. In the Edelman and LinkedIn 2024 study, 73% of decision-makers agreed that an organization's thought leadership is a more trustworthy basis for assessing its capabilities than marketing materials and product sheets [S1]. That is stated opinion from a survey of LinkedIn members, and the report centres on organizations rather than named founders [S1]. Separate Edelman Trust Barometer data is a general-population survey about CEOs, not about B2B buying [S3][S4]. Treat the findings as support for publishing useful, evidenced ideas, not as proof that a founder's profile produces sales. The four-step cadence at the end is SQUARGRAPH™'s own proposal.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What the main study measured"
+    },
+    {
+      "type": "p",
+      "text": "The Edelman and LinkedIn B2B Thought Leadership Impact Report is the study most often quoted on this subject. The 2024 edition says Edelman and LinkedIn \"surveyed 3,484 global business executives across a wide range of industries and company sizes\". Data was collected online using the LinkedIn platform to survey LinkedIn members, in seven markets (United States, Canada, United Kingdom, Germany, Singapore, Australia and India), in English, from 30 November to 14 December 2023, with a stated margin of error of plus or minus 2.8% [S1]."
+    },
+    {
+      "type": "p",
+      "text": "A source note in the report says thought leadership for the purpose of the study refers to free deliverables that organizations or individuals produce on a topic they know a lot about, and the report separates three groups: producers of thought leadership, C-suite executives and B2B decision-makers [S1]. Its headline claims are about organizations. The named executives it quotes, from companies such as Siemens, DP World, Virtusa and Shell, are presented with their company job titles and mostly describe their organizations' practices, not their own personal profiles [S1]."
+    },
+    {
+      "type": "table",
+      "caption": "Figures from the 2024 Edelman and LinkedIn report as stated in the report, with what each does and does not show. Figures are quoted from the PDF as read on 10 December 2026.",
+      "head": [
+        "Finding as stated",
+        "What it measures",
+        "What it does not show"
+      ],
+      "rows": [
+        [
+          "73% of decision-makers agree that an organization's thought leadership is a more trustworthy basis for assessing its capabilities than marketing materials and product sheets (the slide labels the base decision-makers; its source note lists decision-makers and C-suite executives, a mismatch the report does not explain) [S1]",
+          "Agreement with a survey statement among decision-makers",
+          "Whether buyers trusted a founder personally, or whether trust changed any purchase"
+        ],
+        [
+          "86% of decision-makers say they would be moderately or very likely to invite an organization to participate in the RFP process, if it consistently produces high-quality thought leadership, in the report's section on out-of-market buyers [S1]",
+          "Stated likelihood",
+          "Actual RFP invitations or contracts won. The report's wording is about how likely respondents say they are"
+        ],
+        [
+          "38% of thought leadership producers expect their content to get their organization invited to RFPs [S1]",
+          "What producers expect",
+          "That producers are wrong in any given company. It is a gap between two groups of survey answers"
+        ],
+        [
+          "Among decision-makers who said a piece of thought leadership led them to research an offering they had not considered, 23% said they began buying from or working with the organization that produced it (the source note again lists decision-makers and C-suite executives) [S1]",
+          "Self-reported behavior among a subgroup",
+          "The share of all buyers who buy after reading thought leadership, or any effect on a small company's pipeline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the newer edition and other sources add"
+    },
+    {
+      "type": "p",
+      "text": "The 2026 Edelman and LinkedIn report is described on its landing page as now in its eighth year and based on more than 1,100 management-level professionals. The page does not state the countries, the fieldwork dates or a method, and it says the full report sits behind a download [S2]. It makes qualitative points, including that trusted external voices strengthen thought leadership's credibility and that AI is raising the bar by putting a premium on original thinking, proprietary evidence and human judgment [S2]. We could not check any 2026 trust or RFP figure from the primary page, so none is used here."
+    },
+    {
+      "type": "p",
+      "text": "The Edelman Trust Barometer is a different kind of evidence. Its methodology page describes a globally deployed online survey of the general population, completed in up to 28 countries, using demographically representative samples [S4]. The 2026 CEO Insights document describes an annual online survey in its 26th year with 33,938 respondents and fieldwork from 25 October to 16 November 2025 [S3]. In its 28-market average, 66% trust \"my CEO\" (asked of employees) and 54% trust CEOs in general to do what is right, and the share who worry that business leaders purposely try to mislead people by saying things they know are false rose from 56% in 2021 to 67% in 2026, a separate 26-market average read from a chart [S3]. These are views of the general population, not of B2B buyers, and they do not test whether a founder who publishes regularly is trusted more."
+    },
+    {
+      "type": "p",
+      "text": "LinkedIn's B2B Institute presents a \"Credibility Code\" research preview on creator-led content, an analysis of 100+ B2B creator-led ads in partnership with Ipsos [S5]. The page states that 82% of B2B buyers say creator content influences their decisions, but it gives no buyer sample size, countries or dates, and it is marketing material from a company that sells advertising on its own platform [S5]. We do not use that figure as evidence."
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Read together, the sources suggest that buyers say they value useful, evidenced ideas from organizations, and that trust in business leaders in general is fragile. None of the pages we opened tests whether a small company's founder publishing under their own name wins more work. Any claim that it does goes beyond what these sources show."
+    },
+    {
+      "type": "h2",
+      "text": "Limits of this research"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Vendor-sponsored. The Edelman and LinkedIn report is a collaboration between a communications firm and a platform whose business depends on professional content [S1]. LinkedIn Sales Solutions commissioned its own Trust Advantage research, whose buyer edition covers over 900 buyers in seven markets in partnership with Ipsos, and the page quotes a CEO citing \"nearly twenty thousand professionals\" without saying whether that figure comes from the same research [S6]. A sponsor's interest does not make a finding false, but it is a reason to read the method first.",
+        "Stated opinion, not observed behavior. Several headline results ask how likely a respondent is to act [S1]. People often differ from what they say they would do, and the report does not test actual purchases.",
+        "Sample. The 2024 respondents are LinkedIn members who completed an English-language online survey [S1]. Executives who are not on the platform, or who work in other languages, are outside it. The report does not discuss this bias in the text we read [S1].",
+        "Organizations versus individuals. The report's claims are about organizations. We found no figure in it that isolates a founder's personal profile [S1].",
+        "Missing detail. The 2026 landing page gives no countries, dates or method [S2], and the Credibility Code page gives no buyer sample [S5].",
+        "Different populations. Trust Barometer figures describe the general public and CEOs, not B2B committees, and the \"my CEO\" figure is asked only of employees [S3][S4]."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A four-step founder cadence (SQUARGRAPH™ proposal)"
+    },
+    {
+      "type": "callout",
+      "label": "SQUARGRAPH™ editorial proposal.",
+      "text": "The four steps below are our own working proposal for founders. They are not a sourced standard, have not been tested against outcomes, and carry no promise of leads, rankings or sales. The research above only supports the general direction, such as the emphasis on original thinking and proprietary evidence [S2]."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Choose one question buyers ask.** Write down one decision your buyers struggle with, in their words, from sales calls or support threads. Stay on that question for a quarter.",
+        "**Add evidence only you have.** Use your own data, cases you can share with permission, or a method you can explain step by step. Label opinion as opinion. This follows the 2026 report's point about original thinking and proprietary evidence [S2], but the link to results is untested.",
+        "**Publish on a rhythm you can keep.** Pick a frequency you can sustain for 12 weeks, for example one substantial piece every two weeks, and have colleagues and customers add their own views so the voice is not only yours [S2].",
+        "**Review quarterly, mostly in conversation.** Note which pieces were mentioned in sales conversations, which questions buyers repeated and which pieces you would not publish again. Count what you can, but treat small numbers as notes, not proof."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "It cannot say that a founder's personal thought leadership raises trust or revenue. No source read here isolates that effect.",
+        "It covers six pages. Other research exists, including full-report content behind download forms that we did not read.",
+        "Where we say a page gives no detail, that describes the text our fetcher returned, which may not include every part of a page.",
+        "Our cadence is a proposal. It depends on a sustained effort and on subject knowledge the founder already has."
+      ]
+    }
+  ],
+  "methodology": "On 9 and 10 December 2026 we searched for the Edelman and LinkedIn B2B Thought Leadership Impact Reports, the Edelman Trust Barometer and LinkedIn B2B Institute research on executive and creator-led content, using a US-based search tool, so results may differ for readers in India. We opened six pages [S1][S2][S3][S4][S5][S6]. For each page we recorded claims we could tie to the page text, set aside anything we could not, and kept a ledger of quoted wording and URLs. Pages were read through an automated fetcher that summarises pages, quotes passages and sometimes returns stored copies with earlier retrieval dates, so confirm any figure on the page before relying on it. We did not read the full 2026 Edelman and LinkedIn report, the Credibility Code whitepaper or the Trust Advantage downloads. Where a page was ambiguous, for example a Trust Barometer chart whose labels the fetcher could not pair with its figures, we left the figure out. We did not run interviews or test the proposed cadence.",
+  "disclosure": "SQUARGRAPH™ is a brand strategy studio that sells brand strategy and thought-leadership services to founders and marketing leaders, so it has a commercial interest in readers taking founder-led thought leadership seriously. No publisher named here paid for or reviewed this article, and none is endorsed. The four-step cadence is SQUARGRAPH™'s editorial proposal and is separate from any paid engagement. Pages were read on 9 and 10 December 2026 and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2027-01-26",
+  "dateModified": "2027-01-26",
+  "lastVerified": "2026-12-10",
+  "sources": [
+    {
+      "title": "2024 Edelman-LinkedIn B2B Thought Leadership Impact Report",
+      "url": "https://www.edelman.com/sites/g/files/aatuss191/files/2024-02/_2024%20Edelman-LinkedIn%20B2B%20Thought%20Leadership%20Impact%20Report%20Final.pdf",
+      "publisher": "Edelman and LinkedIn",
+      "date": "fielded 30 November to 14 December 2023; PDF filed February 2024",
+      "accessed": "2026-12-10",
+      "establishes": "Survey method (3,484 executives, seven markets, LinkedIn members, margin of error plus or minus 2.8%) and the 73%, 86%, 38% and 23% figures with their wording.",
+      "limitation": "Co-published by a communications firm and a platform vendor; results are stated likelihood and agreement; fetcher returned a stored copy retrieved 9 December 2026."
+    },
+    {
+      "title": "2026 Edelman-LinkedIn B2B Thought Leadership Impact Report (landing page)",
+      "url": "https://www.edelman.com/index.php/expertise/Business-Marketing/2026-b2b-thought-leadership-report",
+      "publisher": "Edelman",
+      "date": "not stated; copyright 2026",
+      "accessed": "2026-12-10",
+      "establishes": "That the 2026 edition is described as in its eighth year with more than 1,100 management-level professionals, and its qualitative points on external voices and on original thinking and proprietary evidence.",
+      "limitation": "Landing page only; no countries, dates, method or trust figures; full report behind a download; fetcher returned a stored copy retrieved 9 December 2026."
+    },
+    {
+      "title": "2026 Edelman Trust Barometer: CEO Insights",
+      "url": "https://www.edelman.com/sites/g/files/aatuss191/files/2026-04/2026%20Edelman%20Trust%20Barometer%20CEO%20Insights.pdf",
+      "publisher": "Edelman",
+      "date": "2026 edition; fieldwork 25 October to 16 November 2025",
+      "accessed": "2026-12-10",
+      "establishes": "Sample (33,938 respondents), fieldwork dates, 66% versus 54% trust in my CEO versus CEOs in general, and the rise in worry that leaders mislead from 56% to 67%.",
+      "limitation": "General-population survey on CEOs, not B2B buyers; read through a summarising fetcher that returned a stored copy retrieved 10 December 2026."
+    },
+    {
+      "title": "Edelman Trust Barometer: our methodology",
+      "url": "https://www.edelman.com/index.php/trust/our-methodology",
+      "publisher": "Edelman",
+      "date": "not stated on the page",
+      "accessed": "2026-12-10",
+      "establishes": "That the Trust Barometer is a globally deployed online survey of the general population in up to 28 countries, using demographically representative samples.",
+      "limitation": "Gives no sample size, fieldwork dates or trust measure on this page; publisher's own description."
+    },
+    {
+      "title": "The Credibility Code (B2B Institute research preview)",
+      "url": "https://business.linkedin.com/advertise/resources/b2b-institute/credibility-code",
+      "publisher": "LinkedIn B2B Institute, in partnership with Ipsos",
+      "date": "not stated; footer shows 2025",
+      "accessed": "2026-12-10",
+      "establishes": "That the research rests on an analysis of 100+ B2B creator-led ads, and that the page states an 82% figure without a buyer sample, countries or dates.",
+      "limitation": "Platform marketing page labelled research preview; whitepaper not read; fetcher returned a stored copy retrieved 9 December 2026."
+    },
+    {
+      "title": "The Trust Advantage",
+      "url": "https://business.linkedin.com/sell/resources/the-trust-advantage",
+      "publisher": "LinkedIn Sales Solutions",
+      "date": "not stated; footer shows 2025",
+      "accessed": "2026-12-10",
+      "establishes": "That the buyer edition covers over 900 B2B buyers in seven markets in partnership with Ipsos, was commissioned by LinkedIn Sales Solutions, and that the page also quotes an unexplained \"nearly twenty thousand professionals\" figure alongside the 900-person samples.",
+      "limitation": "Vendor marketing page; no survey dates or questionnaire; used only as an example of sponsorship and documentation limits; fetcher returned a stored copy retrieved 9 December 2026."
+    }
+  ],
+  "cta": {
+    "heading": "If you are planning a founder voice",
+    "text": "A discovery session is a focused conversation about which questions your buyers ask and what evidence you could publish.",
+    "label": "Book a discovery session",
+    "href": "/discovery"
+  },
+  "related": [
+    "/intelligence",
+    "/blog/evaluate-a-brand-beyond-its-logo"
+  ],
+  "editorNotes": [
+    "Drafted 2026-12-10 from six opened pages. Re-read every source again before the 2027-01-26 publish date and check whether a newer Edelman and LinkedIn report or Trust Barometer special report has appeared.",
+    "Left out because the primary page did not confirm them: the 62% 'prominent, well-respected expert' figure (wording unclear), the 95% Day One List figure on the 2026 landing page (attributed there to 6sense), the 40% deals lost to indecision figure, 86% of buyers say expertise drives trust (not re-verified in this check), and the unlabelled Trust Barometer source percentages.",
+    "Statement that the 2024 report centres on organizations comes from the fetcher's reading; confirm on the PDF before publish. The 2024 report's definition of thought leadership, 'free deliverables that organizations or individuals produce', appears in a page 7 source note, while page 4 defines it differently; re-check before publish.",
+    "Open: no image set; accept the default Journal social image or add one."
+  ],
+  "image": "/assets/images/journal/founder-led-thought-leadership-what-the-research-says.webp",
+  "imageAlt": "Four numbered tiles showing a founder cadence: choose a buyer question, add evidence, publish on a rhythm, review quarterly"
+}

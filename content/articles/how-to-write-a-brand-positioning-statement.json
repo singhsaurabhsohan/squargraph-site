@@ -1,0 +1,296 @@
+{
+  "slug": "how-to-write-a-brand-positioning-statement",
+  "status": "published",
+  "pillar": "Journal",
+  "title": "How to Write a Brand Positioning Statement for a Startup",
+  "description": "How Kotler and Keller, Ries and Trout, Moore and Dunford frame positioning, how they differ, and a labelled hypothetical worked example for startups.",
+  "shortAnswer": "A positioning statement is a short internal sentence or two that fixes who a brand is for, what it competes against and why it is different, so that every other message can be checked against it. Two of the four frameworks read here, Kotler, Keller and Chernev and Ries and Trout, place positioning in the minds of the target market or prospect [S1][S3], and all four start from different places: Kotler, Keller and Chernev from a distinctive place for the offering [S1], Ries and Trout from a position in the prospect's mind [S3], Moore from a fill-in template [S5], and Dunford from a list of components [S6]. The worked example and the checklist in this article are SQUARGRAPH™'s own proposal, built on a hypothetical company, and are not a sourced standard.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What a positioning statement is, as the sources define it"
+    },
+    {
+      "type": "p",
+      "text": "The sources read for this article do not use one shared definition, so start with each author's own words. The Kotler, Keller and Chernev textbook preview says \"Positioning is the act of designing a company's offering and image to occupy a distinctive place\" in the minds of the target market, and that positioning \"zeroes in on the key benefits that will provide consumers with a reason to choose the company's offering\" [S1]. Ries and Trout wrote in 1972 that \"a company must create a 'position' in the prospect's mind\" and that \"the mind is the battleground\" [S3]. April Dunford writes that \"Positioning defines how your product is a leader at delivering something that a well-defined set of customers cares a lot about\" [S6]."
+    },
+    {
+      "type": "p",
+      "text": "A positioning statement is the written form of that decision. In our experience it works best as an internal working document rather than a tagline, which is our view and not a sourced claim. A Kellogg School chapter describes the statement as having four elements, a target, a frame of reference, a point of difference and a reason to believe, and says the positioning \"articulates how the company would like consumers to think about a brand\" [S2]."
+    },
+    {
+      "type": "h2",
+      "text": "The four frameworks as published"
+    },
+    {
+      "type": "h3",
+      "text": "Kotler and Keller: frame of reference, points of difference, points of parity"
+    },
+    {
+      "type": "p",
+      "text": "The table of contents of the 16th edition of Marketing Management, by Philip Kotler, Kevin Lane Keller and Alexander Chernev, lists the steps \"Choosing a Frame of Reference\", \"Identifying Potential Points of Difference and Points of Parity\" and \"Crafting a Positioning Statement\" [S1]. The free preview we read does not explain those sections, so for the detail we used a slide deck of Keller's brand positioning chapter. It defines points of difference as attributes or benefits that consumers strongly associate with a brand and evaluate positively, points of parity as associations that are not necessarily unique to the brand and may be shared with other brands, and defining the competitive frame of reference as determining category membership. It also describes a brand mantra as a short three to five word phrase [S4]. That deck is hosted on SlideShare and credited to Keller, but we could not confirm who uploaded it, so we treat it as a secondary copy and did not verify it against the textbook."
+    },
+    {
+      "type": "h3",
+      "text": "Ries and Trout: a position in the prospect's mind"
+    },
+    {
+      "type": "p",
+      "text": "Al Ries and Jack Trout's three-part series appeared in Advertising Age in April and May 1972, and the book Positioning: The Battle for Your Mind followed in 1981 [S7]. In the 1972 article they argue that the mind \"accepts only that new information which matches its prior knowledge or experience\" [S3]. The series is a way of thinking rather than a fill-in template, and the pages we read do not give a statement format."
+    },
+    {
+      "type": "h3",
+      "text": "Moore: a fill-in template for a beachhead segment"
+    },
+    {
+      "type": "p",
+      "text": "Geoffrey Moore's positioning statement comes from Crossing the Chasm. We did not read the book. A newsletter post by Milos Belcevic cites the third edition (2014), page 186, and lists six parts: \"For\" a target customer, \"who are dissatisfied with\" the current market alternative, \"our product is a\" product category, \"that provides\" a compelling reason to buy, \"unlike\" the product alternative, \"we have assembled\" the key whole-product features for your specific application [S5]. The post notes the target as the beachhead segment only [S5]. A second page, from a framework library, gives a one-sentence variant that adds \"because\" and a reason to believe, and says the one-sentence form was popularized by Moore in 1991 [S8]. The two variants differ in wording, so check the book if you need to quote Moore exactly."
+    },
+    {
+      "type": "h3",
+      "text": "Dunford: five components of positioning"
+    },
+    {
+      "type": "p",
+      "text": "Dunford's own page lists five components of positioning, which it calls the blanks of the positioning statement: \"Competitive Alternatives\", \"Differentiated 'Features' or 'Capabilities'\", \"Value for customers\", \"Target Customer Segmentation\" and \"Market Category\" [S6]. Summaries by others word and count these differently. A Heinz Marketing summary of her book Obviously Awesome names the same five with slightly different labels and adds relevant trends as a separate bonus component [S9]. We quote Dunford's page as the primary wording and treat the summary as a secondary reading."
+    },
+    {
+      "type": "table",
+      "caption": "How the four frameworks differ, from the pages read on 10 December 2026. Rows describe what each source says, not a ranking. Moore's wording is as reported by a secondary source; Keller's detail is from a slide deck.",
+      "head": [
+        "Framework",
+        "Starting point",
+        "Form it takes",
+        "What it asks the founder to decide",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Kotler, Keller and Chernev",
+          "A distinctive place for the offering in the target market's minds",
+          "Steps: frame of reference, points of difference and parity, then a positioning statement",
+          "Frame of reference, points of difference and points of parity, then the statement (detail from the slide deck)",
+          "[S1][S4]"
+        ],
+        [
+          "Ries and Trout",
+          "A position in the prospect's mind, which accepts only information that matches prior knowledge",
+          "A way of thinking, argued through articles and a book; no statement template in the pages read",
+          "Where the brand can sit in a mind that accepts only information matching prior knowledge",
+          "[S3][S7]"
+        ],
+        [
+          "Moore",
+          "A target beachhead segment dissatisfied with the current alternative",
+          "Six-part fill-in statement",
+          "Who, against what, in what category, with what compelling reason",
+          "[S5][S8]"
+        ],
+        [
+          "Dunford",
+          "Competitive alternatives, which the page lists first",
+          "Five components, which the page calls the blanks of the positioning statement (some summaries add trends)",
+          "What customers would use otherwise, what is different, and why that matters to a defined segment",
+          "[S6][S9]"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Read together, Moore's template and Dunford's components both involve the customer's current alternative: Moore's template names it in its second part, and Dunford's page lists competitive alternatives first. That is why we use it as the first step below. This is our reading of the sources, not a claim any of them makes."
+    },
+    {
+      "type": "h2",
+      "text": "A worked example with a hypothetical company"
+    },
+    {
+      "type": "callout",
+      "label": "Hypothetical example.",
+      "text": "Ledgerleaf is an invented company used only to show the steps. It is not a real business, and none of the facts below describe any real market, customer or product. The method is SQUARGRAPH™'s editorial proposal, which borrows from Dunford's components [S6] and Moore's template [S5]. It has not been tested against outcomes."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Competitive alternatives. Ledgerleaf, a made-up bookkeeping app for freelance designers, would list what its customers use today: a spreadsheet, a general accounting package and an accountant who sends monthly summaries. The spreadsheet is the real rival, not another app. Dunford's page lists competitive alternatives first [S6].",
+        "Differentiated capabilities. Suppose the app does two things the alternatives do not: it matches client invoices to bank credits automatically, and it sets aside tax money per invoice. Both are assumptions in this example.",
+        "Value for customers. State the benefit in the customer's terms: fewer hours spent reconciling at the end of the month and fewer surprises at tax time [S6]. Each benefit needs a way to prove it, which in a real company means customer evidence. The Heinz summary labels this component \"Value (and Proof)\" [S9]; the proof requirement here is our own proposal.",
+        "Target customer and market category. Pick one beachhead segment, as Moore's template asks [S5]: solo designers with five to fifteen active clients. Name the category the way a buyer would search for it: bookkeeping for freelancers.",
+        "Write the statement. Following Moore's six parts [S5]: For solo freelance designers who are dissatisfied with managing invoices in a spreadsheet, Ledgerleaf is a bookkeeping app for freelancers that keeps invoices, bank credits and tax set-asides in one place. Unlike a general accounting package, Ledgerleaf has been built around the invoice-to-bank-credit match."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice what the example leaves out: no price, no market size, no claim of being first or fastest. A positioning statement should only contain claims the company can show. For a real startup, each sentence needs evidence from customers before it is treated as settled."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "p",
+      "text": "The mistakes below come from one framework library page that lists eight pitfalls [S8], plus the points the primary sources make. The library page is a secondary source and its list is its own opinion, not research."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "A target that is too broad. The library page says one statement that tries to cover several segments becomes generic [S8]. Moore's template names a beachhead segment only [S5].",
+        "Vague needs or benefits. The library page gives phrases like \"optimize operations\" as lacking meaning [S8].",
+        "Comparing against the wrong rival. The library page warns against comparing with a competitor the company rarely faces, not the status quo it actually loses to [S8], and Dunford lists competitive alternatives first [S6].",
+        "No proof. The library page says bold claims without evidence undermine credibility [S8], and the Kellogg chapter includes a reason to believe as a statement element [S2].",
+        "Stuffing in several benefits. The library page says the statement becomes a list that dilutes focus [S8]. Keller's slide deck describes points of difference as strongly associated attributes, which suggests choosing a few [S4].",
+        "A promise the experience does not keep. The library page lists a mismatch with experience as a pitfall [S8]. Ries and Trout's point that the mind accepts only information matching prior experience [S3] is a related reason for caution, though they do not make this argument themselves.",
+        "Treating the statement as a tagline. This one is our own view, not a point any source makes: the statement is a working document for the team, and public wording is written afterward."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A short checklist before you finalise (SQUARGRAPH™'s editorial proposal)"
+    },
+    {
+      "type": "callout",
+      "label": "Not a sourced standard.",
+      "text": "The checks below are SQUARGRAPH™'s own proposal. No publisher named here supplies them, and they have not been validated against outcomes."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Could a customer name the real alternative you replace, in their own words?",
+        "Is there one segment, not three?",
+        "Does each differentiator have a piece of evidence you could show a sceptical buyer?",
+        "Could a competitor sign the same statement? If yes, it is not yet a position.",
+        "Have at least a few people outside the company read it and said it back in their own words?"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For the wider question of what else to check about a brand, see our piece on [how to evaluate a brand beyond its logo](/blog/evaluate-a-brand-beyond-its-logo)."
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "It cannot say which framework works best. None of the pages read tests one against another.",
+        "We did not read Crossing the Chasm, Positioning: The Battle for Your Mind, Obviously Awesome or the Kotler, Keller and Chernev chapter itself. We read previews, a 1972 article, Dunford's own page and secondary summaries, as stated in each source entry.",
+        "The Kotler and Keller detail rests partly on a third-party slide deck.",
+        "The worked example is invented, so it cannot show what customers would actually say.",
+        "Page text came through an automated fetcher that sometimes returned stored copies, so wording may differ from the live page."
+      ]
+    }
+  ],
+  "methodology": "On 10 December 2026 we searched for the original or closest-to-original published sources for the Kotler and Keller, Ries and Trout, Moore and Dunford positioning frameworks, using a US-based search tool, so results may differ for readers in India. We opened nine pages [S1][S2][S3][S4][S5][S6][S7][S8][S9] and recorded the exact wording supporting each claim in a ledger, setting aside anything a page did not state. Pages were read through an automated fetcher that summarises pages and sometimes returns stored copies with earlier retrieval dates, so confirm any wording on the page before relying on it. We could not open the books themselves, so Moore's template is reported through a secondary source, and Keller's concepts through a slide deck. Where sources disagree on wording or count, as with Dunford's components, we say so. The worked example is invented, and the steps and checklist are SQUARGRAPH™'s proposal, not tested.",
+  "disclosure": "SQUARGRAPH™ is a brand strategy studio that sells brand positioning and strategy services, so it has a commercial interest in readers taking positioning seriously and in readers hiring help to do it. No publisher named here paid for or reviewed this article. Ledgerleaf is a hypothetical company and has no connection to SQUARGRAPH™. Pages were read on 10 December 2026 and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2027-01-12",
+  "dateModified": "2027-01-12",
+  "lastVerified": "2026-12-10",
+  "sources": [
+    {
+      "title": "Marketing Management, 16th Edition: Developing a Positioning Strategy (preview)",
+      "url": "https://www.oreilly.com/library/view/marketing-management-16th/9780135323199/xhtml/fileP7001017702000000000000000001426.xhtml",
+      "publisher": "Pearson, by Philip Kotler, Kevin Lane Keller and Alexander Chernev, via O'Reilly",
+      "date": "2021",
+      "accessed": "2026-12-10",
+      "establishes": "The authors' definition of positioning as designing an offering and image to occupy a distinctive place in the target market's minds, and the section headings on frame of reference, points of difference and parity, and the positioning statement.",
+      "limitation": "Preview only; the sections on points of difference, parity and the statement format were not readable."
+    },
+    {
+      "title": "Brand Positioning: The Foundation for Building a Strong Brand (chapter excerpt)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781119533184.excerpt.pdf",
+      "publisher": "Wiley, chapter by Alice M. Tybout, Kellogg School",
+      "date": "not shown in the excerpt",
+      "accessed": "2026-12-10",
+      "establishes": "A four-element statement (target, frame of reference, point of difference, reason to believe) and the description of positioning as how a company would like consumers to think about a brand.",
+      "limitation": "Not by Kotler or Keller; edition not stated in the excerpt; fetcher returned a stored copy retrieved 4 December 2026."
+    },
+    {
+      "title": "The Positioning Era Cometh",
+      "url": "https://ries.com/about/positioning-articles",
+      "publisher": "Ries & Ries, reprint of the Advertising Age series by Al Ries and Jack Trout",
+      "date": "1972",
+      "accessed": "2026-12-10",
+      "establishes": "The 1972 argument that a company must create a position in the prospect's mind, and that the mind accepts only information matching prior knowledge or experience.",
+      "limitation": "Reprint hosted by the authors' firm; fetcher returned a stored copy retrieved 9 December 2026; the page gives no statement template."
+    },
+    {
+      "title": "Keller, Chapter 3: Brand Positioning and Values (slide deck)",
+      "url": "https://www.slideshare.net/slideshow/keller-sbm3-03/4675633",
+      "publisher": "SlideShare, credited to Kevin Lane Keller (Tuck School of Business); uploader not confirmed",
+      "date": "not shown",
+      "accessed": "2026-12-10",
+      "establishes": "Definitions of points of difference, points of parity, competitive frame of reference as category membership, and brand mantra as presented in the deck.",
+      "limitation": "Not verified against the textbook; uploader not confirmed; fetcher returned a stored copy retrieved 14 November 2026."
+    },
+    {
+      "title": "Clarity and Discovery Through Value Positioning Statements",
+      "url": "https://productbitesforlife.substack.com/p/clarity-and-discovery-through-value",
+      "publisher": "Product Bites for Life, by Milos Belcevic",
+      "date": "27 May 2023",
+      "accessed": "2026-12-10",
+      "establishes": "The six parts of Moore's value positioning statement as reported by the author, citing Crossing the Chasm, 3rd edition, page 186.",
+      "limitation": "Secondary source; the book was not read; fetcher returned a stored copy retrieved 28 October 2026."
+    },
+    {
+      "title": "An Introduction to Positioning",
+      "url": "https://aprildunford.com/post/an-introduction-to-positioning",
+      "publisher": "April Dunford",
+      "date": "4 May 2020",
+      "accessed": "2026-12-10",
+      "establishes": "Dunford's definition of positioning and her list of five components, which the page calls the blanks of the positioning statement.",
+      "limitation": "Only the definition and component names were returned by the fetcher; her book was not read."
+    },
+    {
+      "title": "The History of Positioning",
+      "url": "https://ries.com/about/history-of-positioning",
+      "publisher": "Ries & Ries",
+      "date": "not shown",
+      "accessed": "2026-12-10",
+      "establishes": "That the Ries and Trout series ran in Advertising Age in April and May 1972 and that the book Positioning: The Battle for Your Mind was published in 1981.",
+      "limitation": "Published by the authors' own firm; the page's account of origins is its own."
+    },
+    {
+      "title": "Positioning Statement Framework (For [target] who [need], our [brand] is...)",
+      "url": "https://umbrex.com/resources/frameworks/marketing-frameworks/positioning-statement-framework-for-target-who-need-our-brand-is/",
+      "publisher": "Umbrex",
+      "date": "not shown",
+      "accessed": "2026-12-10",
+      "establishes": "A one-sentence template said to be popularized by Moore in 1991, and a list of eight common pitfalls.",
+      "limitation": "Secondary framework library; the pitfalls are its own opinion; fetcher returned a stored copy retrieved 9 December 2026."
+    },
+    {
+      "title": "Five Components of Effective Positioning: An Obviously Awesome Book Summary, Part 2",
+      "url": "https://www.heinzmarketing.com/blog/five-components-of-effective-positioning-an-obviously-awesome-book-summary-part-2/",
+      "publisher": "Heinz Marketing, by Sarah Threet",
+      "date": "27 September 2023",
+      "accessed": "2026-12-10",
+      "establishes": "A third-party summary of Dunford's five components with a sixth, trends, as a bonus.",
+      "limitation": "Summary by a marketing firm, not by Dunford; fetcher returned a stored copy retrieved 9 December 2026."
+    }
+  ],
+  "cta": {
+    "heading": "If you are working on your own positioning",
+    "text": "A discovery session is a focused conversation about your alternatives, your segment and the evidence behind what makes you different.",
+    "label": "Book a discovery session",
+    "href": "/discovery"
+  },
+  "related": [
+    "/intelligence",
+    "/blog/evaluate-a-brand-beyond-its-logo"
+  ],
+  "editorNotes": [
+    "Drafted 2026-12-10 from nine pages opened that day. Re-read every source before the 2027-01-12 publish date.",
+    "Moore's template is reported through a secondary source (Belcevic, citing Crossing the Chasm 3rd ed. p. 186) and a second variant on the Umbrex page; the book was not read. Replace with the primary wording if a copy becomes available.",
+    "Keller's definitions come from a third-party SlideShare deck; the Kotler Keller Chernev preview gave only a definition and section headings.",
+    "Dunford's components differ between her page (five), the Heinz summary (five plus trends) and other summaries (six); the article quotes her page only.",
+    "Ledgerleaf is invented. Confirm no real company uses the name before publishing."
+  ],
+  "image": "/assets/images/journal/how-to-write-a-brand-positioning-statement.webp",
+  "imageAlt": "Four numbered tiles naming the positioning frameworks compared: Kotler and Keller, Ries and Trout, Moore and Dunford"
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "landing-page-or-website-what-to-build-first",
+  "status": "published",
+  "pillar": "Journal",
+  "title": "Landing Page or Website: What an Indian Startup Builds First",
+  "description": "A decision guide for Indian startups running a campaign: when a landing page, microsite or full website comes first, using Google, Baymard and NN/g guidance.",
+  "shortAnswer": "None of the sources read here says which format to build first. They describe what any page you send paid traffic to should do: match the ad, state clearly what is offered, load and respond fast, and stay easy to use [S1][S2][S3][S4][S5][S6]. From that, a startup can reasonably build the narrowest page that can do those jobs for the campaign at hand, and widen to a microsite or full website only when the offer, audience or content genuinely needs it. The decision table in this article is SQUARGRAPH™'s own proposal, not a sourced standard.",
+  "body": [
+    {
+      "type": "callout",
+      "label": "SQUARGRAPH™ editorial proposal.",
+      "text": "The decision table and checklist below are our own working framework. The Google, Baymard and Nielsen Norman Group pages cited describe how pages are measured or how users behave. None of them tells a startup whether to build a landing page, a microsite or a full website first, and none promises a result from any choice."
+    },
+    {
+      "type": "h2",
+      "text": "What the question is really asking"
+    },
+    {
+      "type": "p",
+      "text": "\"Landing page, microsite or website\" is a question about scope. For this article we use these as working terms, which are ours and not drawn from any source: a landing page is one focused page built for one offer and one action; a microsite is a small, separate set of pages built around a single campaign or product; a full website is the company's main, lasting home with navigation across everything it does. Where a startup draws those lines will differ."
+    },
+    {
+      "type": "p",
+      "text": "What the sources do give us is a set of tests that any of the three has to pass once you send people to it. That makes the useful question: what is the smallest build that passes those tests for this campaign?"
+    },
+    {
+      "type": "h2",
+      "text": "What Google says a page that receives ad traffic should do"
+    },
+    {
+      "type": "p",
+      "text": "Google's help page defines landing page experience as \"a measure that Google Ads uses to estimate how relevant and useful your website's landing page will be to people who click your ad\" [S3]. It adds that higher-rated pages \"are usually well organized and have text that relates to a person's search terms\" and that advertisers \"should make sure your landing page is clear and useful to customers\" [S3]. Keywords can have one of three statuses, above average, average or below average, and a below average status means you might want to consider changes to the landing page [S3]. These statements apply to Google Ads. We use them as a reasonable prompt for other paid channels, but the page does not claim they apply elsewhere."
+    },
+    {
+      "type": "p",
+      "text": "Google's separate guidance on optimising ads and landing pages is more specific [S4]. It says to \"choose a landing page that closely matches your ad and keywords\", to \"provide useful, original information on your landing page about whatever you're advertising\", to \"be clear about your product or service and what it does\" and not to \"make people hunt around for information they might need\" [S4]. It also says that \"many of your customers will be visiting your website on a mobile device\" and points advertisers to checking whether mobile site speed is costing them customers [S4]. Neither Google page shows a date, so read the live versions before acting."
+    },
+    {
+      "type": "p",
+      "text": "Our reading, not Google's statement: a page that has to match one ad and one promise is easier to keep relevant when it is built for that promise. A general homepage can match many things loosely."
+    },
+    {
+      "type": "h2",
+      "text": "What Core Web Vitals add: three measurable page tests"
+    },
+    {
+      "type": "p",
+      "text": "Google's web.dev documentation defines three Core Web Vitals. Largest Contentful Paint (LCP) \"measures perceived load speed and marks the point in the page load timeline when the page's main content has likely loaded\" [S2]. Interaction to Next Paint (INP) \"measures responsiveness and quantifies the experience users feel when trying to interact with the page\" [S2]. Cumulative Layout Shift (CLS) \"measures visual stability and quantifies the amount of unexpected layout shift of visible page content\" [S2]."
+    },
+    {
+      "type": "table",
+      "caption": "Core Web Vitals thresholds as published on web.dev, read on 10 December 2026. The thresholds page also gives a poor boundary for each metric; the page text we read does not give a range for the middle category beyond naming it \"needs improvement\".",
+      "head": [
+        "Metric",
+        "What it measures",
+        "Good",
+        "Poor"
+      ],
+      "rows": [
+        [
+          "LCP, Largest Contentful Paint [S2]",
+          "Perceived load speed",
+          "2.5 seconds or less (\"≤2500 ms\")",
+          "More than 4 seconds (\">4000 ms\")"
+        ],
+        [
+          "INP, Interaction to Next Paint [S2]",
+          "Responsiveness to interaction",
+          "200 milliseconds or less",
+          "More than 500 milliseconds"
+        ],
+        [
+          "CLS, Cumulative Layout Shift [S2]",
+          "Visual stability",
+          "0.1 or less",
+          "More than 0.25"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The thresholds are judged at the 75th percentile: web.dev says \"we use the 75th percentile value of all page views to that page or site\" [S2], and its overview says a good threshold to measure is the 75th percentile of page loads, segmented across mobile and desktop devices [S1]. In plain terms, a page passes when most of its real visits, not its best test run, meet the \"good\" values. The overview also says LCP should occur within 2.5 seconds of when the page first starts loading, INP should be 200 milliseconds or less and CLS should be 0.1 or less [S1]."
+    },
+    {
+      "type": "p",
+      "text": "The sources do not say that a landing page is easier to keep inside these limits than a larger site. That is our inference: fewer templates, scripts and sections generally give fewer things that can slow a page or shift its layout. It would need to be checked on your own pages with real-visit data, and it does not hold if a small page is loaded with heavy embeds, tags or images."
+    },
+    {
+      "type": "h2",
+      "text": "What Baymard and Nielsen Norman Group add on forms and clarity"
+    },
+    {
+      "type": "p",
+      "text": "Baymard Institute, a usability research firm, reported in a 2019 article that \"the average e-commerce site has 12.8 form fields in their checkout flow\" and that sites can achieve a guest checkout with as few as 6 to 8 form fields, including credit card fields [S5]. The figures come from its benchmark of the 60 largest e-commerce sites [S5]. This is checkout research on large online shops. It does not measure lead forms, demo requests or sign-ups, and it is from 2019. We cite it only as evidence that form length is something researchers examine and that shorter checkouts are achievable, not as a target for your form."
+    },
+    {
+      "type": "p",
+      "text": "Nielsen Norman Group's Jakob Nielsen summarised Microsoft Research work on page dwell times in 2011: \"Users often leave Web pages in 10–20 seconds\", and the first 10 seconds of a page visit are critical for deciding whether a user stays [S6]. He advised communicating the value proposition within 10 seconds [S6]. The data are over a decade old and cover web pages in general, not Indian audiences or paid campaigns, so treat the numbers as a prompt to test your own first screen rather than as a benchmark."
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Read together, the sources point to the same few properties whatever you build: the page matches what brought the visitor there, says plainly what is offered, loads and responds quickly on a phone, and asks for little. They are silent on how many pages that takes. Format is a scope decision, and the sources do not make it for you."
+    },
+    {
+      "type": "h2",
+      "text": "A decision table for Indian startups"
+    },
+    {
+      "type": "callout",
+      "label": "SQUARGRAPH™ proposal.",
+      "text": "This table is our own heuristic. It has not been validated against campaign outcomes. Each row's \"why\" is our reasoning from the tests above, with the supporting source shown where one applies."
+    },
+    {
+      "type": "table",
+      "caption": "Which format to build first, by situation. SQUARGRAPH™ proposal, not a sourced standard.",
+      "head": [
+        "Your situation",
+        "Build first",
+        "Why (our reasoning)",
+        "What would change the answer"
+      ],
+      "rows": [
+        [
+          "One offer, one audience, a defined campaign window, and no existing site or a weak one",
+          "A landing page",
+          "One page can match one ad and state one offer clearly, which is what the Google guidance asks for [S3][S4]. In our judgment it is also the smallest surface to keep inside the Core Web Vitals limits, though the sources do not test this.",
+          "Visitors need to compare several products, or need proof and detail that does not fit one page"
+        ],
+        [
+          "A launch or product with its own story, audience or content that does not fit the main site, running for a limited period",
+          "A microsite",
+          "A small set of pages can carry more explanation than one page without taking on the whole company's navigation. The sources do not address microsites, so this is a judgment call.",
+          "If the content is likely to live beyond the campaign, building it into the main site may avoid a second property to maintain"
+        ],
+        [
+          "Several offers or audiences, an ongoing need to be found by people who do not yet know you, and a business that will outlast this campaign",
+          "A full website, with campaign pages added as needed",
+          "A site that serves many visitor needs gives campaign pages somewhere to link into and gives visitors a way to verify the company. Google's guidance to not make people \"hunt around\" [S4] argues for clear structure.",
+          "A tight budget or a fixed campaign date may mean one strong landing page ships first and the site follows"
+        ],
+        [
+          "A live site that already exists but performs poorly for a specific campaign",
+          "A new landing page on the existing site, or an improved existing page",
+          "If a page already exists, the first question is whether it matches the ad and passes the tests above [S3][S4][S2], not whether a new property is needed.",
+          "A site that fails basic load or usability tests across most pages may need broader work"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A pre-launch checklist for whichever format you pick"
+    },
+    {
+      "type": "p",
+      "text": "The checklist below is our own, assembled from the guidance above. Each item names the source it rests on where there is one."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Write the one promise the ad makes, and check that the page says the same thing in its headline and first screen [S4][S3].",
+        "State what is offered, for whom, and what to do next, so a first-time visitor can tell within a few seconds. This is our test; Nielsen's 10-second figure is a reason to take it seriously [S6].",
+        "Check the page on a real mobile device, since Google notes that many customers will arrive on mobile [S4].",
+        "Measure LCP, INP and CLS on the live page, against 2.5 seconds, 200 milliseconds and 0.1, using real-visit data where it exists [S2][S1].",
+        "Count the form fields and remove any you cannot justify. Baymard's work shows shorter checkout forms are possible, though it does not set a number for your form [S5].",
+        "Make sure the page does not make people hunt around for the information they need to decide [S4].",
+        "Decide in advance what would justify widening to a microsite or full website, such as a second offer, a second audience or content that no longer fits one page.",
+        "Re-check after launch, because pages and platform guidance change."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where SQUARGRAPH™ fits, and where it does not"
+    },
+    {
+      "type": "p",
+      "text": "SQUARGRAPH™ is a branding and digital experience studio that sells website and digital experience work, described on its [Websites & Digital Experiences](/websites-digital-experiences) page, and brand audits including the [Brand Growth Audit](/audit). A recommendation to build a bigger or smaller site can benefit a seller of site-building, which is why we show the reasoning and label the table as a proposal. A well-run landing page built in-house, or by another provider, can pass every test in this article."
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "It cannot say that a landing page, microsite or full website will produce more leads, lower costs or higher conversion. No source read here compares the three formats.",
+        "The Google Ads pages describe Google Ads and show no date [S3][S4]. Platform rules for Meta, LinkedIn or others were not read.",
+        "The Baymard figures are from 2019 e-commerce checkout research [S5], and the Nielsen Norman Group figures are from 2011 [S6]. Neither is Indian data and neither covers lead-generation pages.",
+        "Core Web Vitals thresholds are Google's published guidance and can change. The thresholds page we read was last updated 7 May 2025 [S2] and the overview 31 October 2024 [S1].",
+        "Our fetcher returned stored copies of pages retrieved between 7 and 9 December 2026. Confirm any quoted wording on the live page.",
+        "Whether a smaller page is easier to keep fast and relevant is our inference and has not been tested here."
+      ]
+    }
+  ],
+  "methodology": "On 9 and 10 December 2026 we searched for published guidance on Core Web Vitals, Google Ads landing page experience, form length and page clarity, and opened six pages [S1][S2][S3][S4][S5][S6] through an automated fetcher that returns summaries and quoted passages, often from stored copies. We kept only wording the fetcher returned in quotation marks or as plainly stated figures, and recorded each claim, URL and supporting text in a ledger. Where a page did not support a claim, we removed it. The search tool was US-based, so results may differ for readers in India. We did not test any website or campaign, interview any startup or measure any page's performance. The decision table and checklist are SQUARGRAPH™'s editorial proposal and are labelled as such.",
+  "disclosure": "SQUARGRAPH™ sells website and digital experience design and development and brand services, so it has a commercial interest in startups investing in landing pages, microsites and websites. No publisher named here paid for or reviewed this article. The decision table is SQUARGRAPH™'s editorial proposal and no price is given. Pages were read on 10 December 2026 and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2027-01-19",
+  "dateModified": "2027-01-19",
+  "lastVerified": "2026-12-10",
+  "sources": [
+    {
+      "title": "Web Vitals",
+      "url": "https://web.dev/articles/vitals",
+      "publisher": "Google, web.dev",
+      "date": "Published 4 May 2020, last updated 31 October 2024 (as shown on the page)",
+      "accessed": "2026-12-10",
+      "establishes": "That LCP, INP and CLS measure loading, interactivity and visual stability, the 2.5 seconds, 200 milliseconds and 0.1 targets, and that a good threshold to measure is the 75th percentile of page loads segmented across mobile and desktop.",
+      "limitation": "Read at the canonical URL through a fetcher returning a stored copy (retrieved 9 December 2026)."
+    },
+    {
+      "title": "How the Core Web Vitals metrics thresholds were defined",
+      "url": "https://web.dev/articles/defining-core-web-vitals-thresholds",
+      "publisher": "Google, web.dev",
+      "date": "Published 21 May 2020, last updated 7 May 2025 (as shown on the page)",
+      "accessed": "2026-12-10",
+      "establishes": "Definitions of LCP, INP and CLS, the good and poor thresholds for each, and the use of the 75th percentile of page views.",
+      "limitation": "Does not set a range for the needs improvement category in the text we read; read through a fetcher returning a stored copy."
+    },
+    {
+      "title": "Landing page experience: Definition",
+      "url": "https://support.google.com/google-ads/answer/1659694/",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-10",
+      "establishes": "Google's definition of landing page experience, its three statuses, and its statement that landing pages should be clear and useful.",
+      "limitation": "Applies to Google Ads; no date shown on the page; lists no specific factors or improvement steps in the text we read."
+    },
+    {
+      "title": "Optimize your ads and landing pages",
+      "url": "https://support.google.com/google-ads/answer/6238826?hl=en",
+      "publisher": "Google Ads Help",
+      "accessed": "2026-12-10",
+      "establishes": "Google's guidance to match the landing page to the ad and keywords, provide useful original information, be clear about the product or service, avoid making people hunt for information, and consider mobile visitors and site speed.",
+      "limitation": "Applies to Google Ads; no date shown on the page."
+    },
+    {
+      "title": "Checkout optimization: from 16 form fields to 8",
+      "url": "https://baymard.com/research-articles/checkout-optimization-from-16-fields-to-8",
+      "publisher": "Baymard Institute, by Christian Holst",
+      "date": "21 June 2019",
+      "accessed": "2026-12-10",
+      "establishes": "That Baymard's benchmark of 60 large e-commerce sites found an average of 12.8 checkout form fields and that a guest checkout can be done with 6 to 8 fields.",
+      "limitation": "E-commerce checkout research from 2019, not lead forms; the page mixes a 2019 date with references to late-2019 data."
+    },
+    {
+      "title": "How Long Do Users Stay on Web Pages?",
+      "url": "https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/",
+      "publisher": "Nielsen Norman Group, by Jakob Nielsen",
+      "date": "11 September 2011",
+      "accessed": "2026-12-10",
+      "establishes": "That users often leave web pages in 10 to 20 seconds, that the first 10 seconds are critical, and the advice to communicate the value proposition within 10 seconds.",
+      "limitation": "Summarises 2011 Microsoft Research dwell-time data on web pages in general; not specific to India, paid traffic or landing pages."
+    }
+  ],
+  "cta": {
+    "heading": "If you are deciding what to build for a campaign",
+    "text": "A discovery session is a focused conversation about the offer, audience and timeline, and whether a landing page, microsite or site is the right scope.",
+    "label": "Book a discovery session",
+    "href": "/discovery"
+  },
+  "related": [
+    "/websites-digital-experiences",
+    "/audit",
+    "/intelligence",
+    "/blog/marketing-audit-before-scaling-paid-ads"
+  ],
+  "editorNotes": [
+    "Drafted and sourced 2026-12-10 from six pages read through a fetcher returning stored copies (retrieved 7 to 9 December 2026). Re-read every source on the live web before the 2027-01-19 publish date.",
+    "Removed during drafting as unverified: any claim about Indian mobile share or load-time expectations, any conversion or bounce-rate lift from fewer form fields or faster pages, any statement that Google ranks or prices by landing page speed, any claim that microsites help or hurt SEO.",
+    "Status of the decision table: SQUARGRAPH™ proposal, untested. No cover image set; accept the default Journal social image or add one before publish."
+  ],
+  "image": "/assets/images/journal/landing-page-or-website-what-to-build-first.webp",
+  "imageAlt": "Three tiles showing Google Core Web Vitals good thresholds: LCP 2.5 seconds or less, INP 200 milliseconds or less, CLS 0.1 or less"
+}
