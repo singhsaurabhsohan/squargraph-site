@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10
+
+### Added
+
+- Three further reviewed Journal articles, scheduled weekly: brand positioning statements (12 Jan 2027), landing page or website first (19 Jan 2027) and founder-led thought leadership research (26 Jan 2027). Each was drafted, then fact-checked independently against its sources; unverifiable claims were removed. They stay out of public output until their date.
+- Cover graphics for the three new articles.
+
 ## 2026-12-09
 
 ### Added

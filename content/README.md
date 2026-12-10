@@ -34,5 +34,8 @@ Current schedule: 2026-12-01 branding costs guide (live), 2026-12-08 agency type
 | 2026-12-22 | How to read directories when shortlisting a Delhi NCR branding agency |
 | 2026-12-29 | How to evaluate a brand beyond its logo |
 | 2027-01-05 | Marketing audit before scaling paid ads |
+| 2027-01-12 | How to write a brand positioning statement for a startup |
+| 2027-01-19 | Landing page or website: what an Indian startup builds first |
+| 2027-01-26 | Founder-led thought leadership: what the research says |
 
 Set `image` (under `/assets/images/journal/`) and `imageAlt` on each article. The Intelligence front page rebuilds from `node tools/build-articles.mjs`.
