@@ -211,3 +211,27 @@
 
 .footer-cities a:hover, .footer-cities a:focus-visible { text-decoration: underline; }
 .footer-finish > .footer-cities { width: min(100%, 1760px); margin-inline: auto; }
+
+/* Six first-party links in two even rows where the brand column is narrow. */
+.site-footer.site-footer--illustrated .social-links {
+  display: grid !important;
+  grid-template-columns: repeat(3, 44px);
+  gap: 8px !important;
+  justify-content: start;
+}
+.site-footer--illustrated .social-links .social-link {
+  color: #f8f6ec !important;
+  border: 1px solid #f3f0e747 !important;
+  background: transparent !important;
+}
+.site-footer--illustrated .social-links .social-link:is(:hover, :focus-visible) {
+  color: #f8f6ec !important;
+  background: #2e4538 !important;
+}
+.site-footer--illustrated .social-links .social-link:focus-visible {
+  outline: 2px solid #d3e0c1;
+  outline-offset: 3px;
+}
+@media (min-width: 360px) and (max-width: 1150px) {
+  .site-footer.site-footer--illustrated .social-links { grid-template-columns: repeat(6, 44px); }
+}
