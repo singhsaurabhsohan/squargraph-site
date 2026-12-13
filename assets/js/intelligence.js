@@ -30,7 +30,7 @@
   // Each filter maps to exactly one content type. "all" shows everything.
   var FILTER_TYPE_MAP = {
     all: null,
-    study: ["study", "article"],
+    study: ["study"],
     article: ["article"],
     signal: ["signal"],
     observation: ["observation"]
@@ -39,17 +39,20 @@
   document.addEventListener("DOMContentLoaded", init);
 
   function init() {
+    var status = document.getElementById("intel-feed-status");
+    if (status) status.textContent = "Loading research…";
     fetch(DATA_URL, { cache: "no-store" })
       .then(function (res) {
         if (!res.ok) throw new Error("Failed to load intelligence.json (" + res.status + ")");
         return res.json();
       })
       .then(function (data) {
-        // published:false entries are drafts - excluded entirely, at the source.
-        var all = (data.entries || []).filter(function (e) { return e.published !== false; });
+        // Only entries marked for publication appear in the archive.
+        var all = (data.entries || []).filter(function (e) { return e.published === true; });
         state.entries = sortEntries(all);
         renderAll();
         bindFilters();
+        revealLinkedResearch();
       })
       .catch(function (err) {
         console.error("[Intelligence] ", err);
@@ -83,11 +86,11 @@
   }
 
   function renderError() {
-    var ids = ["studies-feed", "signals-feed", "articles-feed", "observations-feed"];
-    ids.forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.innerHTML = '<p class="intel-feed-error">Unable to load Intelligence content right now.</p>';
-    });
+    document.querySelectorAll("[data-feed-section]").forEach(function (section) { section.hidden = true; });
+    var status = document.getElementById("intel-feed-status");
+    if (status) status.innerHTML = 'Could not load the archive. <a href="/intelligence#research">Reload the page</a> or <a href="/blog">read the Journal</a>.';
+    var retry = status && status.querySelector("a");
+    if (retry) retry.addEventListener("click", function (event) { event.preventDefault(); window.location.reload(); });
   }
 
   /* ============================================================
@@ -177,6 +180,7 @@
             '<span class="bq-card-sector">' + esc(item.category) + "</span>" +
             statusHTML +
           "</div>" +
+          '<h4 class="bq-card-title">' + esc(item.title || item.brandName) + "</h4>" +
           brandHTML +
         "</div>" +
         mediaHTML(item, "study") +
@@ -209,8 +213,6 @@
   }
 
   function signalCardHTML(item) {
-    var allSignals = state.entries.filter(function (e) { return e.type === "signal"; });
-    var num = "Signal " + String(allSignals.indexOf(item) + 1).padStart(3, "0");
     var tags = (item.tags || []).map(function (t) {
       return '<span class="signal-tag">' + esc(t) + "</span>";
     }).join("");
@@ -218,7 +220,6 @@
     return (
       '<div class="signal-card' + (item.media && item.media.type && item.media.type !== "none" ? " signal-card--has-media" : "") + ' fade-up" data-entry-type="signal">' +
         mediaHTML(item, "signal") +
-        '<p class="signal-num">' + num + "</p>" +
         '<p class="signal-date">' + formatDate(item.date, "month-year") + "</p>" +
         '<p class="signal-text">' + esc(item.excerpt) + "</p>" +
         '<div class="signal-tags">' + tags + "</div>" +
@@ -252,7 +253,7 @@
             '<span class="study-row-date">' + dateLabel + "</span>" +
           "</div>" +
           '<div class="study-row-content">' +
-            '<h3 class="study-row-title" style="color:var(--textmuted);">' + esc(item.title) + "</h3>" +
+            '<h4 class="study-row-title" style="color:var(--textmuted);">' + esc(item.title) + "</h4>" +
             '<p class="study-row-excerpt" style="color:var(--textmuted);">' + esc(item.excerpt) + "</p>" +
           "</div>" +
           '<span class="study-row-arrow" style="color:var(--bordergray);">→</span>' +
@@ -268,7 +269,7 @@
         "</div>" +
         '<div class="study-row-content">' +
           mediaHTML(item, "article") +
-          '<h3 class="study-row-title">' + esc(item.title) + "</h3>" +
+          '<h4 class="study-row-title">' + esc(item.title) + "</h4>" +
           '<p class="study-row-excerpt">' + esc(item.excerpt) + "</p>" +
           byline(item, false) +
         "</div>" +
@@ -293,7 +294,7 @@
     var body =
       '<p class="observation-date">' + formatDate(item.date, "long") + "</p>" +
       '<div>' +
-        (item.title ? '<h3 class="observation-title">' + esc(item.title) + "</h3>" : "") +
+        (item.title ? '<h4 class="observation-title">' + esc(item.title) + "</h4>" : "") +
         '<p class="observation-text">' + esc(item.excerpt) + "</p>" +
         byline(item, false) +
       "</div>";
@@ -323,6 +324,7 @@
   function bindFilters() {
     var bar = document.getElementById("intel-filter-bar");
     if (!bar) return;
+    bar.hidden = false;
     var buttons = bar.querySelectorAll("[data-filter]");
     buttons.forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -331,7 +333,7 @@
         buttons.forEach(function (b) {
           var active = b === btn;
           b.classList.toggle("intel-filter-active", active);
-          b.setAttribute("aria-selected", active ? "true" : "false");
+          b.setAttribute("aria-pressed", active ? "true" : "false");
         });
         applyFilter(filter);
       });
@@ -345,9 +347,23 @@
     sections.forEach(function (section) {
       var sectionType = section.getAttribute("data-feed-section");
       var visible = filter === "all" || (allowedTypes && allowedTypes.indexOf(sectionType) !== -1);
-      section.style.display = visible ? "" : "none";
+      section.hidden = !visible;
     });
+    var status = document.getElementById("intel-feed-status");
+    var count = allowedTypes ? byType(allowedTypes).length : state.entries.length;
+    if (status) status.textContent = count + (count === 1 ? " entry" : " entries");
   }
+
+  function revealLinkedResearch() {
+    var id = window.location.hash.slice(1);
+    var target = document.getElementById(id);
+    if (!target || !target.closest("[data-feed-section]")) return;
+    if (target.closest("[data-feed-section]").hidden) {
+      document.querySelector('#intel-filter-bar [data-filter="all"]').click();
+    }
+    target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", revealLinkedResearch);
 
   /* ---------- helpers ---------- */
   function emptyState(msg) {
@@ -373,12 +389,3 @@
     return dateStr;
   }
 })();
-
-/* Dateline: today's date in India, set on load so the static page never shows a stale date */
-document.addEventListener("DOMContentLoaded", function () {
-  var el = document.getElementById("np-date");
-  if (!el) return;
-  try {
-    el.textContent = new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
-  } catch (e) { /* keep static text */ }
-});

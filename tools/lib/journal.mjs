@@ -77,7 +77,7 @@ export function renderJournalCards(published) {
 
 const frontImage = (a, eager) => (a.image ? `<img src="${esc(a.image)}" width="1600" height="900" alt="${esc(a.imageAlt || '')}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />` : '');
 
-/** Newspaper front page of the Journal on /intelligence: newest article leads, the next three form the rail. */
+/** Editorial front page of the Journal on /intelligence: newest article leads, the next three form the rail. */
 export function renderJournalFront(published) {
   if (!published.length) return '      <p class="np-empty">The first Journal articles are on their way.</p>';
   const [lead, ...rest] = published;
@@ -85,14 +85,14 @@ export function renderJournalFront(published) {
   const url = (a) => `/blog/${esc(a.slug)}`;
   const meta = (a) => `By ${esc(a.author.name)} · ${readingMinutes(a)} min read`;
   const leadHtml = `      <article class="np-lead" data-journal-slug="${esc(lead.slug)}">
-        ${lead.image ? `<a class="np-lead-media" href="${url(lead)}" tabindex="-1" aria-hidden="true">${frontImage(lead, true)}</a>` : ''}
+        ${lead.image ? `<div class="np-lead-media">${frontImage(lead, true)}</div>` : ''}
         <p class="np-kicker">${esc(lead.pillar)} <span aria-hidden="true">·</span> <time datetime="${esc(lead.datePublished)}">${esc(fmtDate(lead.datePublished))}</time></p>
-        <h2 class="np-lead-title"><a href="${url(lead)}">${esc(lead.title)}</a></h2>
+        <h3 class="np-lead-title"><a href="${url(lead)}">${esc(lead.title)}</a></h3>
         <p class="np-lead-dek">${esc(lead.description)}</p>
         <p class="np-meta">${meta(lead)}</p>
       </article>`;
   const railHtml = rail.length ? `      <aside class="np-rail" aria-label="More from the Journal">
-        <h3 class="np-rail-head">More from the Journal</h3>
+        <p class="np-rail-head">Recent articles</p>
 ${rail.map((a) => `        <article class="np-story" data-journal-slug="${esc(a.slug)}">
           <div class="np-story-text">
             <p class="np-kicker">${esc(a.pillar)} <span aria-hidden="true">·</span> <time datetime="${esc(a.datePublished)}">${esc(fmtDate(a.datePublished))}</time></p>
@@ -100,7 +100,7 @@ ${rail.map((a) => `        <article class="np-story" data-journal-slug="${esc(a.
             <p class="np-story-dek">${esc(a.description)}</p>
             <p class="np-meta">${meta(a)}</p>
           </div>
-          ${a.image ? `<a class="np-story-media" href="${url(a)}" tabindex="-1" aria-hidden="true">${frontImage(a, false)}</a>` : ''}
+          ${a.image ? `<div class="np-story-media">${frontImage(a, false)}</div>` : ''}
         </article>`).join('\n')}
       </aside>` : '';
   return `${leadHtml}\n${railHtml}`.replace(/\n$/, '');
