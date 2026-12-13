@@ -30,7 +30,7 @@
 }
 .site-footer.site-footer--illustrated .footer-inner,
 .site-footer.site-footer--illustrated .footer-grid {
- display:grid; grid-template-columns:minmax(215px,1.25fr) repeat(4,minmax(0,1fr)) minmax(250px,1.55fr) !important;
+ display:grid; grid-template-columns:minmax(284px,1.45fr) repeat(4,minmax(0,1fr)) minmax(250px,1.55fr) !important;
  align-items:start; gap:clamp(18px,1.7vw,30px); width:100% !important; max-width:1760px !important;
  margin:0 auto !important; padding:0 0 40px !important;
 }
@@ -212,14 +212,17 @@
 .footer-cities a:hover, .footer-cities a:focus-visible { text-decoration: underline; }
 .footer-finish > .footer-cities { width: min(100%, 1760px); margin-inline: auto; }
 
-/* Six first-party links in two even rows where the brand column is narrow. */
+/* Keep all six profiles on one line, with room reserved in the brand column. */
 .site-footer.site-footer--illustrated .social-links {
   display: grid !important;
-  grid-template-columns: repeat(3, 44px);
-  gap: 8px !important;
-  justify-content: start;
+  grid-template-columns: repeat(6, minmax(0, 44px));
+  width: min(100%, 304px);
+  gap: 0 !important;
+  justify-content: space-between;
 }
 .site-footer--illustrated .social-links .social-link {
+  width: 100% !important;
+  min-width: 0 !important;
   color: #f8f6ec !important;
   border: 1px solid #f3f0e747 !important;
   background: transparent !important;
@@ -231,7 +234,4 @@
 .site-footer--illustrated .social-links .social-link:focus-visible {
   outline: 2px solid #d3e0c1;
   outline-offset: 3px;
-}
-@media (min-width: 360px) and (max-width: 1150px) {
-  .site-footer.site-footer--illustrated .social-links { grid-template-columns: repeat(6, 44px); }
 }
