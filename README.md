@@ -70,7 +70,7 @@ The public site uses standard browser navigation at every screen size. At 1200px
 
 - `sitemap.xml` lists only `https://squargraph.com/` URLs. A sitemap cannot list another host's URLs, and the validator fails if one is added.
 - Other hosts serve their own sitemaps, and `robots.txt` references them:
-  - `https://axischronicle.squargraph.com/sitemap.xml`
+  - `https://watch.squargraph.com/sitemap.xml`
   - `https://studio.squargraph.com/sitemap.xml`
 - The Studio app runs on `studio.squargraph.com`, outside this repository. It must serve `/sitemap.xml` and its own `robots.txt`. The `/design`, `/photo`, `/motion`, `/cinema`, `/cgi`, `/watermark` and `/cloud` routes on this site redirect there (`_redirects`, `workers/site-media.js`).
 - `/blog` and `/intelligence` must stay crawlable, and the validator checks this. App and auth routes are kept out of search through `robots.txt` and `X-Robots-Tag` headers in `_headers`.
