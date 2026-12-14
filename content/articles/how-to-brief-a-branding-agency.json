@@ -1,0 +1,282 @@
+{
+  "slug": "how-to-brief-a-branding-agency",
+  "status": "draft",
+  "pillar": "Journal",
+  "title": "How to Brief a Branding Agency: What Published Guidance Says",
+  "description": "What the IPA, Design Council and others say a good agency brief contains, where briefs fail, and a one-page brief template for founders (SQUARGRAPH™ proposal).",
+  "shortAnswer": "A good brief is short, states the objective and the audience, names the budget and timescale, and sets one problem for the agency to solve. The IPA-backed BetterBriefs guide calls the objectives, target audience and budget the backbone of a brief and says objectives are the most critical yet most poorly defined element [S1]. The Design Council tells commissioners to state what they do, the objectives, timescales, deliverables and budget, and not to say what the design should be [S2]. The one-page template in this article is SQUARGRAPH™'s own proposal, built from those sources, and it is not a published standard.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What published guidance says a brief contains"
+    },
+    {
+      "type": "p",
+      "text": "We found no single standard for an agency brief. The guidance we could open comes from an advertising trade body, a UK design charity, a UK government business site and a trade-press article, and it overlaps more than it differs. The IPA-backed BetterBriefs guide, written by BetterBriefs and Mark Ritson, says \"a good client brief defines what a brand wants an agency to do\" and that \"the backbone consists of the objectives, the target audience and the budget\" [S1]. It adds that a single-minded brief contains only one key message and should hold \"everything you need and nothing you don't\" [S1]."
+    },
+    {
+      "type": "p",
+      "text": "The Design Council's step on briefing a designer says to \"start with the obvious\" (what you do and who you do it for), then cover \"the project's objectives, timescales, deliverables and budget\" [S2]. It also lists company background, target audience, responsibilities, delivery channels and technical or legal requirements [S2]. The nibusinessinfo.co.uk page lists company background, project background and aims, budget, timescale and design constraints, and notes that you may not know the full budget at this stage [S3]."
+    },
+    {
+      "type": "p",
+      "text": "The New Zealand Comms Council republishes the same BetterBriefs guidance. It says a brief should define the business problem and clarify objectives, and that before writing one a marketer should settle who they are targeting and what position the brand intends to occupy [S4]. The ISBA, the UK advertiser body, describes a 2026 member session on what separates strong briefs from weak ones and says clarity, focus and insight lead to more effective creative outcomes. The session content itself is members-only, so we cannot report what it recommends in detail [S5]."
+    },
+    {
+      "type": "table",
+      "caption": "What each source we opened says a brief should include. Wording is paraphrased from the pages named; a dash means we did not see it on the page we read.",
+      "head": [
+        "Element",
+        "IPA / BetterBriefs [S1]",
+        "Design Council [S2]",
+        "nibusinessinfo.co.uk [S3]",
+        "Comms Council NZ [S4]"
+      ],
+      "rows": [
+        [
+          "Objectives",
+          "Yes; called the most critical element",
+          "Yes",
+          "Project background and aims",
+          "Yes; with how success will be measured"
+        ],
+        [
+          "Target audience",
+          "Yes; part of the backbone",
+          "Yes",
+          "-",
+          "Yes; who you are targeting"
+        ],
+        [
+          "Budget",
+          "Yes; part of the backbone",
+          "Yes; asks what it should cover",
+          "Yes; may not be fully known",
+          "-"
+        ],
+        [
+          "Timescale",
+          "-",
+          "Yes; and how work is divided into stages",
+          "Yes; milestones if you have them",
+          "-"
+        ],
+        [
+          "Company background",
+          "-",
+          "Yes",
+          "Yes",
+          "-"
+        ],
+        [
+          "One problem or message",
+          "Yes; one key message",
+          "-",
+          "-",
+          "Yes; one problem or opportunity"
+        ],
+        [
+          "Constraints",
+          "-",
+          "Technical or legal requirements",
+          "Design constraints",
+          "-"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where briefs go wrong"
+    },
+    {
+      "type": "p",
+      "text": "BetterBriefs says poor briefs \"don't allow agencies to solve problems or seize opportunities identified by marketers\", and that the root cause is often marketers and agencies not agreeing what a good brief looks like [S1]. It also reports that \"only 5% of agencies feel the briefs they receive from their clients contain clear and concise language\" and that 60% of marketers use the creative process to clarify their strategies [S1]. The page cites 2021 research and states no publication date, so treat those figures as dated and as the publisher's own."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Briefing before strategy is settled. The Comms Council guidance says \"briefing should follow strategic clarity, not replace it\" [S4].",
+        "Too many problems in one document. It says attempting to solve multiple strategic issues in one document dilutes clarity [S4].",
+        "Vague success measures. Without them, it says, evaluation becomes subjective and misalignment increases [S4]. Creative Boom's article makes the same point: without measurable success, the outcome of the final design is a matter of personal opinion [S6].",
+        "Prescribing the answer. The Design Council says that while you should explain your goals, \"don't be tempted to say what you think the design should be\" [S2].",
+        "Leaving gaps. It advises supplying supporting documents rather than leaving possible question marks, and having the designer review the brief with you [S2].",
+        "Letting design lead strategy. Creative Boom's article, written by Tom May and sponsored by the agency JDO, says not to let design dictate your strategy and to avoid the mindset of \"We'll know it when we see it\" [S6].",
+        "Treating the document as the whole job. The Comms Council guidance says \"writing the document is only half the task\" [S4]."
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Read with care.",
+      "text": "The Creative Boom article is sponsored content, with an agency executive as the quoted expert [S6]. We use it only for points that other sources also make. The IPA material is from an advertising trade body and reflects an agency-side and marketer-side view, not a study of Indian founders."
+    },
+    {
+      "type": "h2",
+      "text": "What a founder should settle before writing"
+    },
+    {
+      "type": "p",
+      "text": "Two sources say the brief depends on decisions made earlier. The Comms Council guidance says to settle the target and the position the brand intends to occupy first [S4], and BetterBriefs reports that many marketers use the creative process to work out strategy [S1]. If you cannot yet name your audience or your objective, an agency may be the right place to get that done, but then the engagement should be scoped as strategy work and not as an identity project. That distinction is our editorial view, not a quoted claim."
+    },
+    {
+      "type": "h2",
+      "text": "A one-page brief template (SQUARGRAPH™ proposal)"
+    },
+    {
+      "type": "callout",
+      "label": "Not a sourced standard.",
+      "text": "The template below is SQUARGRAPH™'s own proposal. Each row echoes an element the sources above name, but the layout, the wording and the length are ours and have not been tested against outcomes. Creative Boom suggests keeping a brief to one page [S6]; the one-page limit here follows that suggestion."
+    },
+    {
+      "type": "table",
+      "caption": "One-page brief template. SQUARGRAPH™ proposal, assembled from elements named in the sources cited in the last column.",
+      "head": [
+        "Section",
+        "What to write",
+        "Source of the element"
+      ],
+      "rows": [
+        [
+          "1. Who we are",
+          "What the business does and who it serves, in two or three sentences",
+          "[S2][S3]"
+        ],
+        [
+          "2. The one problem",
+          "The single business problem or opportunity this project must address, and why now",
+          "[S1][S4][S6]"
+        ],
+        [
+          "3. Objectives and success measures",
+          "What should change, and how you will judge whether it did, stated before work starts",
+          "[S1][S4][S6]"
+        ],
+        [
+          "4. Audience and position",
+          "Who you are trying to reach, and the position you want the brand to occupy, if decided",
+          "[S1][S4]"
+        ],
+        [
+          "5. Deliverables and scope",
+          "What you expect to receive, and what is out of scope",
+          "[S2]"
+        ],
+        [
+          "6. Budget",
+          "The figure or range you can commit, and what it should cover. If unknown, say so",
+          "[S1][S2][S3]"
+        ],
+        [
+          "7. Timescale and stages",
+          "Fixed dates and decision points, and how work is staged and assessed",
+          "[S2][S3]"
+        ],
+        [
+          "8. Constraints and existing material",
+          "Legal, technical or brand constraints, plus any research, decks or assets the agency should read",
+          "[S2][S3]"
+        ],
+        [
+          "9. Decision process",
+          "Who approves, in what order, and by when. This row is our addition and is not drawn from a cited source",
+          "None"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Our separate pieces on [reading directories when you shortlist an agency](/blog/shortlist-branding-agency-delhi-ncr-directories) and on [published price guides](/blog/branding-costs-india-published-price-guides) cover the steps before and around the brief."
+    },
+    {
+      "type": "h2",
+      "text": "Before you send it"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Check that the brief names one problem. If it names three, split it or rank them [S4].",
+        "Check that every objective has a way of being judged [S4][S6].",
+        "State the budget or a range, or say plainly that it is undecided [S2][S3].",
+        "Describe the problem and the audience, and leave out the visual solution you have in mind [S2].",
+        "Offer a call to walk the agency through the brief, and invite questions, because the document alone is only part of briefing [S2][S4]."
+      ]
+    }
+  ],
+  "methodology": "On 10 December 2026 we searched for published guidance on writing agency and design briefs, and opened six pages through an automated fetcher: the IPA-hosted BetterBriefs booklet [S1], the Design Council step on briefing a designer [S2], a nibusinessinfo.co.uk page [S3], the Comms Council NZ better-briefs page [S4], an ISBA knowledge page [S5] and a Creative Boom article [S6]. We quoted only wording the fetcher returned, and we left out claims a page did not support. Several pages carry no publication date, and the fetcher returned stored copies, so wording may have changed since. The ISBA presentation and the ANA material we looked for were not readable or not opened, so neither is relied on. The template and the pre-send checks are SQUARGRAPH™'s editorial proposal and have not been tested against outcomes.",
+  "disclosure": "SQUARGRAPH™ is a brand strategy and creative consultancy that receives briefs from founders, so it has a commercial interest in how briefs are written and in readers contacting agencies. No publisher named here paid for or reviewed this article. The Creative Boom article is sponsored by an agency, which we note above. We do not claim a better brief produces better results for any specific business. Sources were last read on 10 December 2026.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "lastVerified": "2026-12-10",
+  "sources": [
+    {
+      "title": "Better Briefs booklet",
+      "url": "https://ipa.co.uk/media/12104/better-briefs-booklet_10_single-pages.pdf",
+      "publisher": "IPA, with BetterBriefs and Mark Ritson",
+      "accessed": "2026-12-10",
+      "establishes": "What the guide says a good brief contains and the failure points and survey figures it reports.",
+      "limitation": "No publication date; cited research is from 2021; figures are the publisher's own."
+    },
+    {
+      "title": "How to commission a designer: Step 4 - Brief your designer",
+      "url": "https://www.designcouncil.org.uk/how-commission-designer-step-4-brief-your-designer/",
+      "publisher": "Design Council",
+      "accessed": "2026-12-10",
+      "establishes": "What to include when briefing a designer and mistakes to avoid.",
+      "limitation": "No date shown; written for commissioning designers generally, not branding specifically."
+    },
+    {
+      "title": "Choose and work with a designer: write an effective design brief",
+      "url": "https://www.nibusinessinfo.co.uk/content/write-effective-design-brief",
+      "publisher": "nibusinessinfo.co.uk",
+      "accessed": "2026-12-10",
+      "establishes": "A short list of brief contents including budget and timescale.",
+      "limitation": "No date or publisher statement in the text we read; lists contents only, no mistakes."
+    },
+    {
+      "title": "Better briefs",
+      "url": "https://commscouncil.nz/resources/client-guidance/better-briefs",
+      "publisher": "Commercial Communications Council (New Zealand)",
+      "accessed": "2026-12-10",
+      "establishes": "Failure points such as briefing before strategy, multiple problems and vague success measures; guidance is by BetterBriefs and Mark Ritson with the IPA.",
+      "limitation": "No publication date shown; New Zealand trade-body page."
+    },
+    {
+      "title": "101: How to produce and write an effective creative brief 2026",
+      "url": "https://www.isba.org.uk/knowledge/101-how-produce-and-write-effective-creative-brief-2026",
+      "publisher": "ISBA",
+      "date": "2026-04-30",
+      "accessed": "2026-12-10",
+      "establishes": "That ISBA runs a 2026 members session on strong versus weak briefs and states that clarity, focus and insight lead to more effective creative outcomes.",
+      "limitation": "The presentation is member-only; the page does not list brief sections or mistakes."
+    },
+    {
+      "title": "8 things to consider when writing a creative brief",
+      "url": "https://www.creativeboom.com/features/8-things-to-consider-when-writing-a-creative-brief/",
+      "publisher": "Creative Boom",
+      "date": "2023-06-27",
+      "accessed": "2026-12-10",
+      "establishes": "Practitioner advice on one-page briefs, measurable success and common mistakes.",
+      "limitation": "Sponsored in partnership with the agency JDO; an agency executive is the expert quoted."
+    }
+  ],
+  "cta": {
+    "heading": "If you want a second pair of eyes on your brief",
+    "text": "SQUARGRAPH™ is an agency and would receive briefs like this one, so weigh our view accordingly. You can start a conversation about yours.",
+    "label": "Talk to SQUARGRAPH™",
+    "href": "/engagements/"
+  },
+  "related": [
+    "/intelligence",
+    "/engagements/"
+  ],
+  "editorNotes": [
+    "Drafted 2026-12-10 from six fetched pages. ISBA page is thin (members-only session), used for one modest claim only. ANA and Creative Review pages were not opened, so no claim relies on them.",
+    "Table cell dashes mean not seen on the page we read, not that the source disapproves.",
+    "Template row 9 (decision process) is SQUARGRAPH™'s own addition with no source; labelled in the table.",
+    "Re-check in a browser before publication: fetcher returned stored copies with unknown retrieval dates."
+  ]
+}

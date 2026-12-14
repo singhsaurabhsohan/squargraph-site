@@ -1,0 +1,252 @@
+{
+  "slug": "what-is-brand-strategy-a-founders-guide",
+  "status": "draft",
+  "pillar": "Journal",
+  "title": "What Is Brand Strategy? A Founder's Guide",
+  "description": "How published sources define brand strategy versus brand identity and marketing strategy, the components they list, and a short founder checklist.",
+  "shortAnswer": "In the sources read here, brand strategy is described as a long-term plan for how a business reaches its goals through branding [S1][S2], built on choices about who the brand targets and what it should stand for [S3]. Brand identity is described as the associations a brand seeks to create or maintain [S4], and marketing strategy as the shorter-term campaigns that serve the larger plan [S1][S2]. The sources do not agree on one component list. The founder checklist at the end is SQUARGRAPH™'s own proposal, not a sourced standard.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "How the sources define brand strategy"
+    },
+    {
+      "type": "p",
+      "text": "Founders hear \"brand strategy\" used for logos, taglines, campaigns and positioning, often in the same meeting. The published sources we read use the term more narrowly, as a plan. NielsenIQ says \"A brand strategy refers to the formal plan underlying an organization's overall branding efforts\" [S1]. Salesforce says \"A brand strategy is a long-term plan that outlines how a business will achieve its goals through branding efforts\" [S2]."
+    },
+    {
+      "type": "p",
+      "text": "A third source frames it as choices rather than a document. A Marketing Week page on brand strategy says it \"just means answering three simple questions\", and lists them as who we are targeting, what we want to stand for, and how we will achieve this [S3]. Its second axiom is \"Strategy is choosing what you will not do\" [S3]. A fourth, from Brandingmag, calls strategy \"a dispassionate, rational process\" that should produce \"a laser-sharp definition of what a brand wants to achieve and how it intends to get there\" [S7]."
+    },
+    {
+      "type": "h2",
+      "text": "Brand strategy, brand identity and marketing strategy compared"
+    },
+    {
+      "type": "p",
+      "text": "The terms overlap in casual use. The table sets out what each source we read says about them. Where a source does not address a term, the table says so rather than filling the gap."
+    },
+    {
+      "type": "table",
+      "caption": "What each source says, from pages read on 10 December 2026. Quotations are short extracts; paraphrase is marked as such. Where a source does not address a term, it is not listed for that term.",
+      "head": [
+        "Term",
+        "How the sources describe it",
+        "What they leave open"
+      ],
+      "rows": [
+        [
+          "Brand strategy",
+          "\"The formal plan underlying an organization's overall branding efforts\" [S1]; \"a long-term plan\" for achieving business goals through branding [S2]; answers to three questions about target, what to stand for and how to achieve it [S3]; deciding \"where to play and how to win\" [S7]",
+          "The sources frame it differently (plan, process, choices). None of the pages read gives a test for whether a given founder's strategy is good"
+        ],
+        [
+          "Brand identity",
+          "Aaker: \"A brand's identity constitutes a unique set of associations that it seeks to create or maintain\" [S4]. NielsenIQ treats look and feel as the visual component of a brand strategy [S1]. Salesforce lists logo and typography design as a step within strategy [S2]. Neumeier's slides state \"A brand is not an identity\" [S5]",
+          "The sources use identity in different senses. Aaker's covers more than visuals, including product, organisation, person and symbol perspectives [S4], while the Neumeier slides read here do not define identity [S5]"
+        ],
+        [
+          "Marketing strategy",
+          "NielsenIQ: brand strategy is \"a big-picture approach\" while marketing strategy \"centers on shorter-term campaigns that help to meet those larger goals\" [S1]. Salesforce contrasts brand strategy with marketing campaigns that are \"often short term\" [S2]. The Marketing Week page says tactical choices follow the brand strategy [S3]",
+          "Salesforce does not define marketing strategy itself [S2]. The Marketing Week page rejects separate channel strategies, which is one author's view, not a consensus [S3]"
+        ],
+        [
+          "Brand positioning",
+          "Described in Brandingmag as \"the space in people's minds that a brand wants to occupy\", and treated there as distinct from strategy [S7]",
+          "Other sources read here do not use positioning as a separate term"
+        ],
+        [
+          "Brand (the thing itself)",
+          "Neumeier's slides: \"A brand is a person's gut feeling about a product, service, or organization\" and \"It's not what you say it is. It's what they say it is\" [S5]",
+          "A slide presentation, not a full book text; it does not define brand strategy [S5]"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Editorial analysis.",
+      "text": "Read together, the sources suggest a layering: strategy is the long-term plan, identity (in Aaker's sense) is the set of associations the brand aims to hold, and marketing activity is the shorter-term execution. That layering is our reading. NielsenIQ and Salesforce state the long-term versus short-term contrast [S1][S2], but none of the sources lays out all three layers in one model."
+    },
+    {
+      "type": "h2",
+      "text": "What brand strategy is not"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Not a logo. Neumeier's slides say \"A brand is not a logo\", \"A brand is not an identity\" and \"A brand is not a product\" [S5]. A strategy can include design, as NielsenIQ's four components do [S1], but design alone is not the strategy.",
+        "Not a campaign. NielsenIQ describes marketing strategy as shorter-term campaigns that serve the larger goals [S1], and Salesforce contrasts a brand strategy with short-term marketing campaigns [S2].",
+        "Not what you say about yourself. Neumeier's slides place the brand in what other people say it is [S5], and Keller's model describes brand building in terms of how customers respond and relate to a brand [S6].",
+        "Not a list of everything you could do. The Marketing Week page says strategy is choosing what you will not do [S3]."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Components the sources list"
+    },
+    {
+      "type": "p",
+      "text": "There is no single agreed list. The sources below each decompose the subject differently, and they answer slightly different questions, so the lists cannot be merged into one framework without judgment calls."
+    },
+    {
+      "type": "table",
+      "caption": "Component lists as given by each source. They are not equivalent and are shown side by side only to compare.",
+      "head": [
+        "Source",
+        "What it lists"
+      ],
+      "rows": [
+        [
+          "NielsenIQ [S1]",
+          "Four components: brand value (mission), brand design (look and feel), brand story and brand voice. It describes the brand value as \"a brand's promise to buyers\""
+        ],
+        [
+          "Salesforce [S2]",
+          "Seven elements: purpose, consistency, emotion, flexibility, employee involvement, loyalty and competitive awareness"
+        ],
+        [
+          "Marketing Week [S3]",
+          "Three questions: who are we targeting, what do we want to stand for, how will we achieve this. The page frames the second as the two or three associations the brand should hold in target consumers' minds"
+        ],
+        [
+          "Aaker, brand identity [S4]",
+          "Twelve dimensions grouped under four perspectives: product, organisation, person and symbol, as summarised on a WARC overview page"
+        ],
+        [
+          "Keller, customer-based brand equity [S6]",
+          "Four steps (brand identity, brand meaning, brand responses, brand relationships) based on six brand-building blocks, per the abstract on the Marketing Science Institute page"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two patterns show up. Several lists mix inward-facing items such as mission, purpose and employee involvement with outward-facing ones such as story, voice, emotion and loyalty [S1][S2]. And Keller's steps run from identity through customer response to relationships [S6], which is a sequence rather than an inventory. That contrast between an inventory and a sequence is our observation, not a claim the sources make."
+    },
+    {
+      "type": "h2",
+      "text": "A founder checklist"
+    },
+    {
+      "type": "callout",
+      "label": "SQUARGRAPH™ editorial proposal.",
+      "text": "The checklist below is our own working proposal. It draws on the three questions in [S3] and the long-term versus short-term contrast in [S1] and [S2], but the checklist itself is not from any source, has not been tested on outcomes, and is not a substitute for a brand strategy engagement or our audit work."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Write down who you are targeting and, just as important, who you are not, in one or two sentences [S3].",
+        "Write the two or three associations you want the brand to hold in those people's minds, and check whether your website, deck and sales calls actually produce them [S3][S4].",
+        "Name one or two things you will not do, in product, audience or channel [S3].",
+        "State the promise to buyers in a sentence a customer could repeat back to you [S1].",
+        "Ask five people outside the company what they would say the brand stands for, and compare their words with yours [S5].",
+        "Only then choose campaigns and channels, and label each as serving one of the choices above [S1][S3].",
+        "Review the written choices on a fixed date, so they change by decision and not by drift."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What this article cannot tell you"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "It cannot show that having a written brand strategy improves commercial results. None of the pages read tests that.",
+        "Two of the definitions come from software and research vendors (Salesforce and NielsenIQ) and one from a trade publication page with no byline [S1][S2][S3]. They are useful as plain-language definitions, not as peer-reviewed evidence.",
+        "The Aaker source is a summary page, the Keller source is an abstract, and the Neumeier source is the text of a slide presentation, so none was read as a full book or paper [S4][S5][S6].",
+        "The search tool was US-based and the sources are largely Western, so they may not reflect how Indian founders or agencies use the terms.",
+        "Where we say a page does not define a term, that describes the text our fetcher returned, which may omit parts of a page."
+      ]
+    }
+  ],
+  "methodology": "On 10 December 2026 we searched for definitions of brand strategy, brand identity and marketing strategy and opened seven pages [S1][S2][S3][S4][S5][S6][S7]. We recorded only claims tied to quoted page text, and the key quotations from NielsenIQ, Salesforce and Marketing Week were checked a second time against the pages. We tried to open the Keller paper itself and a Harvard Business Review brand strategy article but could not read either, so the Keller entry rests on the publisher's abstract page and no HBR source is used. Pages were read through an automated fetcher that returns summaries and quoted passages, sometimes from stored copies, so confirm any wording on the page before relying on it. The Neumeier slide text appears in capitals in the original and is shown in sentence case here. We kept a ledger of each claim, source URL and supporting text. We did not interview founders or test the checklist.",
+  "disclosure": "SQUARGRAPH™ is a brand strategy and creative consultancy that sells brand strategy, brand audits including the [Brand Growth Audit](/audit), and brand intelligence work described on its [Intelligence page](/intelligence). It therefore has a commercial interest in readers taking brand strategy seriously and in hiring help for it. No publisher named here paid for or reviewed this article. The founder checklist is SQUARGRAPH™'s editorial proposal. Pages were read on 10 December 2026 and may have changed since.",
+  "author": {
+    "name": "Saurabh Sohan Singh",
+    "url": "/saurabh-sohan-singh",
+    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+  },
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "lastVerified": "2026-12-10",
+  "sources": [
+    {
+      "title": "Brand strategy",
+      "url": "https://nielseniq.com/global/en/info/brand-strategy/",
+      "publisher": "NielsenIQ",
+      "date": "page metadata: published 3 April 2023, modified 28 May 2026",
+      "accessed": "2026-12-10",
+      "establishes": "A definition of brand strategy as a formal plan, four listed components, and the contrast between a big-picture brand strategy and shorter-term marketing campaigns.",
+      "limitation": "A vendor explainer; does not separate brand identity from brand strategy explicitly."
+    },
+    {
+      "title": "Brand strategy",
+      "url": "https://www.salesforce.com/in/marketing/brand-strategy/",
+      "publisher": "Salesforce",
+      "date": "page metadata: published 3 February 2026, modified 28 August 2026",
+      "accessed": "2026-12-10",
+      "establishes": "A definition of brand strategy as a long-term plan, seven listed elements, and a contrast with short-term marketing campaigns.",
+      "limitation": "Software vendor page; does not define marketing strategy or separate identity from strategy."
+    },
+    {
+      "title": "Three axioms and three questions that summarise all of brand strategy",
+      "url": "https://marketingweek.com/mark-ritson-brand-strategy-marketing/",
+      "publisher": "Marketing Week",
+      "date": "no date or byline on the page",
+      "accessed": "2026-12-10",
+      "establishes": "A framing of brand strategy as three questions (target, what to stand for, how to achieve it) and three axioms, including that strategy is choosing what you will not do and that tactics follow strategy.",
+      "limitation": "No byline or date in the text read; the page mentions Mark Ritson only in an event note, so authorship is not attributed here."
+    },
+    {
+      "title": "Brand identity planning model",
+      "url": "https://www.warc.com/content/article/swocc/brand-identity-planning-model/en-gb/88021",
+      "publisher": "WARC (summarising David Aaker)",
+      "date": "not shown",
+      "accessed": "2026-12-10",
+      "establishes": "Aaker's definition of brand identity as a unique set of associations a brand seeks to create or maintain, and a twelve-dimension, four-perspective model.",
+      "limitation": "An overview page only; the detailed explanation of each dimension was not accessible."
+    },
+    {
+      "title": "The Brand Gap (slide presentation text)",
+      "url": "https://www.westfield.ma.edu/citnew/wp-content/uploads//The_Brand_Gap.pdf",
+      "publisher": "Marty Neumeier, with New Riders and AIGA (copy hosted by Westfield State University)",
+      "date": "not shown",
+      "accessed": "2026-12-10",
+      "establishes": "Neumeier's definition of a brand as a person's gut feeling, and the statements that a brand is not a logo, an identity or a product.",
+      "limitation": "Slide text, not the full book; does not define brand strategy or identity; read through a third-party hosted copy."
+    },
+    {
+      "title": "Building Customer-Based Brand Equity: A Blueprint for Creating Strong Brands (abstract)",
+      "url": "https://www.msi.org/working-paper/building-customerbased-brand-equity-a-blueprint-for-creating-strong-brands/",
+      "publisher": "Marketing Science Institute, by Kevin Lane Keller",
+      "date": "2001",
+      "accessed": "2026-12-10",
+      "establishes": "Keller's model describes brand building as four steps (brand identity, brand meaning, brand responses, brand relationships) based on six building blocks.",
+      "limitation": "Only the abstract page was read."
+    },
+    {
+      "title": "What's the Difference Between Brand Positioning and Brand Strategy? Does It Matter?",
+      "url": "https://www.brandingmag.com/2021/11/03/whats-the-difference-between-brand-positioning-and-brand-strategy-does-it-matter/",
+      "publisher": "Brandingmag, by Nick Liddell",
+      "date": "3 November 2021",
+      "accessed": "2026-12-10",
+      "establishes": "A practitioner's contrast between brand positioning (the space a brand wants to occupy in people's minds) and brand strategy (a rational process about where to play and how to win).",
+      "limitation": "One practitioner's opinion piece; does not define brand identity or marketing strategy."
+    }
+  ],
+  "cta": {
+    "heading": "If you want to pressure-test your own brand strategy",
+    "text": "A discovery session is a focused conversation about what you have decided so far, what is still open, and where an outside view would help.",
+    "label": "Book a discovery session",
+    "href": "/discovery"
+  },
+  "related": [
+    "/intelligence",
+    "/audit"
+  ],
+  "editorNotes": [
+    "Drafted and verified 2026-12-10 from seven pages; see /home/claude/stage6/strategy.ledger.md for claim-by-claim support.",
+    "No Harvard Business Review, Interbrand or Kantar page could be opened in this session, so none is cited. Keller is cited via the MSI abstract only; the 'power of a brand resides in the minds of customers' wording was not re-verified and is not used.",
+    "Marketing Week page has no byline or date in the text read; do not attribute to Mark Ritson unless a byline is confirmed.",
+    "No image fields set; the default Journal social image applies."
+  ]
+}
