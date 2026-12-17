@@ -21,7 +21,7 @@ Updated: 2026-07-20
 | `/growth-partner` | Explain the ongoing integrated partnership | Apply | Founder/operations | Rendered HTML plus Supabase | Engagements, Capabilities |
 | `/partners` | Recruit capability and delivery partners | Submit Application | Founder/operations | Rendered HTML plus Supabase Storage | Studio, Growth Ecosystem |
 | `/careers` | Publish approved roles and collect individual future-opportunity profiles | View Opportunities / Introduce Yourself | Founder/operations | `assets/data/careers.json` plus Supabase | Studio, Partners |
-| (removed) | Hold the full founder profile | Start a Project | Founder | Rendered HTML | Studio, Work |
+| `/saurabh-sohan-singh` | Hold the full founder profile | Start a Project | Founder | Rendered HTML | Studio, Work |
 | `/blog` and `/blog/*` | Long-form editorial content | Explore Intelligence | Founder/editor | Rendered HTML | Intelligence |
 | Policy routes | Explain legal, AI and refund terms | Contextual only | Founder/legal reviewer | Rendered HTML | Footer |
 

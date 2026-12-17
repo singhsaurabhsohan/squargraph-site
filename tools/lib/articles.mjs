@@ -173,7 +173,7 @@ export async function renderArticle(a, { preview = false } = {}) {
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BlogPosting', '@id': `${url}#article`, mainEntityOfPage: { '@type': 'WebPage', '@id': url }, headline: a.title, description: a.description, image,
       datePublished: a.datePublished, dateModified: a.dateModified,
-      author: { '@type': 'Organization', '@id': 'https://squargraph.com/#organization', name: a.author.name, url: `https://squargraph.com${a.author.url}` },
+      author: { '@type': 'Person', '@id': 'https://squargraph.com/saurabh-sohan-singh#person', name: a.author.name, url: `https://squargraph.com${a.author.url}` },
       publisher: { '@type': 'Organization', '@id': 'https://squargraph.com/#organization', name: 'SQUARGRAPH™', logo: { '@type': 'ImageObject', url: 'https://squargraph.com/logo-g-v2.webp' } } },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Intelligence', item: 'https://squargraph.com/intelligence' },

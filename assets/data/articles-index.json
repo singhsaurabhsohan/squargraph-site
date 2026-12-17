@@ -2,19 +2,6 @@
   "generated": "by tools/build-articles.mjs",
   "entries": [
     {
-      "slug": "brand-vs-performance-marketing-india-startup-budget",
-      "url": "/blog/brand-vs-performance-marketing-india-startup-budget",
-      "title": "Brand vs Performance Marketing for Indian Startups: A Budget Guide",
-      "description": "Practitioners disagree on whether startups should build brand or buy performance first, and published budget splits are thin. What the sources say and how to decide.",
-      "pillar": "Journal",
-      "datePublished": "2026-12-15",
-      "dateModified": "2026-12-15",
-      "lastVerified": "2026-12-01",
-      "readingTime": "5 min read",
-      "image": "/assets/images/journal/brand-vs-performance-marketing-india-startup-budget.webp",
-      "imageAlt": "Bar split of a 5 million dollar paid budget into 1.5 million for brand and 3.5 million for performance, as one published example"
-    },
-    {
       "slug": "branding-agency-vs-advertising-agency-vs-growth-studio",
       "url": "/blog/branding-agency-vs-advertising-agency-vs-growth-studio",
       "title": "Branding Agency vs Advertising Agency vs Growth Studio",

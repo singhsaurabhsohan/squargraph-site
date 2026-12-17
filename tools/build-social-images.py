@@ -83,7 +83,7 @@ SPECS = [
     {
         "slug": "founder",
         "base": "people",
-        "eyebrow": "SQUARGRAPH",
+        "eyebrow": "SAURABH SOHAN SINGH",
         "title": "Built by understanding how brands move in the real world.",
         "support": "Founder and Creative Strategist at SQUARGRAPH.",
     },

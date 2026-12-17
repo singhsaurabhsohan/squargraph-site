@@ -421,9 +421,9 @@ create policy "Growth members can view attachments"
 
 -- First-owner bootstrap, run after the email account exists in Supabase Auth:
 -- insert into public.growth_members (user_id, email, display_name, role)
--- select id, email, 'Owner Name', 'owner'
+-- select id, email, 'Saurabh Sohan Singh', 'owner'
 -- from auth.users
--- where lower(email) = lower('owner@example.com')
+-- where lower(email) = lower('saurabh@squargraph.com')
 -- on conflict (user_id) do update
 -- set active = true, role = 'owner', updated_at = now();
 
@@ -859,9 +859,9 @@ with check (user_id = (select auth.uid()) and (select private.os_member_is_activ
 -- insert into public.os_members (user_id, email, role_id, status, joined_at)
 -- select users.id, users.email, roles.id, 'active', now()
 -- from auth.users users cross join public.os_roles roles
--- where lower(users.email) = lower('owner@example.com') and roles.role_key = 'founder'
+-- where lower(users.email) = lower('saurabh@squargraph.com') and roles.role_key = 'founder'
 -- on conflict (user_id) do update set role_id = excluded.role_id, status = 'active', updated_at = now();
 -- insert into public.os_profiles (user_id, full_name)
--- select id, 'Owner Name' from auth.users
--- where lower(email) = lower('owner@example.com')
+-- select id, 'Saurabh Sohan Singh' from auth.users
+-- where lower(email) = lower('saurabh@squargraph.com')
 -- on conflict (user_id) do update set full_name = excluded.full_name, updated_at = now();
