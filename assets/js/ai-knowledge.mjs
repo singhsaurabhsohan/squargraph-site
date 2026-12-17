@@ -10,6 +10,9 @@ export function getVerifiedReply(messages, knowledge) {
   if (/\b(?:contact|email|whatsapp|phone|call you|reach you)\b/.test(q) && knowledge?.contact) {
     return `You can contact SQUARGRAPH™ at ${knowledge.contact.email} or on WhatsApp: ${knowledge.contact.whatsapp || 'https://wa.me/918588897488'}.`;
   }
+  if (/\b(?:founder|saurabh)\b/.test(q) && knowledge?.founder) {
+    return `${knowledge.founder.name} is ${knowledge.founder.role}. Read his official profile: ${knowledge.founder.official_profile}`;
+  }
   if (/\b(?:zucero|good sugar)\b/.test(q) && knowledge?.work_transparency?.zucero_scope) return knowledge.work_transparency.zucero_scope;
   if (/(?:what|who) is squargraph|about squargraph/.test(q) && knowledge?.brand) {
     return `SQUARGRAPH™ is ${knowledge.brand.descriptor} based in ${knowledge.brand.location}. ${knowledge.brand.purpose}`;

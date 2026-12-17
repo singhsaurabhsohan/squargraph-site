@@ -23,7 +23,7 @@ const article = (slug, status, extra = {}) => ({
   shortAnswer: 'The pipeline validates sources, dates and disclosure before anything is published [S1].',
   body: [{ type: 'h2', text: 'First' }, { type: 'p', text: 'Claim one [S2] with a [link](/audit).' }, { type: 'ul', items: ['Point [S3]'] }],
   methodology: 'Sources were opened and read on the access date.', disclosure: 'SQUARGRAPH sells brand services and is the publisher.',
-  author: { name: 'SQUARGRAPH™ Editorial', url: '/intelligence', role: 'Editorial team' },
+  author: { name: 'Saurabh Sohan Singh', url: '/saurabh-sohan-singh', role: 'Founder' },
   datePublished: status === 'published' ? today : null, dateModified: status === 'published' ? today : null, lastVerified: today,
   sources: [1, 2, 3].map((n) => ({ title: `Source ${n}`, url: `https://example.com/${n}`, publisher: 'Example', accessed: today, establishes: 'A fixture claim.' })),
   cta: { text: 'Next step.', label: 'Brand Growth Audit', href: '/audit' },
@@ -112,7 +112,7 @@ check('Intelligence front page markers and contributor call exist', intel.includ
 const tmp = await mkdtemp(path.join(tmpdir(), 'sq-journal-'));
 try {
   for (const d of ['blog', 'assets/data', 'content/articles', 'assets/images/journal']) await mkdir(path.join(tmp, d), { recursive: true });
-  for (const f of ['blog.html', 'intelligence.html', 'sitemap.xml', 'audit.html', '.assetsignore']) await copyFile(path.join(root, f), path.join(tmp, f));
+  for (const f of ['blog.html', 'intelligence.html', 'sitemap.xml', 'audit.html', '.assetsignore', 'saurabh-sohan-singh.html']) await copyFile(path.join(root, f), path.join(tmp, f));
   await copyFile(path.join(root, 'blog', `${TEMPLATE_SLUG}.html`), path.join(tmp, 'blog', `${TEMPLATE_SLUG}.html`));
   const put = (a) => writeFile(path.join(tmp, 'content', 'articles', `${a.slug}.json`), JSON.stringify(a, null, 2));
   for (const a of [pub, rev, drf]) await put(a);

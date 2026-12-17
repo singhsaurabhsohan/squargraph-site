@@ -65,7 +65,7 @@ Page-level changes:
 - `privacy-policy.html`
 - `project-direction/index.html`
 - `refund-policy.html`
-- (founder page, removed)
+- `saurabh-sohan-singh.html`
 - `sitemap/index.html`
 - `studio/index.html`
 - `terms-of-use.html`
