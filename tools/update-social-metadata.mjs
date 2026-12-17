@@ -15,7 +15,6 @@ const pages = {
   'studio/index.html': ['og-studio-v20260720.webp', 'Founder-led SQUARGRAPH studio aligning brand decisions and execution'],
   'project-direction/index.html': ['og-project-direction-v20260720.webp', 'SQUARGRAPH Project Direction guided requirement experience'],
   'partners/index.html': ['og-partners-v20260720.webp', 'Specialist expertise aligned through one SQUARGRAPH strategic direction'],
-  'saurabh-sohan-singh.html': ['og-founder-v20260720.webp', 'Saurabh Sohan Singh, Founder and Creative Strategist at SQUARGRAPH'],
   'blog.html': ['og-blog-v20260720.webp', 'SQUARGRAPH strategy notes on positioning, execution, perception, and growth'],
   'blog/why-execution-matters.html': ['og-why-execution-matters-v20260720.webp', 'Why execution matters more than ideas, a SQUARGRAPH strategy article'],
   'discovery.html': ['og-discovery-v20260720.webp', 'SQUARGRAPH Discovery Session for focused strategic direction'],

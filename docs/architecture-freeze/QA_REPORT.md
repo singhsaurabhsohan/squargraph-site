@@ -125,7 +125,7 @@ Links and footer:
 - `partners/index.html`
 - `privacy-policy.html`
 - `refund-policy.html`
-- `saurabh-sohan-singh.html`
+- (founder page, removed)
 - `studio/index.html`
 - `terms-of-use.html`
 - `websites-digital-experiences.html`

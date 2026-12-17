@@ -7,10 +7,16 @@
       "title": "ZUCERO",
       "client": "ZUCERO",
       "relationship": "squargraph",
-      "category": ["Digital"],
+      "category": [
+        "Digital"
+      ],
       "summary": "A website-only project for ZUCERO, connecting its sugarcane story, craft, and shoppable collection in one responsive experience.",
       "role": "Information architecture, website UX/UI design, responsive front-end development, video integration and live implementation. Scope limited to the website only.",
-      "outputs": ["Website design", "Responsive front-end development", "Live website implementation"],
+      "outputs": [
+        "Website design",
+        "Responsive front-end development",
+        "Live website implementation"
+      ],
       "outcome": null,
       "status": "live",
       "image": "/assets/images/work/zucero/zucero-live-home-v20261005.jpg",
@@ -29,10 +35,17 @@
       "title": "SQUARGRAPH™ Brand System",
       "client": "SQUARGRAPH™",
       "relationship": "squargraph",
-      "category": ["Brand", "Digital"],
+      "category": [
+        "Brand",
+        "Digital"
+      ],
       "summary": "A self-initiated identity and digital system designed to hold one strategic idea across the studio's public touchpoints.",
       "role": "Brand direction, identity logic, messaging architecture, website direction and implementation.",
-      "outputs": ["Brand system", "Messaging architecture", "Website system"],
+      "outputs": [
+        "Brand system",
+        "Messaging architecture",
+        "Website system"
+      ],
       "outcome": null,
       "image": "/squargraph-brand-image.webp",
       "previewImage": "/assets/images/work/squargraph-brand-system-preview.webp",
@@ -46,10 +59,17 @@
       "title": "Perception, in Motion",
       "client": "SQUARGRAPH™",
       "relationship": "squargraph",
-      "category": ["Campaigns", "Content"],
+      "category": [
+        "Campaigns",
+        "Content"
+      ],
       "summary": "A studio brand film that turns the idea of deliberate perception into a concise moving narrative.",
       "role": "Creative direction, narrative system and brand communication.",
-      "outputs": ["Brand film", "Narrative direction", "Motion system"],
+      "outputs": [
+        "Brand film",
+        "Narrative direction",
+        "Motion system"
+      ],
       "outcome": null,
       "image": "/assets/images/work/perception-in-motion.webp",
       "imageAlt": "Still from the SQUARGRAPH™ brand film Perception, in Motion",
@@ -65,10 +85,17 @@
       "title": "Project Direction",
       "client": "SQUARGRAPH™",
       "relationship": "squargraph",
-      "category": ["Digital", "Brand"],
+      "category": [
+        "Digital",
+        "Brand"
+      ],
       "summary": "A guided requirement experience that translates unclear business problems into connected capability direction.",
       "role": "Product strategy, UX architecture, interface design, recommendation logic and implementation.",
-      "outputs": ["Guided requirement flow", "Capability recommendation system", "Verified lead journey"],
+      "outputs": [
+        "Guided requirement flow",
+        "Capability recommendation system",
+        "Verified lead journey"
+      ],
       "outcome": null,
       "image": "/assets/images/work/project-direction.webp",
       "previewImage": "/assets/images/work/project-direction-preview.webp",
@@ -82,10 +109,17 @@
       "title": "Growth Ecosystem Partner Experience",
       "client": "SQUARGRAPH™",
       "relationship": "squargraph",
-      "category": ["Digital", "Experience"],
+      "category": [
+        "Digital",
+        "Experience"
+      ],
       "summary": "A focused application journey for specialists and studios joining a controlled delivery ecosystem.",
       "role": "Experience strategy, interface system, form architecture and implementation.",
-      "outputs": ["Partner proposition", "Application experience", "Verified data capture"],
+      "outputs": [
+        "Partner proposition",
+        "Application experience",
+        "Verified data capture"
+      ],
       "outcome": null,
       "image": "/assets/images/partners/partner-specialist-depth.webp",
       "previewImage": "/assets/images/partners/partner-specialist-depth-preview.webp",
@@ -93,40 +127,6 @@
       "featured": false,
       "published": true,
       "url": "/partners/"
-    },
-    {
-      "id": "hyundai-integrated-mandate",
-      "title": "Integrated Automotive Mandate",
-      "client": "Hyundai Motor India mandate",
-      "relationship": "founder-previous-experience",
-      "category": ["Campaigns", "Content", "Experience"],
-      "summary": "Integrated brand communication across fast-moving automotive launches, digital campaigns, content and public-facing moments.",
-      "role": "Led or contributed while working with INNOCEAN Worldwide India on the Hyundai Motor India mandate.",
-      "outputs": ["Campaign thinking", "Content systems", "Creator and reputation coordination"],
-      "outcome": null,
-      "visualType": "mandate-system",
-      "image": "/assets/images/work/integrated-automotive-mandate.webp",
-      "imageAlt": "Editorial campaign system board representing integrated automotive work from the founder's previous experience",
-      "featured": false,
-      "published": true,
-      "url": "/saurabh-sohan-singh"
-    },
-    {
-      "id": "national-campaign-systems",
-      "title": "National-Scale Campaign Systems",
-      "client": "Previous professional experience",
-      "relationship": "founder-previous-experience",
-      "category": ["Campaigns", "Content"],
-      "summary": "Campaign environments where strategy, content, creators, PR, production, stakeholders and reporting had to move together.",
-      "role": "Led or contributed before the establishment of SQUARGRAPH™.",
-      "outputs": ["Integrated campaign planning", "Creator-led communication", "Launch coordination"],
-      "outcome": null,
-      "visualType": "campaign-timeline",
-      "image": "/assets/images/work/national-campaign-systems.webp",
-      "imageAlt": "Editorial operating board representing national-scale campaign systems from the founder's previous experience",
-      "featured": false,
-      "published": true,
-      "url": "/saurabh-sohan-singh"
     }
   ]
 }

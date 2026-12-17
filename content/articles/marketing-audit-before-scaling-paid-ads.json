@@ -144,9 +144,9 @@
   "methodology": "On 8 and 9 December 2026 we looked for official Google Ads and Meta documentation on conversion measurement, enhanced conversions, the Conversions API, learning periods, attribution and landing page experience, plus one independent practitioner source on Meta attribution and one industry-body page on brand versus short-term effectiveness. We opened ten pages [S1][S2][S3][S4][S5][S6][S7][S8][S9][S10] through an automated fetcher, quoted only wording it returned verbatim, re-checking each quote against the fetched text on 9 December 2026, and left out any claim a page did not support. Meta Business Help pages on the learning phase returned no readable text and were dropped. The checklist order and the brand-bottleneck framing are editorial and are labelled as such. We did not test any ad account.",
   "disclosure": "SQUARGRAPH™ sells a Brand Growth Audit and marketing and brand services, so it has a commercial interest in readers concluding that brand fundamentals deserve attention before scaling spend. No platform or publisher named here paid for or reviewed this article. SQUARGRAPH™'s audit is described only as its own page states it, and no price is given. Sources were last read on 9 December 2026 and may have changed since.",
   "author": {
-    "name": "Saurabh Sohan Singh",
-    "url": "/saurabh-sohan-singh",
-    "role": "Founder & Creative Strategist at SQUARGRAPH™"
+    "name": "SQUARGRAPH™ Editorial",
+    "url": "/intelligence",
+    "role": "Editorial team"
   },
   "datePublished": "2027-01-05",
   "dateModified": "2027-01-05",

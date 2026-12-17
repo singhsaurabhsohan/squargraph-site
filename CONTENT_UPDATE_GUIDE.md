@@ -57,18 +57,18 @@ Update pricing only when commercially approved. Keep the homepage and `/engageme
 
 ## 5. Founder Biography
 
-Update the full profile in `saurabh-sohan-singh.html`. Update shorter previews in `index.html` and `tools/build-destination-pages.mjs`. Keep previous employer/client relationships accurately qualified.
+Update the full profile in (founder page, removed). Update shorter previews in `index.html` and `tools/build-destination-pages.mjs`. Keep previous employer/client relationships accurately qualified.
 
 ## 6. Founder Image
 
-The canonical optimised asset is `saurabh-sohan-singh-founder-squargraph.webp`. Preserve its square crop and circular presentation. Replace the file at the same dimensions, or update every reference and Open Graph context if the filename changes.
+The canonical optimised asset is `(removed)`. Preserve its square crop and circular presentation. Replace the file at the same dimensions, or update every reference and Open Graph context if the filename changes.
 
 ## 7. Contact Information
 
 Search for the existing value before editing:
 
 ```powershell
-rg -n "squargraph@gmail.com|singhsaurabhsohan@gmail.com|85888 97488|918588897488" .
+rg -n "squargraph@gmail.com|85888 97488|918588897488" .
 ```
 
 Update `components/footer.html.reference`, `assets/js/config.js`, `ai-context.json`, relevant form success/fallback links and policy pages. Run the chrome synchronizer afterward.

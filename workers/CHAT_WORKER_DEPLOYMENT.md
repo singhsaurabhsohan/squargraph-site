@@ -32,9 +32,9 @@ After deployment, test these questions in the website chat:
 - What is SQUARGRAPH™?
 - Which engagement is right if I do not know what service I need?
 - What does the Brand Growth Audit™ include?
-- Tell me about Saurabh Sohan Singh.
+- Tell me about the founder.
 - Does SQUARGRAPH have a digital persona called Ananya?
-- Did Saurabh direct campaigns for TVF or Mashable India?
+- Did the founder direct campaigns for TVF or Mashable India?
 - How can a specialist partner with SQUARGRAPH™?
 
 The last two answers must avoid unsupported campaign claims, and the Ananya answer must say it is not part of the current official website context.
