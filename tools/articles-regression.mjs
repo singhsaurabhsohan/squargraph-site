@@ -13,7 +13,7 @@ const base = () => ({
   shortAnswer: 'The pipeline validates sources, dates and disclosure before anything is published [S1].',
   body: [{ type: 'h2', text: 'First' }, { type: 'p', text: 'Claim one [S2] with a [link](/audit).' }, { type: 'ul', items: ['Point [S3]'] }],
   methodology: 'Sources were opened and read on the access date.', disclosure: 'SQUARGRAPH sells brand services and is the publisher.',
-  author: { name: 'Saurabh Sohan Singh', url: '/saurabh-sohan-singh', role: 'Founder' },
+  author: { name: 'SQUARGRAPH™ Editorial', url: '/intelligence', role: 'Editorial team' },
   datePublished: '2026-11-28', dateModified: '2026-11-28', lastVerified: '2026-11-28',
   sources: [1, 2, 3].map((n) => ({ title: `Source ${n}`, url: `https://example.com/${n}`, publisher: 'Example', accessed: '2026-11-28', establishes: 'A fixture claim.' })),
   cta: { text: 'Next step.', label: 'Brand Growth Audit', href: '/audit' }

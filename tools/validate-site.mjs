@@ -48,7 +48,7 @@ const publicHtml = htmlFiles.filter((file) =>
   path.relative(root, file) !== 'offline.html'
 );
 const requiredNavLinks = ['/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/project-direction/'];
-const requiredFooterLinks = ['/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/partners/', '/saurabh-sohan-singh', '/sitemap/', '/ai-disclosure', '/feedback', '/privacy-policy', '/terms-of-use', '/refund-policy'];
+const requiredFooterLinks = ['/work/', '/capabilities/', '/engagements/', '/intelligence', '/studio/', '/partners/', '/sitemap/', '/ai-disclosure', '/feedback', '/privacy-policy', '/terms-of-use', '/refund-policy'];
 
 for (const file of publicHtml) {
   const relative = path.relative(root, file).replaceAll('\\', '/');
@@ -128,7 +128,7 @@ for (const file of publicHtml) {
 }
 
 const homepage = await readFile(path.join(root, 'index.html'), 'utf8');
-const expectedHomeOrder = ['id="hero"', 'architecture-trust', 'id="work"', 'id="capabilities"', 'id="approach"', 'id="Engagements"', 'architecture-founder', 'id="intelligence"', 'id="contact"', 'site-footer'];
+const expectedHomeOrder = ['id="hero"', 'architecture-trust', 'id="work"', 'id="capabilities"', 'id="approach"', 'id="Engagements"', 'id="intelligence"', 'id="contact"', 'site-footer'];
 let lastPosition = -1;
 for (const marker of expectedHomeOrder) {
   const position = homepage.indexOf(marker);

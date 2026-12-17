@@ -14,14 +14,14 @@ The migration is additive. It preserves all existing Growth OS records and maps 
 
 ## 2. Bootstrap the founder
 
-Confirm `saurabh@squargraph.com` exists in Supabase Authentication, then run:
+Confirm `owner@example.com` exists in Supabase Authentication, then run:
 
 ```sql
 insert into public.os_members (user_id, email, role_id, status, joined_at)
 select users.id, users.email, roles.id, 'active', now()
 from auth.users users
 cross join public.os_roles roles
-where lower(users.email) = lower('saurabh@squargraph.com')
+where lower(users.email) = lower('owner@example.com')
   and roles.role_key = 'founder'
 on conflict (user_id) do update
 set role_id = excluded.role_id,
@@ -29,9 +29,9 @@ set role_id = excluded.role_id,
     updated_at = now();
 
 insert into public.os_profiles (user_id, full_name, timezone)
-select id, 'Saurabh Sohan Singh', 'Asia/Kolkata'
+select id, 'the owner', 'Asia/Kolkata'
 from auth.users
-where lower(email) = lower('saurabh@squargraph.com')
+where lower(email) = lower('owner@example.com')
 on conflict (user_id) do update
 set full_name = excluded.full_name,
     timezone = excluded.timezone,
